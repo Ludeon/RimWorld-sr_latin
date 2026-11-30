@@ -13,7 +13,7 @@
   
   <!-- EN: medical tend quality -->
   <MedicalTendQuality.label>Behandlungsqualität</MedicalTendQuality.label>
-  <!-- EN: The base quality of tending given when tending wounds and illnesses.\n\nThe actual tend quality will also be affected by factors like medicine used, facilities, room cleanliness, luck, and so on. -->
+  <!-- EN: The base quality of tending given when tending wounds and illnesses.\n\nThe actual tend quality will also be affected by factors like medicine used, facilities, luck, and so on. -->
   <MedicalTendQuality.description>Die Basisqualität der Behandlung von Wunden und Krankheiten.\n\nDie tatsächliche Qualität wird von weiteren Einflüssen mitbestimmt, wie z.B. die verwendete Medizin, die Umgebung, die Sauberkeit des Raumes, etwas Glück, und so weiter.</MedicalTendQuality.description>
   
   <!-- EN: medical tend speed -->

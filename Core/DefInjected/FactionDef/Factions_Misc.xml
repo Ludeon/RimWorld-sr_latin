@@ -8,6 +8,8 @@
   <!-- EN: prime councilor -->
   <OutlanderCivil.leaderTitle>Ratsvorsitzender</OutlanderCivil.leaderTitle>
   <OutlanderCivil.leaderTitleFemale>Ratsvorsitzende</OutlanderCivil.leaderTitleFemale>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <OutlanderCivil.messageDefendersAttacking>TODO</OutlanderCivil.messageDefendersAttacking>
   <!-- EN: outlander -->
   <OutlanderCivil.pawnSingular>Außenweltler</OutlanderCivil.pawnSingular>
   <!-- EN: outlanders -->
@@ -20,17 +22,21 @@
   <!-- EN: prime councilor -->
   <OutlanderRough.leaderTitle>Ratsvorsitzender</OutlanderRough.leaderTitle>
   <OutlanderRough.leaderTitleFemale>Ratsvorsitzende</OutlanderRough.leaderTitleFemale>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <OutlanderRough.messageDefendersAttacking>TODO</OutlanderRough.messageDefendersAttacking>
   <!-- EN: outlander -->
   <OutlanderRough.pawnSingular>Außenweltler</OutlanderRough.pawnSingular>
   <!-- EN: outlanders -->
   <OutlanderRough.pawnsPlural>Außenweltler</OutlanderRough.pawnsPlural>
   
-  <!-- EN: pirate band -->
+  <!-- EN: pirate gang -->
   <Pirate.label>Piratenbande</Pirate.label>
   <!-- EN: A loose confederation of pirate gangs who've agreed to mostly fight outsiders instead of fighting each other.\n\nPirates don't sow, they don't build, and they rarely trade. Driven by a blood-and-honor culture that values personal strength and ruthlessness, they enrich themselves by raiding and robbing their more productive neighbors.\n\nTheir technology level depends mostly on who they've managed to steal from recently. Mostly they carry gunpowder weapons, though some prefer to stab victims at close range. -->
   <Pirate.description>Ein lockerer Zusammenschluss von Piratenbanden, welche sich entschlossen haben, hauptsächlich gegen Außenseiter zu kämpfen, anstatt sich gegenseitig anzugreifen.\n\nPiraten bauen nichts an, sie errichten keine Konstruktionen und sie handeln nur sehr selten. Stattdessen bereichern sie sich durch das Überfallen und Ausrauben anderer produktiverer Gruppen in ihrem Gebiet.\n\nIhre Technologie hängt meist von ihrer Beute ab, um derer sie andere erleichtert haben. Am meisten benutzen sie Schießpulverwaffen, aber wenn sie Glück hatten, haben sie auch Energiewaffen. Manche Piraten sind bei Nahkampfwaffen geblieben.</Pirate.description>
   <!-- EN: boss -->
   <Pirate.leaderTitle>Boss</Pirate.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <Pirate.messageDefendersAttacking>TODO</Pirate.messageDefendersAttacking>
   <!-- EN: pirate -->
   <Pirate.pawnSingular>Pirat</Pirate.pawnSingular>
   <!-- EN: pirates -->
@@ -42,6 +48,8 @@
   <TribeCivil.description>Diese Leute leben hier seit sehr, sehr langer Zeit. Vielleicht sind ihre Vorfahren vor Jahrtausenden hier abgestürzt. Vielleicht haben sie aber auch eine Katastrophe überlebt, welche die Technologie ihrer Zivilisation ausgelöscht hat. Was auch immer passiert ist, diese Ureinwohner sind Nomaden, die von Landwirtschaft leben und primitive Werkzeuge und Waffen benutzen.\n\nManche Ureinwohner sind aggressiver als andere. Viele sind offen für Handel und Allianzen, sogar mit so seltsamen Leuten wie dir. Eine engere Zusammenarbeit oder gar Rekrutierung wird wegen des riesigen sozialen Unterschieds und der Sprachbarriere zwischen den Ureinwohnern und dir sehr schwierig sein.\n\nTrotz ihrer technologischen Schwäche können die Ureinwohner sehr gefährliche Gegner oder aber auch Verbündete sein, da ihre Erfahrung mit primitiven Waffen, ihre Anzahl und ihr Überlebenswille sehr hoch sind.\n\nDieser spezielle Stamm verfolgt einen sanften Weg des Lebens, wann immer sie können. Sie sind recht offen gegenüber Handel und Allianzen, selbst bei seltsamen Leuten.</TribeCivil.description>
   <!-- EN: chief -->
   <TribeCivil.leaderTitle>Häuptling</TribeCivil.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <TribeCivil.messageDefendersAttacking>TODO</TribeCivil.messageDefendersAttacking>
   <!-- EN: tribesman -->
   <TribeCivil.pawnSingular>Stammesmitglied</TribeCivil.pawnSingular>
   <!-- EN: tribespeople -->
@@ -53,6 +61,8 @@
   <TribeRough.description>Diese Leute leben hier seit sehr, sehr langer Zeit. Vielleicht sind ihre Vorfahren vor Jahrtausenden hier abgestürzt. Vielleicht haben sie aber auch eine Katastrophe überlebt, welche die Technologie ihrer Zivilisation ausgelöscht hat. Was auch immer passiert ist, diese Ureinwohner sind Nomaden, die von Landwirtschaft leben und primitive Werkzeuge und Waffen benutzen.\n\nManche Ureinwohner sind aggressiver als andere. Viele sind offen für Handel und Allianzen, sogar mit so seltsamen Leuten wie dir. Eine engere Zusammenarbeit oder gar Rekrutierung wird wegen des riesigen sozialen Unterschieds und der Sprachbarriere zwischen den Ureinwohnern und dir sehr schwierig sein.\n\nTrotz ihrer technologischen Schwäche können die Ureinwohner sehr gefährliche Gegner oder aber auch Verbündete sein, da ihre Erfahrung mit primitiven Waffen, ihre Anzahl und ihr Überlebenswille sehr hoch sind.\n\nDieser spezielle Stamm verehrt den Krieg und die kriegerische Dominanz; es kann schwierig sein, sie als Verbündete zu gewinnen.</TribeRough.description>
   <!-- EN: chief -->
   <TribeRough.leaderTitle>Häuptling</TribeRough.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <TribeRough.messageDefendersAttacking>TODO</TribeRough.messageDefendersAttacking>
   <!-- EN: tribesman -->
   <TribeRough.pawnSingular>Stammesmitglied</TribeRough.pawnSingular>
   <!-- EN: tribespeople -->
@@ -64,6 +74,8 @@
   <TribeSavage.description>Diese Leute leben hier seit sehr, sehr langer Zeit. Vielleicht sind ihre Vorfahren vor Jahrtausenden hier abgestürzt. Vielleicht haben sie aber auch eine Katastrophe überlebt, welche die Technologie ihrer Zivilisation ausgelöscht hat. Was auch immer passiert ist, diese Ureinwohner sind Nomaden, die von Landwirtschaft leben und primitive Werkzeuge und Waffen benutzen.\n\nManche Ureinwohner sind aggressiver als andere. Viele sind offen für Handel und Allianzen, sogar mit so seltsamen Leuten wie dir. Eine engere Zusammenarbeit oder gar Rekrutierung wird wegen des riesigen sozialen Unterschieds und der Sprachbarriere zwischen den Ureinwohnern und dir sehr schwierig sein.\n\nTrotz ihrer technologischen Schwäche können die Ureinwohner sehr gefährliche Gegner sein, da ihre Erfahrung mit primitiven Waffen, ihre Anzahl und ihr Überlebenswille sehr hoch sind.\n\nDieser spezielle Stamm wird von einer Kultur des Blutes und der Ehre angetrieben; du kannst dich nicht mit ihnen verbünden!</TribeSavage.description>
   <!-- EN: chief -->
   <TribeSavage.leaderTitle>Häuptling</TribeSavage.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <TribeSavage.messageDefendersAttacking>TODO</TribeSavage.messageDefendersAttacking>
   <!-- EN: tribesman -->
   <TribeSavage.pawnSingular>Stammesmitglied</TribeSavage.pawnSingular>
   <!-- EN: tribespeople -->

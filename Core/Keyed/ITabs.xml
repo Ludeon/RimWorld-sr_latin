@@ -1,178 +1,464 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- ITab titles -->
+  <!-- EN: Bills -->
   <TabBills>Bills</TabBills>
+  <!-- EN: Growing -->
   <TabGrowing>Growing</TabGrowing>
+  <!-- EN: Bio -->
   <TabCharacter>Bio</TabCharacter>
+  <!-- EN: Training -->
   <TabTraining>Training</TabTraining>
+  <!-- EN: Prisoner -->
   <TabPrisoner>Prisoner</TabPrisoner>
+  <!-- EN: Guest -->
   <TabGuest>Guest</TabGuest>
+  <!-- EN: Gear -->
   <TabGear>Gear</TabGear>
+  <!-- EN: Needs -->
   <TabNeeds>Needs</TabNeeds>
+  <!-- EN: Storage -->
   <TabStorage>Storage</TabStorage>
+  <!-- EN: Shells -->
   <TabShells>Shells</TabShells>
+  <!-- EN: Health -->
   <TabHealth>Health</TabHealth>
+  <!-- EN: Race -->
   <TabRace>Race</TabRace>
+  <!-- EN: Basics -->
   <TabBasics>Basics</TabBasics>
+  <!-- EN: Stats -->
   <TabStats>Stats</TabStats>
+  <!-- EN: Records -->
   <TabRecords>Records</TabRecords>
+  <!-- EN: Art -->
   <TabArt>Art</TabArt>
+  <!-- EN: Social -->
   <TabSocial>Social</TabSocial>
+  <!-- EN: Log -->
   <TabLog>Log</TabLog>
+  <!-- EN: Animals -->
+  <TabPenAnimals>TODO</TabPenAnimals>
+  <!-- EN: Food -->
+  <TabPenFood>TODO</TabPenFood>
+  <!-- EN: Auto-cut -->
+  <TabPenAutoCut>TODO</TabPenAutoCut>
+  <!-- EN: Caravan -->
   <TabFormingCaravan>Caravan</TabFormingCaravan>
+  <!-- EN: Contents -->
   <TabTransporterContents>Contents</TabTransporterContents>
+  <!-- EN: Travel -->
+  <TabMapPortalContents>TODO</TabMapPortalContents>
+  <!-- EN: Contents -->
   <TabCasketContents>Contents</TabCasketContents>
+  <!-- EN: Details -->
+  <TabBookContents>TODO</TabBookContents>
+  <!-- EN: Study -->
+  <TabStudyNotesContents>TODO</TabStudyNotesContents>
+  <!-- EN: Auto-cut -->
+  <TabWindTurbineAutoCut>TODO</TabWindTurbineAutoCut>
   
   <!-- Bills tab  -->
+  <!-- EN: Add bill -->
   <AddBill>Add bill</AddBill>
+  <!-- EN: The recipe {0} requires the skills below. None of your colonists have these skills, so nobody will do this bill. -->
   <RecipeRequiresSkills>The recipe {0} requires the skills below. None of your colonists have these skills, so nobody will do this bill.</RecipeRequiresSkills>
+  <!-- EN: Min skill -->
   <MinimumSkill>Min skill</MinimumSkill>
+  <!-- EN: SUSPENDED -->
   <SuspendedCaps>SUSPENDED</SuspendedCaps>
+  <!-- EN: Worker: {1_labelShort} -->
   <BoundWorkerIs>Worker: {1_labelShort}</BoundWorkerIs>
+  <!-- EN: Plant -->
   <PlantVerb>Plant</PlantVerb>
+  <!-- EN: Copied bill cannot be pasted here -->
   <ClipboardBillNotAvailableHere>Copied bill cannot be pasted here.</ClipboardBillNotAvailableHere>
+  <!-- EN: Move up -->
   <ReorderBillUpTip>Move up</ReorderBillUpTip>
+  <!-- EN: Move down -->
   <ReorderBillDownTip>Move down</ReorderBillDownTip>
+  <!-- EN: Delete -->
   <DeleteBillTip>Delete</DeleteBillTip>
+  <!-- EN: Copy to the clipboard -->
   <CopyBillTip>Copy to the clipboard</CopyBillTip>
+  <!-- EN: Suspend -->
   <SuspendBillTip>Suspend</SuspendBillTip>
+  <!-- EN: Paste -->
   <PasteBillTip>Paste</PasteBillTip>
+  <!-- EN: can't add more -->
   <PasteBillTip_LimitReached>can't add more</PasteBillTip_LimitReached>
+  <!-- EN: Finishes in -->
+  <FinishesIn>TODO</FinishesIn>
 
   <!-- Guest/prisoner tab -->
+  <!-- EN: Resistance -->
   <RecruitmentResistance>Resistance remaining</RecruitmentResistance>
+  <!-- EN: How much doubt this prisoner has about joining your faction. When this reaches zero, they can be recruited. -->
+  <RecruitmentResistanceDesc>TODO</RecruitmentResistanceDesc>
+  <!-- EN: {0} base resistance -->
+  <RecruitmentResistanceFromPawnKind>TODO</RecruitmentResistanceFromPawnKind>
+  <!-- EN: Relations gain on release -->
+  <PrisonerReleasePotentialRelationGains>Relations gain on release</PrisonerReleasePotentialRelationGains>
+  <!-- EN: The faction goodwill you will get from the prisoner's faction if you release them. This is affected by the prisoner's identity, health, and mental condition. -->
+  <PrisonerReleaseRelationGainsDesc>The faction relations improvement you will get from the prisoner's faction if you release them. This is affected by the prisoner's health and mental condition.</PrisonerReleaseRelationGainsDesc>
+  <!-- EN: Prison break interval -->
+  <PrisonBreakMTBDays>Prison break interval</PrisonBreakMTBDays>
+  <!-- EN: The average days awake between prison breaks. This is affected by mood, mobility, the number of prison doors, and time since the last prison break.\n\nNote that this does not include time spent asleep. -->
+  <PrisonBreakMTBDaysDescription>The mean number of days of time awake between prison break attempts. Affected by mood, mobility and time since the last prison break.\n\nThis number ignores time spent sleeping, so the actual average prison break interval will usually be longer.</PrisonBreakMTBDaysDescription>
+  <!-- EN: Never -->
+  <Never>TODO</Never>
+  <!-- EN: Not while asleep -->
+  <NotWhileAsleep>TODO</NotWhileAsleep>
+  <!-- EN: Breaking out now -->
+  <CurrentlyPrisonBreaking>TODO</CurrentlyPrisonBreaking>
+  <!-- EN: Door count -->
+  <FactorForDoorCount>TODO</FactorForDoorCount>
+  <!-- EN: Movement -->
+  <FactorForMovement>TODO</FactorForMovement>
+  <!-- EN: Slave price -->
+  <SlavePrice>Slave price</SlavePrice>
+  <!-- EN: The base market value of this slave if sold. -->
+  <SlavePriceDescription>TODO</SlavePriceDescription>
+  <!-- EN: Gets food -->
+  <GetsFood>Gets food</GetsFood>
+  <!-- EN: Doctors care -->
+  <DoctorsCare>Doctors care</DoctorsCare>
+  <!-- EN: Gets medicine -->
+  <GetsMedicine>Gets medicine</GetsMedicine>
+  <!-- EN: Try to recruit -->
+  <ShouldTryToRecruit>Try to recruit</ShouldTryToRecruit>
+  <!-- EN: Considered guilty (expires in {0}) -->
+  <ConsideredGuilty>Considered guilty (expires in {0})</ConsideredGuilty>
+  <!-- EN: Considered guilty -->
+  <ConsideredGuiltyNoTimer>TODO</ConsideredGuiltyNoTimer>
+  <!-- EN: Last resistance reduction -->
+  <LastRecruitment>TODO</LastRecruitment>
+  <!-- EN: How much {0_nameDef}'s resistance was reduced by {1} when {0_pronoun} was last recruited. -->
+  <LastRecruitmentDescription>TODO</LastRecruitmentDescription>
+  <!-- EN: Opinion of recruiter -->
+  <OpinionOfRecruiter>TODO</OpinionOfRecruiter>
+  <!-- EN: Recruiter negotiation ability -->
+  <RecruiterNegotiationAbility>TODO</RecruiterNegotiationAbility>
+  <!-- EN: Unwavering loyalty -->
+  <NonRecruitable>TODO</NonRecruitable>
+  <!-- EN: This prisoner is so unwaveringly loyal to their home that they refuse to be recruited entirely. -->
+  <NonRecruitableTip>TODO</NonRecruitableTip>
+  <!-- EN: What type of medicine can be given to this prisoner. -->
+  <MedicineQualityDescriptionPrisoner>TODO</MedicineQualityDescriptionPrisoner>
+
+
+
+
+  <!-- Medical - general -->
+  <!-- EN: Move speed -->
+  <MoveSpeed>Move speed</MoveSpeed>
+  <!-- EN: Efficiency -->
+  <Efficiency>Efficiency</Efficiency>
+  <!-- EN: Part efficiency -->
+  <PartEfficiency>Part efficiency</PartEfficiency>
+  <!-- EN: Body part efficiency -->
+  <BodyPartEfficiency>Body part efficiency</BodyPartEfficiency>
+  <!-- EN: Gone -->
+  <MissingBodyPart>Gone</MissingBodyPart>
+  <!-- EN: Destroyed -->
+  <DestroyedBodyPart>Destroyed</DestroyedBodyPart>
+  <!-- EN: Shattered -->
+  <ShatteredBodyPart>Shattered</ShatteredBodyPart>
+  <!-- EN: Removed -->
+  <RemovedBodyPart>Removed</RemovedBodyPart>
+  <!-- EN: Healthy -->
+  <Healthy>Healthy</Healthy>
+  <!-- EN: In pain -->
+  <InPain>In pain</InPain>
+  <!-- EN: Pain -->
+  <PainLevel>Pain</PainLevel>
+  <!-- EN: Injured -->
+  <Injured>Injured</Injured>
+  <!-- EN: untended injury -->
+  <UntendedInjury>Untended injury</UntendedInjury>
+  <!-- EN: no health conditions -->
+  <NoHealthConditions>no health conditions</NoHealthConditions>
+  <!-- EN: Whole body -->
+  <WholeBody>Whole body</WholeBody>
+  <!-- EN: Data processing -->
+  <DataProcessing>Data processing</DataProcessing>
+  <!-- EN: Communication -->
+  <Communication>Communication</Communication>
+  <!-- EN: Affects -->
+  <Affects>Affects</Affects>
+  <!-- EN: Bleeding -->
+  <BleedingRate>Bleeding</BleedingRate>
+  <!-- EN: death in {0} -->
+  <TimeToDeath>death in {0}</TimeToDeath>
+  <!-- EN: no immediate danger -->
+  <WontBleedOutSoon>no immediate danger</WontBleedOutSoon>
+  <!-- EN: Overview -->
+  <HealthOverview>Overview</HealthOverview>
+  <!-- EN: Operations -->
+  <MedicalOperationsShort>Operations ({0})</MedicalOperationsShort>
+  <!-- EN: Modifications -->
+  <MedicalOperationsMechanoidsShort>Modifications ({0})</MedicalOperationsMechanoidsShort>
+  <!-- EN: Medical operations -->
+  <MedicalOperations>Medical operations</MedicalOperations>
+  <!-- EN: amputate -->
+  <Amputate>amputate</Amputate>
+  <!-- EN: harvest -->
+  <HarvestOrgan>harvest</HarvestOrgan>
+  <!-- EN: remove -->
+  <RemoveOrgan>remove</RemoveOrgan>
+  <!-- EN: memory -->
+  <MemoryLower>memory</MemoryLower>
+  <!-- EN: social interactions -->
+  <SocialInteractionsLower>social interactions</SocialInteractionsLower>
+  <!-- EN: Hunger rate -->
+  <HungerRate>Hunger rate</HungerRate>
+  <!-- EN: Food consumption -->
+  <FoodConsumption>TODO</FoodConsumption>
+  <!-- EN: Tiredness -->
+  <Tiredness>Tiredness</Tiredness>
+  <!-- EN: Pain -->
+  <PainFactor>Pain</PainFactor>
+  <!-- EN: Prevents infection -->
+  <PreventsInfection>Prevents infection</PreventsInfection>
+  <!-- EN: Allow self-tend -->
+  <AllowSelfTend>TODO</AllowSelfTend>
+  <!-- EN: {0} with self-tend enabled will automatically tend to themselves on the spot at {1} the normal efficiency. -->
+  <AllowSelfTendTip>TODO</AllowSelfTendTip>
+  <!-- EN: death in {0} -->
+  <DeathIn>TODO</DeathIn>
+  <!-- EN: Allow medicine -->
+  <AllowMedicine>TODO</AllowMedicine>
+  <!-- EN: What type of medicine can be given to this person. -->
+  <MedicineQualityDescription>TODO</MedicineQualityDescription>
+  <!-- EN: What type of food can be given to this person. -->
+  <FoodRestrictionDescription>TODO</FoodRestrictionDescription>
+
+  <!-- Medical - Body and activities condition -->
+  <!-- EN: None -->
+  <None>None</None>
+  <!-- EN: Very poor -->
+  <VeryPoor>Very poor</VeryPoor>
+  <!-- EN: Poor -->
+  <Poor>Poor</Poor>
+  <!-- EN: Weakened -->
+  <Weakened>Weakened</Weakened>
+  <!-- EN: OK -->
+  <GoodCondition>OK</GoodCondition>
+  <!-- EN: Enhanced -->
+  <Enhanced>Enhanced</Enhanced>
+  <!-- EN: Seriously impaired -->
+  <SeriouslyImpaired>Seriously impaired</SeriouslyImpaired>
+  <!-- EN: Impaired -->
+  <Impaired>Impaired</Impaired>
+  <!-- EN: Slightly impaired -->
+  <SlightlyImpaired>Slightly impaired</SlightlyImpaired>
+  <!-- EN: None -->
+  <NoPain>None</NoPain>
+  <!-- EN: Little -->
+  <LittlePain>Little</LittlePain>
+  <!-- EN: Medium -->
+  <MediumPain>Medium</MediumPain>
+  <!-- EN: Severe -->
+  <SeverePain>Severe</SeverePain>
+  <!-- EN: Extreme -->
+  <ExtremePain>Extreme</ExtremePain>
+
+  <!-- Training tab -->
+  <!-- EN: Trainability -->
+  <Trainability>Trainability</Trainability>
+  <!-- EN: Requires {0} trainability. -->
+  <CannotTrainNotSmartEnough>Requires {0} trainability.</CannotTrainNotSmartEnough>
+  <!-- EN: {0} is too small to train this. -->
+  <CannotTrainTooSmall>{1_labelShort} is too small to train this.</CannotTrainTooSmall>
+
+  <!-- EN: Prerequisite needed: {0} -->
+  <TrainingNeedsPrerequisite>Prerequisite needed: {0}</TrainingNeedsPrerequisite>
+  
+  <!-- Social tab -->
+  <!-- EN: Kidnapped -->
+  <Kidnapped>Kidnapped</Kidnapped>
+  <!-- EN: Lent to {FACTION_name}, returns in {1} -->
+  <Lent>Lent to {FACTION_name}, returns in {1}</Lent>
+  <!-- EN: Missing -->
+  <Missing>Missing</Missing>
+  <!-- EN: slave -->
+  <Slave>Slave</Slave>
+  <!-- EN: Faction leader -->
+  <FactionLeader>Faction leader</FactionLeader>
+  <!-- EN: Opinion of {0} -->
+  <OpinionOf>Opinion of {1_labelShort}</OpinionOf>
+  <!-- EN: {0}'s opinion of me -->
+  <SomeonesOpinionOfMe>{1_labelShort}'s opinion of me</SomeonesOpinionOfMe>
+  <!-- EN: I'm dead -->
+  <IAmDead>I'm dead</IAmDead>
+  <!-- EN: I'm a psychopath -->
+  <IAmPsychopath>I'm a psychopath</IAmPsychopath>
+  
+  <!-- Gear tab -->
+  <!-- EN: Overall armor -->
+  <OverallArmor>Overall armor</OverallArmor>
+  <!-- EN: Mass carried: {0} / {1} kg -->
+  <MassCarried>Mass carried: {0} / {1} kg</MassCarried>
+  <!-- EN: Comfortable temperature range -->
+  <ComfyTemperatureRange>Comfortable temperature range</ComfyTemperatureRange>
+  <!-- EN: Blunt -->
+  <ArmorBlunt>Blunt</ArmorBlunt>
+  <!-- EN: Sharp -->
+  <ArmorSharp>Sharp</ArmorSharp>
+  <!-- EN: Heat -->
+  <ArmorHeat>Heat</ArmorHeat>
+  
+  <!-- Log tab -->
+  <!-- EN: Show all -->
+  <ShowAll>Show all</ShowAll>
+  <!-- EN: Show combat -->
+  <ShowCombat>Show combat</ShowCombat>
+  <!-- EN: Show social -->
+  <ShowSocial>Show social</ShowSocial>
+  <!-- EN: no recent entries -->
+  <NoRecentEntries>no recent entries</NoRecentEntries>
+  <!-- EN: Copy log to the clipboard. -->
+  <CopyLogTip>Copy log to the clipboard.</CopyLogTip>
+
+  <!-- Forming caravan tab -->
+  <!-- EN: Gathering animals -->
+  <FormingCaravanStatus_GatheringAnimals>Gathering animals</FormingCaravanStatus_GatheringAnimals>
+  <!-- EN: Gathering animals (waiting) -->
+  <FormingCaravanStatus_GatheringAnimals_Pause>Gathering animals (waiting)</FormingCaravanStatus_GatheringAnimals_Pause>
+  <!-- EN: Gathering items -->
+  <FormingCaravanStatus_GatheringItems>Gathering items</FormingCaravanStatus_GatheringItems>
+  <!-- EN: Gathering items (waiting) -->
+  <FormingCaravanStatus_GatheringItems_Pause>Gathering items (waiting)</FormingCaravanStatus_GatheringItems_Pause>
+  <!-- EN: Gathering downed people -->
+  <FormingCaravanStatus_GatheringDownedPawns>Gathering downed people</FormingCaravanStatus_GatheringDownedPawns>
+  <!-- EN: Gathering downed people (waiting) -->
+  <FormingCaravanStatus_GatheringDownedPawns_Pause>Gathering downed people (waiting)</FormingCaravanStatus_GatheringDownedPawns_Pause>
+  <!-- EN: Leaving -->
+  <FormingCaravanStatus_Leaving>Leaving</FormingCaravanStatus_Leaving>
+  <!-- EN: Leaving (waiting) -->
+  <FormingCaravanStatus_Leaving_Pause>Leaving (waiting)</FormingCaravanStatus_Leaving_Pause>
+  <!-- EN: Waiting -->
+  <FormingCaravanStatus_Waiting>Waiting</FormingCaravanStatus_Waiting>
+  <!-- EN: Members -->
+  <CaravanMembers>Members</CaravanMembers>
+  <!-- EN: Animals -->
+  <CaravanAnimals>Animals</CaravanAnimals>
+  <!-- EN: To load -->
+  <ItemsToLoad>Items to load</ItemsToLoad>
+  <!-- EN: Loaded -->
+  <LoadedItems>Loaded items</LoadedItems>
+  <!-- EN: pack animals -->
+  <PackAnimalsCountLower>pack animals</PackAnimalsCountLower>
+  <!-- EN: mentally broken -->
+  <InMentalStateCountLower>mentally broken</InMentalStateCountLower>
+
+  <!-- Transporter contents -->
+  <!-- EN: Remove {{0}}x {0} -->
+  <RemoveSliderText>Remove {{0}}x {0}</RemoveSliderText>
+  <!-- EN: Contained items -->
+  <ContainedItems>Contained items</ContainedItems>
+  <!-- EN: Do you really want to remove {0}? -->
+  <ConfirmRemoveItemDialog>Do you really want to remove {0}?</ConfirmRemoveItemDialog>
+  
+  <!-- Quests tab -->
+  <!-- EN: Dismiss this quest and move it to the historical tab.\n\nThe quest can be un-dismissed at any time. Its effects and expiry times will proceed as normal. You won't receive notifications about dismissed quests. -->
+  <DismissQuest>Dismiss this quest and move it to the historical tab.\n\nThe quest can be un-dismissed at any time. Its effects and expiry times will proceed as normal. You won't recieve notifications about dismissed quests.</DismissQuest>
+  <!-- EN: Un-dismiss this quest.\n\nThe quest will be returned to the available or active tab, and notifications will be re-enabled. -->
+  <UnDismissQuest>Un-dismiss this quest.\n\nThe quest will be returned to the available or active tab, and notifications will be re-enabled.</UnDismissQuest>
+  <!-- EN: This quest is here because it was dismissed.\n\nYou can un-dismiss it until it expires. -->
+  <QuestDismissed>This quest is here because it was dismissed.\n\nYou can un-dismiss it until it expires.</QuestDismissed>
+  <!-- EN: Delete this quest and remove it from the quest list forever. -->
+  <DeleteQuest>TODO</DeleteQuest>
+
+  <!-- Animal pen food tab -->
+  <!-- EN: enclose the pen marker to calculate food information -->
+  <PenFoodTab_NotEnclosed>TODO</PenFoodTab_NotEnclosed>
+
+  <!-- EN: Nutrition stockpiled -->
+  <PenFoodTab_StockpileTotal>TODO</PenFoodTab_StockpileTotal>
+  <!-- EN: The total nutrition of stockpiled food in the pen. -->
+  <PenFoodTab_StockpileTotalDescription>TODO</PenFoodTab_StockpileTotalDescription>
+  <!-- EN: Days to stockpile exhaustion -->
+  <PenFoodTab_StockpileEmptyDays>TODO</PenFoodTab_StockpileEmptyDays>
+  <!-- EN: Nutrition consumption exceeds nutrition growth rate in this pen. The animals will eventually eat all the stockpiled food and starve. -->
+  <PenFoodTab_StockpileEmptyDaysDescription>TODO</PenFoodTab_StockpileEmptyDaysDescription>
+
+  <!-- EN: Animal type -->
+  <PenFoodTab_AnimalType>TODO</PenFoodTab_AnimalType>
+  <!-- EN: Count -->
+  <PenFoodTab_Count>TODO</PenFoodTab_Count>
+  <!-- EN: Today -->
+  <PenFoodTab_CurrentDay>TODO</PenFoodTab_CurrentDay>
+  <!-- EN: nutrition -->
+  <PenFoodTab_Nutrition_Unit>TODO</PenFoodTab_Nutrition_Unit>
+  <!-- EN: per day -->
+  <PenFoodTab_NutritionPerDay_Unit>TODO</PenFoodTab_NutritionPerDay_Unit>
+  <!-- EN: Force display animal... -->
+  <PenFoodTab_AddAnimal>TODO</PenFoodTab_AddAnimal>
+
+  <!-- EN: Nutrition growth -->
+  <PenFoodTab_NaturalNutritionGrowthRate>TODO</PenFoodTab_NaturalNutritionGrowthRate>
+  <!-- EN: Growth per season -->
+  <PenFoodTab_GrowthPerSeason>TODO</PenFoodTab_GrowthPerSeason>
+  <!-- EN: Nutrition consumption -->
+  <PenFoodTab_TotalNutritionConsumptionRate>TODO</PenFoodTab_TotalNutritionConsumptionRate>
+  <!-- EN: The average nutrition provided by edible plants in this pen. -->
+  <PenFoodTab_NaturalNutritionGrowthRateDescription>TODO</PenFoodTab_NaturalNutritionGrowthRateDescription>
+  <!-- EN: The nutrition needed by animals currently in this pen.\n\nTo get more food, expand the pen to cover more wild plant growth, or deliver stockpiled food like haygrass to the pen. -->
+  <PenFoodTab_NutritionConsumptionDescription>TODO</PenFoodTab_NutritionConsumptionDescription>
+  <!-- EN: Note: Plant growth rate varies due to seasons, weather, theft by wild animals, and other factors. These calculations are approximations. -->
+  <PenFoodTab_NaturalNutritionGrowthRateSeasonal>TODO</PenFoodTab_NaturalNutritionGrowthRateSeasonal>
+
+  <!-- EN: Total consumption -->
+  <PenFoodTab_NutritionConsumedPerDay_ColumLabel>TODO</PenFoodTab_NutritionConsumedPerDay_ColumLabel>
+  <!-- EN: The total nutrition that will be consumed each day by each type of animal in this pen. -->
+  <PenFoodTab_NutritionConsumedPerDay_ColumnTooltip>TODO</PenFoodTab_NutritionConsumedPerDay_ColumnTooltip>
+  <!-- EN: Daily consumption per {ANIMALDEF_label} -->
+  <PenFoodTab_NutritionConsumedPerDay>TODO</PenFoodTab_NutritionConsumedPerDay>
+  <!-- EN: each {CONSUMEDAMOUNT} -->
+  <PenFoodTab_NutritionConsumedEachAnimalLabel>TODO</PenFoodTab_NutritionConsumedEachAnimalLabel>
+  <!-- EN: Count that could be supported with no other animals in the pen -->
+  <PenFoodTab_AnimalTypeAnimalCapacity>TODO</PenFoodTab_AnimalTypeAnimalCapacity>
+
+  <!-- EN: Edible now -->
+  <PenFoodTab_EdibleNow>TODO</PenFoodTab_EdibleNow>
+
+  <!-- EN: Auto-cut plants in pen -->
+  <PenAutoCut_EnabledCheckbox>TODO</PenAutoCut_EnabledCheckbox>
+  <!-- EN: Automatically mark certain inedible plants to be cut. This makes room for edible plants to grow, which your animals can then eat.\n\nThis auto-designation happens periodically and only applies to certain plants.\n\nThis only works when the pen is enclosed. -->
+  <PenAutoCut_EnabledCheckboxTip>TODO</PenAutoCut_EnabledCheckboxTip>
+
+  <!-- EN: Pen is not enclosed -->
+  <AutocutUnenclosedPen>TODO</AutocutUnenclosedPen>
+  <!-- EN: Pen is not enclosed now, so auto-cut won't occur. -->
+  <AutocutUnenclosedPenTip>TODO</AutocutUnenclosedPenTip>
+
+  <!-- EN: Auto-cut blocking plants -->
+  <WindTurbineAutoCut_EnabledCheckbox>TODO</WindTurbineAutoCut_EnabledCheckbox>
+  
+  <!-- Study tab  -->
+  <!-- EN: Study progress -->
+  <StudyNotesTab_StudyProgress>TODO</StudyNotesTab_StudyProgress>
+  <!-- EN: Ongoing -->
+  <StudyNotesTab_StudyProgressOngoing>TODO</StudyNotesTab_StudyProgressOngoing>
+  <!-- EN: Completed -->
+  <StudyNotesTab_StudyProgressCompleted>TODO</StudyNotesTab_StudyProgressCompleted>
+  <!-- EN: Toggle study -->
+  <StudyNotesTab_ToggleStudy>TODO</StudyNotesTab_ToggleStudy>
+  <!-- EN: No discoveries yet -->
+  <StudyNotesTab_NoDiscoveries>TODO</StudyNotesTab_NoDiscoveries>
+
+  <!-- UNUSED -->
   <RecruitmentDifficulty>Recruitment difficulty</RecruitmentDifficulty>
   <RecruitmentChance>Recruitment chance</RecruitmentChance>
   <RecruitmentChanceExplanation>Recruit difficulty factor: {0}\nMood factor: {1}\nCombined base chance: {2}</RecruitmentChanceExplanation>
   <RecruitmentChanceWithLastRecruiterExplanationPart>\n----------------\nLast recruitment attempt\nRecruiter: {3}\nNegotiation ability factor: {4}\nOpinion factor: {5} ({6})\nFinal chance for {3}: {7}</RecruitmentChanceWithLastRecruiterExplanationPart>
   <RecruitmentLastRecruiterResistanceReduceExplanationPart>\nResistance reduction: {0}</RecruitmentLastRecruiterResistanceReduceExplanationPart>
-  <PrisonerReleasePotentialRelationGains>Relations gain on release</PrisonerReleasePotentialRelationGains>
-  <PrisonerReleaseRelationGainsDesc>The faction relations improvement you will get from the prisoner's faction if you release them. This is affected by the prisoner's health and mental condition.</PrisonerReleaseRelationGainsDesc>
-  <PrisonBreakMTBDays>Prison break interval</PrisonBreakMTBDays>
-  <PrisonBreakMTBDaysDescription>The mean number of days of time awake between prison break attempts. Affected by mood, mobility and time since the last prison break.\n\nThis number ignores time spent sleeping, so the actual average prison break interval will usually be longer.</PrisonBreakMTBDaysDescription>
-  <SlavePrice>Slave price</SlavePrice>
-  <GetsFood>Gets food</GetsFood>
-  <DoctorsCare>Doctors care</DoctorsCare>
-  <GetsMedicine>Gets medicine</GetsMedicine>
-  <ShouldTryToRecruit>Try to recruit</ShouldTryToRecruit>
-  <ConsideredGuilty>Considered guilty (expires in {0})</ConsideredGuilty>
-
-  <!-- Medical - general -->
-  <MoveSpeed>Move speed</MoveSpeed>
-  <Efficiency>Efficiency</Efficiency>
-  <PartEfficiency>Part efficiency</PartEfficiency>
-  <BodyPartEfficiency>Body part efficiency</BodyPartEfficiency>
-  <MissingBodyPart>Gone</MissingBodyPart>
-  <DestroyedBodyPart>Destroyed</DestroyedBodyPart>
-  <ShatteredBodyPart>Shattered</ShatteredBodyPart>
-  <RemovedBodyPart>Removed</RemovedBodyPart>
-  <Healthy>Healthy</Healthy>
-  <InPain>In pain</InPain>
-  <PainLevel>Pain</PainLevel>
-  <Injured>Injured</Injured>
-  <UntendedInjury>Untended injury</UntendedInjury>
-  <NoHealthConditions>no health conditions</NoHealthConditions>
-  <WholeBody>Whole body</WholeBody>
-  <DataProcessing>Data processing</DataProcessing>
-  <Communication>Communication</Communication>
-  <Affects>Affects</Affects>
-  <BleedingRate>Bleeding</BleedingRate>
-  <TimeToDeath>death in {0}</TimeToDeath>
-  <WontBleedOutSoon>no immediate danger</WontBleedOutSoon>
-  <HealthOverview>Overview</HealthOverview>
-  <MedicalOperationsShort>Operations ({0})</MedicalOperationsShort>
-  <MedicalOperationsMechanoidsShort>Modifications ({0})</MedicalOperationsMechanoidsShort>
-  <MedicalOperations>Medical operations</MedicalOperations>
-  <Amputate>amputate</Amputate>
-  <HarvestOrgan>harvest</HarvestOrgan>
-  <RemoveOrgan>remove</RemoveOrgan>
-  <MemoryLower>memory</MemoryLower>
-  <SocialInteractionsLower>social interactions</SocialInteractionsLower>
-  <HungerRate>Hunger rate</HungerRate>
-  <Tiredness>Tiredness</Tiredness>
-  <PainFactor>Pain</PainFactor>
-  <PreventsInfection>Prevents infection</PreventsInfection>
   <SelfTend>Self-tend</SelfTend>
   <SelfTendTip>{0} with self-tend enabled will automatically tend to themselves on the spot at {1} the normal efficiency.</SelfTendTip>
-  
-  <!-- Medical - Body and activities condition -->
-  <None>None</None>
-  <VeryPoor>Very poor</VeryPoor>
-  <Poor>Poor</Poor>
-  <Weakened>Weakened</Weakened>
-  <GoodCondition>OK</GoodCondition>
-  <Enhanced>Enhanced</Enhanced>
-  <SeriouslyImpaired>Seriously impaired</SeriouslyImpaired>
-  <Impaired>Impaired</Impaired>
-  <SlightlyImpaired>Slightly impaired</SlightlyImpaired>
-  <NoPain>None</NoPain>
-  <LittlePain>Little</LittlePain>
-  <MediumPain>Medium</MediumPain>
-  <SeverePain>Severe</SeverePain>
-  <ExtremePain>Extreme</ExtremePain>
-
-  <!-- Training tab -->
-  <Trainability>Trainability</Trainability>
-  <CannotTrainNotSmartEnough>Requires {0} trainability.</CannotTrainNotSmartEnough>
-  <CannotTrainTooSmall>{1_labelShort} is too small to train this.</CannotTrainTooSmall>
-
-  <TrainingNeedsPrerequisite>Prerequisite needed: {0}</TrainingNeedsPrerequisite>
-  
-  <!-- Social tab -->
   <NoRelationships>(no relationships)</NoRelationships>
-  <Kidnapped>Kidnapped</Kidnapped>
-  <Lent>Lent to {FACTION_name}, returns in {1}</Lent>
-  <Missing>Missing</Missing>
-  <Slave>Slave</Slave>
-  <FactionLeader>Faction leader</FactionLeader>
-  <OpinionOf>Opinion of {1_labelShort}</OpinionOf>
-  <SomeonesOpinionOfMe>{1_labelShort}'s opinion of me</SomeonesOpinionOfMe>
-  <IAmDead>I'm dead</IAmDead>
-  <IAmPsychopath>I'm a psychopath</IAmPsychopath>
-  
-  <!-- Gear tab -->
-  <OverallArmor>Overall armor</OverallArmor>
-  <MassCarried>Mass carried: {0} / {1} kg</MassCarried>
-  <ComfyTemperatureRange>Comfortable temperature range</ComfyTemperatureRange>
-  <ArmorBlunt>Blunt</ArmorBlunt>
-  <ArmorSharp>Sharp</ArmorSharp>
-  <ArmorHeat>Heat</ArmorHeat>
-  
-  <!-- Log tab -->
-  <ShowAll>Show all</ShowAll>
-  <ShowCombat>Show combat</ShowCombat>
-  <ShowSocial>Show social</ShowSocial>
-  <NoRecentEntries>no recent entries</NoRecentEntries>
-  <CopyLogTip>Copy log to the clipboard.</CopyLogTip>
-
-  <!-- Forming caravan tab -->
-  <FormingCaravanStatus_GatheringAnimals>Gathering animals</FormingCaravanStatus_GatheringAnimals>
-  <FormingCaravanStatus_GatheringAnimals_Pause>Gathering animals (waiting)</FormingCaravanStatus_GatheringAnimals_Pause>
-  <FormingCaravanStatus_GatheringItems>Gathering items</FormingCaravanStatus_GatheringItems>
-  <FormingCaravanStatus_GatheringItems_Pause>Gathering items (waiting)</FormingCaravanStatus_GatheringItems_Pause>
   <FormingCaravanStatus_GatheringSlaves>Gathering slaves</FormingCaravanStatus_GatheringSlaves>
   <FormingCaravanStatus_GatheringSlaves_Pause>Gathering slaves (waiting)</FormingCaravanStatus_GatheringSlaves_Pause>
-  <FormingCaravanStatus_GatheringDownedPawns>Gathering downed people</FormingCaravanStatus_GatheringDownedPawns>
-  <FormingCaravanStatus_GatheringDownedPawns_Pause>Gathering downed people (waiting)</FormingCaravanStatus_GatheringDownedPawns_Pause>
-  <FormingCaravanStatus_Leaving>Leaving</FormingCaravanStatus_Leaving>
-  <FormingCaravanStatus_Leaving_Pause>Leaving (waiting)</FormingCaravanStatus_Leaving_Pause>
-  <FormingCaravanStatus_Waiting>Waiting</FormingCaravanStatus_Waiting>
-  <CaravanMembers>Members</CaravanMembers>
-  <CaravanAnimals>Animals</CaravanAnimals>
-  <ItemsToLoad>Items to load</ItemsToLoad>
-  <LoadedItems>Loaded items</LoadedItems>
-  <PackAnimalsCountLower>pack animals</PackAnimalsCountLower>
-  <InMentalStateCountLower>mentally broken</InMentalStateCountLower>
-
-  <!-- Transporter contents -->
-  <RemoveSliderText>Remove {{0}}x {0}</RemoveSliderText>
-  <ContainedItems>Contained items</ContainedItems>
-  <ConfirmRemoveItemDialog>Do you really want to remove {0}?</ConfirmRemoveItemDialog>
-  
-  <!-- Quests tab -->
-  <DismissQuest>Dismiss this quest and move it to the historical tab.\n\nThe quest can be un-dismissed at any time. Its effects and expiry times will proceed as normal. You won't recieve notifications about dismissed quests.</DismissQuest>
-  <UnDismissQuest>Un-dismiss this quest.\n\nThe quest will be returned to the available or active tab, and notifications will be re-enabled.</UnDismissQuest>
-  <QuestDismissed>This quest is here because it was dismissed.\n\nYou can un-dismiss it until it expires.</QuestDismissed>
 
 </LanguageData>

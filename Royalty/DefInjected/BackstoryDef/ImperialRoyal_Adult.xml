@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: [PAWN_nameDef] managed [PAWN_possessive] family's investments in the arts.\n\n[PAWN_pronoun] chose artists to patronize and worked with them to produce the expressions that most glorify [PAWN_possessive] family, the Imperial church, and the Empire itself. -->
+  <ArtsPatron54.description>[PAWN_nameDef] kümmerte sich um die finanziellen Mittel, die [PAWN_possessive]e Familie in die Kunst investierte.\n\n[PAWN_pronoun] förderte und arbeitete mit Künstlern zusammen, um [PAWN_possessive]e Familie, die Reichskirche und das Reich selbst so glorreich wie möglich darzustellen.</ArtsPatron54.description>
+  <!-- EN: arts patron -->
+  <ArtsPatron54.title>Kunstmäzen</ArtsPatron54.title>
+  <ArtsPatron54.titleFemale>Kunstmäzenin</ArtsPatron54.titleFemale>
+  <!-- EN: patron -->
+  <ArtsPatron54.titleShort>Mäzen</ArtsPatron54.titleShort>
+  <ArtsPatron54.titleShortFemale>Mäzenin</ArtsPatron54.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef]'s family had more children than they had proper titles to inherit. Being of low rank in the birth order, [PAWN_nameDef] was given the honorary title of beastmaster.\n\n[PAWN_nameDef] managed the family's extensive menagerie. While [PAWN_pronoun] never worked hands-on with the beasts, [PAWN_pronoun] connected with them. Few others appreciated [PAWN_objective] the way they did. -->
+  <Beastmaster67.description>[PAWN_nameDef]'s Familie hatte sehr viele Kinder, aufgrunddessen konnte nicht jedes Kind einen ordentlichen Titel erben. Da [PAWN_nameDef] in der Geburtsreihenfolge ganz unten war, erhielt [PAWN_pronoun] den Ehrentitel eines Bestienmeisters.\n\n[PAWN_nameDef] kümmerte sich um die umfangreiche Menagerie der Familie. Obwohl [PAWN_pronoun] nie direkt mit den Bestien gearbeitet hat, hat [PAWN_pronoun] eine Verbindung zu ihnen aufgebaut. Wenige andere schätzten [PAWN_objective] auf ihre Weise.</Beastmaster67.description>
+  <!-- EN: beastmaster -->
+  <Beastmaster67.title>Bestienmeister</Beastmaster67.title>
+  <Beastmaster67.titleFemale>Bestienmeisterin</Beastmaster67.titleFemale>
+  <!-- EN: beastmaster -->
+  <Beastmaster67.titleShort>Bestienmeister</Beastmaster67.titleShort>
+  <Beastmaster67.titleShortFemale>Bestienmeisterin</Beastmaster67.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] held the position of landworker in [PAWN_possessive] royal house. [PAWN_pronoun] managed the family's lands and all the resources on them - both agricultural and mineral.\n\nThough [PAWN_pronoun] would never work the machines [PAWN_objective]self, managing these enterprises required learning the methods of farming and mining in detail. -->
+  <Landworker98.description>[PAWN_nameDef] hatte die Position eines Landarbeiters in [PAWN_possessive]em Königshaus inne. [PAWN_pronoun] verwaltete die Ländereien der Familie und alle darauf befindlichen Ressourcen - sowohl landwirtschaftliche als auch mineralische.\n\nObwohl [PAWN_pronoun] die Maschinen nie selbst bedienen würde, verlangte die Verwaltung dieser Unternehmen, dass [PAWN_pronoun] die Methoden der Landwirtschaft und des Bergbaus bis ins Detail kennen lernen musste.</Landworker98.description>
+  <!-- EN: landworker -->
+  <Landworker98.title>Landarbeiter</Landworker98.title>
+  <Landworker98.titleFemale>Landarbeiterin</Landworker98.titleFemale>
+  <!-- EN: landworker -->
+  <Landworker98.titleShort>Landarbeiter</Landworker98.titleShort>
+  <Landworker98.titleShortFemale>Landarbeiterin</Landworker98.titleShortFemale>
+  
+  <!-- EN: When [PAWN_nameDef]'s family's ally was killed, and [PAWN_possessive] young son inherited his throne, [PAWN_nameDef] was appointed as regent to rule in the child's stead.\n\n[PAWN_pronoun] oversaw diverse matters of house and title, from finances to war to greedy relatives intent on usurping the throne. [PAWN_nameDef] never abused [PAWN_possessive] position. -->
+  <Regent9.description>Als der Verbündete von [PAWN_nameDef]'s Familie getötet wurde und [PAWN_possessive] kleiner Sohn den Thron erbte, wurde [PAWN_nameDef] zum Regenten ernannt, um an [PAWN_possessive]er Stelle zu regieren.\n\n[PAWN_pronoun] beaufsichtigte verschiedene Angelegenheiten in Bezug auf Haus und Titel, von Finanzen über Krieg bis hin zu gierigen Verwandten, die den Thron an sich reißen wollten. [PAWN_nameDef] selbst hat [PAWN_possessive]e Position nie missbraucht.</Regent9.description>
+  <!-- EN: regent -->
+  <Regent9.title>Regent</Regent9.title>
+  <Regent9.titleFemale>Regentin</Regent9.titleFemale>
+  <!-- EN: regent -->
+  <Regent9.titleShort>Regent</Regent9.titleShort>
+  <Regent9.titleShortFemale>Regentin</Regent9.titleShortFemale>
+  
+  <!-- EN: As soon as [PAWN_pronoun] was old enough, [PAWN_nameDef] was given the post of spymaster for [PAWN_possessive] house. [PAWN_possessive] cold, calculating nature made [PAWN_objective] a natural at the arts of blade, poison, and betrayal. -->
+  <Spymaster41.description>Als [PAWN_pronoun] alt genug war, erhielt [PAWN_nameDef] den Posten des Meisterspions für [PAWN_possessive] Haus. [PAWN_possessive]e kalte, berechnende Art machte [PAWN_objective] zu einem Naturtalent in den Künsten der Klinge, des Giftes und des Verrats.</Spymaster41.description>
+  <!-- EN: spymaster -->
+  <Spymaster41.title>Meisterspion</Spymaster41.title>
+  <Spymaster41.titleFemale>Meisterspionin</Spymaster41.titleFemale>
+  <!-- EN: spymaster -->
+  <Spymaster41.titleShort>Meisterspion</Spymaster41.titleShort>
+  <Spymaster41.titleShortFemale>Meisterspionin</Spymaster41.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was warmaster to a mid-level royal house. [PAWN_pronoun] oversaw military aspects of the family's strategy.\n\nOn the rare occasion a battle occurred, [PAWN_nameDef] directed the military commanders. -->
+  <Warmaster54.description>[PAWN_nameDef] war Kriegsmeister eines mittelständischen Königshauses. [PAWN_pronoun] überwachte die militärischen Aspekte der Familienpolitik.\n\nIn den seltenen Fällen, in denen eine Schlacht stattfand, leitete [PAWN_nameDef] die Kommandanten des Militärs.</Warmaster54.description>
+  <!-- EN: warmaster -->
+  <Warmaster54.title>Kriegsherr</Warmaster54.title>
+  <Warmaster54.titleFemale>Kriegsherrin</Warmaster54.titleFemale>
+  <!-- EN: warmaster -->
+  <Warmaster54.titleShort>Kriegsherr</Warmaster54.titleShort>
+  <Warmaster54.titleShortFemale>Kriegsherrin</Warmaster54.titleShortFemale>
+  
+</LanguageData>

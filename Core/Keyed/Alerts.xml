@@ -1,147 +1,338 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
+  <!-- EN: Click to jump to problem -->
   <ClickToJumpToProblem>Kliknite da skočite do problema</ClickToJumpToProblem>
 
+  <!-- EN: Minor break risk -->
   <BreakRiskMinor>Manji rizik od nervnog sloma</BreakRiskMinor>
+  <!-- EN: Major break risk -->
   <BreakRiskMajor>Veći rizik od nervnog sloma</BreakRiskMajor>
+  <!-- EN: Extreme break risk -->
   <BreakRiskExtreme>Ogroman rizik od nervnog sloma</BreakRiskExtreme>
+  <!-- EN: These colonists are in a poor mood and may have a minor mental break at any time:\n{0} -->
   <BreakRiskMinorDesc>Ovi kolonisti su loše raspoloženi i mogli bi svakog časa doživeti manji nervni slom:\n\n{0}</BreakRiskMinorDesc>
+  <!-- EN: These colonists are in a very poor mood and may have a major mental break at any time:\n{0} -->
   <BreakRiskMajorDesc>Ovi kolonisti su veoma loše raspoloženi i mogli bi svakog časa doživeti veći nervni slom:\n\n{0}</BreakRiskMajorDesc>
+  <!-- EN: These colonists are critically stressed and may have an extreme (and possibly violent) mental break at any moment:\n{0} -->
   <BreakRiskExtremeDesc>Ovi kolonisti su pod velikim stresom i mogli bi svakog časa doživeti ogroman (i potencijalno nasilan) nervni slom:\n\n{0}</BreakRiskExtremeDesc>
+  <!-- EN: Check these colonists' Needs tab to see what's bothering them.\n\nTo make colonists feel better, you can do things like make them fancy meals, give them more recreation hours per day and nicer recreation objects, place them in beautiful environments, have them drink and smoke, and much more. -->
   <BreakRiskDescEnding>Proverite potrebe kolonista kako biste videli šta ih muči.\n\nKako biste oraspoložili koloniste, možete da im spremate lepe obroke, da im dajete više sati dnevno za rekreaciju, kao i bolje rekreacione prostorije. Možete ih smestiti u prelepa okruženja i dozvoliti im da piju i puše i još šta god da im je volja.</BreakRiskDescEnding>
 
+  <!-- EN: Colonist needs rescue -->
   <ColonistNeedsRescue>Kolonisti je potrebna pomoć</ColonistNeedsRescue>
+  <!-- EN: Colonists need rescue -->
   <ColonistsNeedRescue>Kolonistima je potrebna pomoć</ColonistsNeedRescue>
+  <!-- EN: These colonists are incapacitated on the ground:\n{0}\nSend another colonist to rescue them and carry them back to bed.\n\n(To rescue, select another colonist, then right click on the victim and select Rescue.) -->
   <ColonistsNeedRescueDesc>Kolonisti su onesposobljeni na zemlji:\n\n{0}\nPošaljite još jednog kolonistu da im pomogne i odnese ih u krevet.\n\n(Da biste ih spasili, izaberite drugog kolonistu, kliknite desnim klikom na žrtvu i izaberite Spasi.</ColonistsNeedRescueDesc>
+  <!-- EN: These colonists are incapacitated on the ground:\n{0}\n\nSend another colonist to rescue them and carry them back to bed.\n\n(To rescue, select another colonist, then press the left trigger button on the victim and select Rescue.) -->
+  <ColonistsNeedRescueDescController>TODO</ColonistsNeedRescueDescController>
 
+  <!-- EN: Need defenses -->
   <NeedDefenses>Potrebna odbrana</NeedDefenses>
+  <!-- EN: You've been here some time and have probably been seen. Pirate raids will start soon.\n\nYou should prepare defenses, like sandbags or traps. -->
   <NeedDefensesDesc>Ovde ste neko vreme i verovatno ste primećeni. Gusari će uskoro početi da pljačkaju.\n\nTrebalo bi pripremiti neku odbranu, poput vreća peska ili zamki.</NeedDefensesDesc>
 
+  <!-- EN: Need doctor -->
   <NeedDoctor>Potreban je Doktor</NeedDoctor>
+  <!-- EN: These colonists need medical care, but you have no healthy colonists assigned as doctors.\n{0}\n\nAssign a healthy colonist to the Doctor work type. If left untreated, wounds may never heal properly and may become permanent. -->
   <NeedDoctorDesc>Ovim kolonistima je potrebna medicinska pomoć, ali nijedan kolonista nije na poziciji Doktora.\n\n{0}\nPostavite zdravog kolonistu na poziciju Doktora. Ako ne budu tretirani, rane verovatno nikad neće pravilno zarasti i mogu ostati trajne.</NeedDoctorDesc>
 
+  <!-- EN: Need miner -->
   <NeedMiner>Potreban je Rudar</NeedMiner>
+  <!-- EN: You have designated some rocks to be mined, but no colonist has the Mining work type.\n\nAssign a colonist the Mining work type. -->
   <NeedMinerDesc>Izabrali ste neko kamenje koje treba biti iskopano, ali nijedan kolonista nije Rudar.\n\nPostavite kolonistu na poziciju Rudara.</NeedMinerDesc>
 
+  <!-- EN: Need warden -->
   <NeedWarden>Potreban je Upravnik Zatvora</NeedWarden>
+  <!-- EN: You have a prisoner, but no colonist has the Warden work type.\n\nAssign a colonist the Warden work type. -->
   <NeedWardenDesc>Imate zatvorenika, ali nijedan kolonista nije Upravnik Zatvora.\n\nPostavite kolonistu na poziciju Upravnika Zatvora.</NeedWardenDesc>
 
+  <!-- EN: Low food -->
   <LowFood>Manjak hrane</LowFood>
+  <!-- EN: You are dangerously low on food.\n\n    Full bars worth of food in storage: {0}\n    Colonists and prisoners getting food: {1}\n    Days worth of food in storage: {2}\n\nGrow, buy, find, or kill some food. -->
   <LowFoodDesc>Imate opasno niske rezerve hrane.\n\n    Broj mera hrane u zalihama: {0}\n    Kolonisti i zatvorenici dobijaju hrane: {1}\n    Trajanje hrane iz zaliha u danima: {2}\n\nUzgajite, kupite, pronađite ili ubijte nešto za jelo.</LowFoodDesc>
 
+  <!-- EN: Low medicine -->
   <LowMedicine>Manjak lekova</LowMedicine>
+  <!-- EN: You only have {0} medications left in storage.\n\nBuy more medicine from traders. -->
   <LowMedicineDesc>Imate još samo {0} lek(ova) u zalihama.\n\nKupite još lekova od trgovaca.</LowMedicineDesc>
+  <!-- EN: You have no medicine left in storage.\n\nBuy more medicine from traders. -->
   <NoMedicineDesc>Nemate više lekova u zalihama.\n\nKupite još lekova od trgovaca.</NoMedicineDesc>
   
+  <!-- EN: Need colonist beds -->
   <NeedColonistBeds>Potrebni kreveti za koloniste</NeedColonistBeds>
+  <!-- EN: You have more colonists than you have colonist beds. Someone will lack a place to sleep.\n\nEither make more beds, or change a prisoner bed to a colonist bed.\n\nIf you have no resources, sleeping spots are free and can be placed instantly. -->
   <NeedColonistBedsDesc>Imate više kolonista nego kreveta za koloniste. Neko neće imati gde da spava.\n\nIli napravite još kreveta, ili neke krevete za zatvorenike prebacite kolonistima.\n\nAko nemate resurse, mesta za spavanje su besplatna i mogu se odmah postaviti.</NeedColonistBedsDesc>
   
+  <!-- EN: Colonist left unburied -->
   <AlertColonistLeftUnburied>Kolonista je nesahranjen</AlertColonistLeftUnburied>
+  <!-- EN: A colonist is left unburied.\n\nThis may negatively affect your colonists' mood. -->
   <AlertColonistLeftUnburiedDesc>Kolonista je ostao nesahranjen.\n\nOvo može uticati negativno na raspoloženje kolonista.</AlertColonistLeftUnburiedDesc>
 
+  <!-- EN: Tattered apparel -->
+  <AlertTatteredApparel>Poderana odeća</AlertTatteredApparel>
+  <!-- EN: These colonists are wearing tattered apparel, which is making them sad:\n{0}\n\nGet them some apparel that isn't so badly damaged.\n\nYou can tailor apparel at a crafting spot or tailoring table, or buy it from traders. -->
+  <AlertTatteredApparelDesc>Ovi kolonisti nose poderanu odeću što ih čini tužnim:\n\n{0}\nNabavite im odeću koja nije toliko oštećena.\n\nMožete im skrojiti odeću na zanatskom mestu, na krojačkom stolu ili je možete kupiti od trgovaca.</AlertTatteredApparelDesc>
+
+  <!-- EN: Unhappy nudity -->
+  <AlertUnhappyNudity>Tužna golotinja</AlertUnhappyNudity>
+  <!-- EN: These colonists are nude and not happy about it:\n{0}\n\nGet them some clothes.\n\nYou can tailor apparel at a crafting spot or tailoring table, or buy it from traders. -->
+  <AlertUnhappyNudityDesc>Ovi kolonisti su goli i nisu srećni povodom toga:\n\n{0}\nNabavite im odeću.\n\nMožete im skrojiti odeću na zanatskom mestu, na krojačkom stolu ili je možete kupiti od trgovaca.</AlertUnhappyNudityDesc>
+
+  <!-- EN: Starvation -->
+  <Starvation>Glad</Starvation>
+  <!-- EN: These colonists are starving:\n{0}\n\nGet them some food. -->
+  <StarvationDesc>Ovi kolonisti umiru od gladi:\n\n{0}\nNabavite im hranu.</StarvationDesc>
+
+  <!-- EN: Animal starvation -->
+  <StarvationAnimals>Glad životinja</StarvationAnimals>
+  <!-- EN: These colony animals are starving:\n{0}\n\nGet them some food. -->
+  <StarvationAnimalsDesc>Životinje kolonija gladuju:\n\n{0}\nNabavite im hranu.</StarvationAnimalsDesc>
+
+  <!-- EN: Exhaustion -->
+  <Exhaustion>Umor</Exhaustion>
+  <!-- EN: These colonists are exhausted and need rest:\n{0}\n\nGet them some rest. They'll need a bed marked for colonist use. Also, make sure they're not drafted. -->
+  <ExhaustionDesc>Ovi kolonisti su umorni i potreban im je odmor:\n\n{0}\nDajte im odmora. Potreban im je krevet za koloniste. Pritom utvrdite da nisu regrutovani.</ExhaustionDesc>
+
+  <!-- EN: Need food hopper -->
+  <NeedFoodHopper>Potreban rezervoar za hranu</NeedFoodHopper>
+  <!-- EN: You have a nutrient dispenser with no hopper next to it.\n\nTo work, paste dispensers must draw from an adjacent hopper filled with raw food.\n\nBuild a hopper adjacent to the dispenser. -->
+  <NeedFoodHopperDesc>Imate dozator hranljivih sastojaka bez rezervoara za hranu.\n\nDa bi radilo, postavite dozator tako da povlači sirovu hranu iz susednog rezervoara.\n\nNapravite rezervoar pored dozatora.</NeedFoodHopperDesc>
+
+  <!-- EN: Need meal source -->
+  <NeedMealSource>Potreban izvor za obroke</NeedMealSource>
+  <!-- EN: You have no way of preparing proper meals from raw food.\n\nBuild a stove, campfire, or nutrient dispenser.\n\n(It cannot be in a prison cell, otherwise colonists cannot use it.) -->
+  <NeedMealSourceDesc>Nemate način da spremite pravi obrok sa sirovom hranom.\n\nNapravite šporet, logorsku vatru ili dozator hranljivih sastojaka.\n\n(To ne može biti u zatvorskoj ćeliji, jer ga tako kolonisti ne mogu koristiti.)</NeedMealSourceDesc>
+
+  <!-- EN: Need recreation variety -->
+  <NeedJoySource>Potrebna raznolikost za rekreaciju</NeedJoySource>
+  <!-- EN: There are only {0} different recreation types available in {1}, but at the current expectations level ({2}), colonists need {3} different kinds of recreation to remain satisfied. Provide recreation variety supplying a new, different kind of recreation.\n\n{4}\n\n{5}\n\nNote: You can check the recreation type of any item in its stats page, accessible with the 'i' button. -->
+  <NeedJoySourceDesc>Postoji samo {0} različitih vidova rekreacije u {1}, ali na trenutnom nivou očekivanja ({2}), kolonistima je potrebno {3} različitih vidova rekreacije kako bi ostali zadovoljni. Omogućite raznolikost rekreacije tako što ćete prirediti novi, drugačiji vid rekreacije.\n\n{4}\n\n{5}\n\nNapomena: Možete pogledati vid rekreacije za svaki predmet na njegovoj stranici podataka, pritiskom tastera 'i' .</NeedJoySourceDesc>
+  <!-- EN: Available recreation types -->
+  <AvailableRecreationTypes>Dostupni vidovi rekreacije</AvailableRecreationTypes>
+  <!-- EN: Missing recreation types -->
+  <MissingRecreationTypes>Vidovi rekreacije koji nedostaju</MissingRecreationTypes>
+  <!-- EN: At current expectations ({0}), each tolerance falls by {1} per day awake. Having {2} recreation types is recommended. -->
+  <CurrentExpectationsAndRecreation>Po trenutnom očekivanju ({0}), svaka tolerancija pada za {1} po danu. Preporučljivo je imati {2} vid(ov)a rekreacije.</CurrentExpectationsAndRecreation>
+  <!-- EN: bored -->
+  <bored>dosadno</bored>
+
+  <!-- EN: Boredom -->
+  <Boredom>Dosada</Boredom>
+  <!-- EN: These people are either in need of recreation or are assigned to recreation, but are bored of every available source of recreation:\n\n{0}\n\nGet them some more recreation variety.\n\nCurrently available recreation types for {PAWN_labelShort}:\n{2} -->
+  <BoredomDesc>Ovim osobama je potrebna rekreacija ili su već postavljeni za rekreaciju, ali im je svaki dostupan vid rekreacije dosadan:\n\n{0}\n\nOmogućite im raznolikost u rekreaciji.\n\nTrenutno dostupni vidovi rekreacije za {PAWN_labelShort}:\n\n{2}</BoredomDesc>
+
+  <!-- EN: Need batteries -->
+  <NeedBatteries>Potrebne baterije</NeedBatteries>
+  <!-- EN: You have a solar or wind generator, but no batteries. You'll lose power every time the sun goes down or the wind calms. -->
+  <NeedBatteriesDesc>Imate solarni ili aero generator, ali nemate baterije. To znači da gubite struju svaki put kad zađe sunce ili kada vetar stane.\n\nSagradite bateriju ili dve kako biste održali struju.</NeedBatteriesDesc>
+  <!-- EN: Build a battery or two to guarantee sustained power. -->
+  <NeedBatteriesResearchedDesc>TODO</NeedBatteriesResearchedDesc>
+  <!-- EN: Research batteries and build a couple to guarantee sustained power. -->
+  <NeedBatteriesNotResearchedDesc>TODO</NeedBatteriesNotResearchedDesc>
+
+  <!-- EN: Brawler has ranged weapon -->
+  <BrawlerHasRangedWeapon>Kavgadžija ima streljačko oružje</BrawlerHasRangedWeapon>
+  <!-- EN: One of your colonists has the Brawler personality trait, but is carrying a ranged weapon. This will make them very unhappy. -->
+  <BrawlerHasRangedWeaponDesc>Jedan od vaših kolonista ima ličnost Kavgadžije, ali nosi streljačko oružje. Ovo ga neće učiniti srećnim.</BrawlerHasRangedWeaponDesc>
+
+  <!-- EN: Shield user has ranged weapon -->
+  <ShieldUserHasRangedWeapon>Korisnik štita ima streljačko oružje</ShieldUserHasRangedWeapon>
+  <!-- EN: One of your colonists has a shield belt and is carrying a ranged weapon. They will not be able to fire their weapon through the shield (except at targets who are already touching them). -->
+  <ShieldUserHasRangedWeaponDesc>Jedan od vaših kolonista ima zaštitni pojas i nosi streljačko oružje. Neće moći da pucaju iz oružja kroz štit (osim na mete koje ih već dodiruju).</ShieldUserHasRangedWeaponDesc>
+
+  <!-- EN: Need research project -->
+  <NeedResearchProject>Potreban projekat za istraživanje</NeedResearchProject>
+  <!-- EN: You have the equipment to do research but have not selected a project.\n\n(Click to open the research menu.) -->
+  <NeedResearchProjectDesc>Imate opremu za istraživanje, ali niste izabrali projekat.\n\nOtvorite meni za istraživanja i izaberite projekat.</NeedResearchProjectDesc>
+
+  <!-- EN: 1 colonist idle -->
+  <ColonistIdle>TODO</ColonistIdle>
+  <!-- EN: {0} colonists idle -->
+  <ColonistsIdle>{0} kolonista nema posao</ColonistsIdle>
+  <!-- EN: These colonists are wandering idly:\n{0}\n\nYou should probably find them something productive to do. -->
+  <ColonistsIdleDesc>Ovi kolonisti tumaraju bez posla:\n\n{0}\nTrebalo bi da im nađete neki produktivan posao.</ColonistsIdleDesc>
+  
+  <!-- EN: Caravan idle -->
+  <CaravanIdle>Karavan nije upošljen</CaravanIdle>
+  <!-- EN: These caravans are waiting for you to set their next destination:\n{0} -->
+  <CaravanIdleDesc>Ovi karavani čekaju da im odredite narednu destinaciju:\n\n{0}</CaravanIdleDesc>
+
+  <!-- EN: Medical treatment needed -->
+  <ColonistNeedsTreatment>Kolonistima je potreban tretman</ColonistNeedsTreatment>
+  <!-- EN: These people need medical treatment. Without it, they may die of their wounds, or their wounds may become permanent.\n{0}\n\nTreat them by sending them to a medical bed.\n\n(First, assign a medical bed by selecting it and toggling it into a medical bed. Then, select the wounded person and right-click on the medical bed to make them a patient.) -->
+  <ColonistNeedsTreatmentDesc>Ovim kolonistima je potreban medicinski tretman. Bez njega, mogu podleći ranama ili im rane mogu ostati trajne.\n\n{0}\nTretirajte ih tako što ćete ih poslati na medicinski krevet.\n\n(Prvo, dodelite medicinski krevet klikom na običan krevet i prebacite ga u medicinski krevet. Potom, izaberite povređene koloniste i desnim klikom na medicinski krevet ih učinite pacijentima.)</ColonistNeedsTreatmentDesc>
+  <!-- EN: These people need medical treatment. Without it, they may die of their wounds, or their wounds may become permanent.\n{0}\n\nTreat them by sending them to a medical bed.\n\n(First, assign a medical bed by selecting it and toggling it into a medical bed. Then, select the wounded person and press the left trigger button on the medical bed to make them a patient.) -->
+  <ColonistNeedsTreatmentDescController>TODO</ColonistNeedsTreatmentDescController>
+
+  <!-- EN: Hypothermia -->
+  <AlertHypothermia>Hipotermija</AlertHypothermia>
+  <!-- EN: These colonists are suffering from hypothermia:\n{0}\n\nMake sure their clothing is appropriate for the season and that indoor spaces are properly heated. -->
+  <AlertHypothermiaDesc>Ovi kolonisti pate od hipotermije:\n\n{0}\nPobrinite se da im je odeća prikladna za godišnja doba i da su zatvorene prostorije adekvatno zagrejane.</AlertHypothermiaDesc>
+  
+  <!-- EN: {0} patients await medical operation -->
+  <PatientsAwaitingMedicalOperation>{0} pacijenata čeka na medicinski zahvat</PatientsAwaitingMedicalOperation>
+  <!-- EN: These patients await medical operation:\n{0}\n\nMake sure you have all necessary medical tools and a free doctor available. -->
+  <PatientsAwaitingMedicalOperationDesc>Ovi pacijenti čekaju na medicinski zahvat:\n\n{0}\nPobrinite se da imate sve potrebne medicinske instrumente, kao i slobodnog Doktora.</PatientsAwaitingMedicalOperationDesc>
+
+  <!-- EN: Fire! -->
+  <FireInHomeArea>Požar!</FireInHomeArea>
+  <!-- EN: There is a fire in the home area. -->
+  <FireInHomeAreaDesc>Požar u zoni kuća.</FireInHomeAreaDesc>
+
+  <!-- EN: Medical emergency -->
+  <PawnsWithLifeThreateningDisease>Medicinska uzbuna</PawnsWithLifeThreateningDisease>
+  <!-- EN: People are at risk of death because of severe illness:\n{0}\n\nMake sure that they get the best medical care possible. -->
+  <PawnsWithLifeThreateningDiseaseDesc>Ljudi su u životnoj opasnosti zbog nekoliko ozbiljnih bolesti:\n\n{0}\nPobrinite se da dobiju najbolju moguću medicinsku negu.</PawnsWithLifeThreateningDiseaseDesc>
+  <!-- EN: People are at risk for death because of severe illness:\n{0}\n\nIf possible, consider amputating or replacing infected limbs in order to keep colonists alive. -->
+  <PawnsWithLifeThreateningDiseaseAmputationDesc>Ljudi su u životnoj opasnosti zbog nekoliko ozbiljnih bolesti:\n\n{0}\nAko je moguće, razmislite o amputaciji ili zameni inficiranih udova kako bi kolonisti preživeli.</PawnsWithLifeThreateningDiseaseAmputationDesc>
+
+  <!-- EN: Billiards needs space -->
+  <BilliardsNeedsSpace>Potreban prostor za bilijar</BilliardsNeedsSpace>
+  <!-- EN: One of your billiards table is adjacent to an obstruction that will prevent colonists from using it.\n\nA billiards table needs clear space around it on all sides to be usable. -->
+  <BilliardsNeedsSpaceDesc>Jedan od stolova za bilijar je preprečen, što onemogućava kolonistima da ga koriste.\n\nStolu za bilijar je potreban prostor sa svih strana da bi se mogao koristiti.</BilliardsNeedsSpaceDesc>
+
+  <!-- EN: Chess table needs chairs -->
+  <ChessTablesNeedChairs>TODO</ChessTablesNeedChairs>
+  <!-- EN: One of your chess tables does not have any adjacent chairs.\n\nBuild adjacent chairs or stools to allow your colonists to use the chess table. Up to two people can use a chess table at once. -->
+  <ChessTablesNeedChairsDesc>TODO</ChessTablesNeedChairsDesc>
+
+  <!-- EN: Poker table needs chairs -->
+  <PokerTablesNeedChairs>TODO</PokerTablesNeedChairs>
+  <!-- EN: One of your poker tables does not have any adjacent chairs.\n\nBuild adjacent chairs or stools to allow your colonists to use the poker table. Up to eight people can use a poker table at once. -->
+  <PokerTablesNeedChairsDesc>TODO</PokerTablesNeedChairsDesc>
+
+  <!-- EN: Hunter has shield and ranged weapon -->
+  <HunterHasShieldAndRangedWeapon>Lovac ima štit i streljačko oružje</HunterHasShieldAndRangedWeapon>
+  <!-- EN: One of your hunters is using a ranged weapon and wearing a shield belt which prevents shooting at range.\n\nThey won't be able to hunt unless the shield is removed. -->
+  <HunterHasShieldAndRangedWeaponDesc>Jedan od vaših lovaca koristi streljačko oružje i nosi zaštitni pojas, što ga sprečava da puca sa daljine.\n\nOni neće moći da love dok ne skinu štit.</HunterHasShieldAndRangedWeaponDesc>
+
+  <!-- EN: Need warm clothes -->
+  <NeedWarmClothes>Potrebna je topla odeća</NeedWarmClothes>
+  <!-- EN: At least {0} of your colonists will lack warm clothes when the cold season comes. -->
+  <NeedWarmClothesDesc1>Bar {0} vaših kolonista neće imati toplu odeću kada dođu hladna godišnja doba.</NeedWarmClothesDesc1>
+  <!-- EN: All of your colonists will lack warm clothes when the cold season comes. -->
+  <NeedWarmClothesDesc1All>Niko od vaših kolonista neće imati toplu odeću kada dođu hladna godišnja doba.</NeedWarmClothesDesc1All>
+  <!-- EN: The outdoor temperature is going to reach {0}.\n\nYou can tailor warm clothes at the tailoring bench, or buy them from traders. -->
+  <NeedWarmClothesDesc2>Spoljašnja temperatura će dostići {0}.\n\nToplu odeću možete skrojiti na krojačkom stolu, ili je kupiti od trgovaca.</NeedWarmClothesDesc2>
+
+  <!-- EN: Immobile caravan -->
+  <ImmobileCaravan>Nepokretan karavan</ImmobileCaravan>
+  <!-- EN: One of your caravans is immobile because it carries too much.\n\nYou can make the caravan mobile again by abandoning some items in the ITEMS tab. -->
+  <ImmobileCaravanDesc>Jedan od vaših karavana je nepokretan jer je preopterećen.\n\nMožete karavan učiniti pokretnim tako što ćete napustiti neke predmete iz liste PREDMETI.</ImmobileCaravanDesc>
+
+  <!-- EN: Building unusable due to roof -->
+  <BuildingCantBeUsedRoofed>Gradnja je onemogućena zbog krova</BuildingCantBeUsedRoofed>
+  <!-- EN: One or more of your buildings can only be used if not roofed, but there is a roof over it. The building(s) won't be usable until you remove the roof. -->
+  <BuildingCantBeUsedRoofedDesc>Jedna ili više vaših građevina se može koristiti samo ako nema krov, ali ova(e) ipak ima(ju) krov. Građevina(e) se neće moći koristiti dok se ne otkloni krov.</BuildingCantBeUsedRoofedDesc>
+
+  <!-- EN: Heatstroke -->
+  <AlertHeatstroke>Toplotni udar</AlertHeatstroke>
+  <!-- EN: The following people are suffering from heatstroke:\n{0}\n\nGet them to a cooler area. You can cool down rooms with passive coolers or electrical coolers. Deep underground spaces are also naturally cool, if separated from the outdoors by a door. -->
+  <AlertHeatstrokeDesc>Ovi ljudi su doživeli toplotni udar:\n\n{0}\nOdvedite ih na hladnije mesto. Možete rashladiti sobe pasivnim ili električnim rashladnim telima. Prostorije duboko pod zemljom su prirodno hladne ako su vratima odvojene od spoljašnjosti.</AlertHeatstrokeDesc>
+
+  <!-- EN: Guest unhappy -->
+  <QuestPartMoodBelowThreshold>Gost je nezadovoljan</QuestPartMoodBelowThreshold>
+  <!-- EN: The quest {0} requires you to keep this person in a good mood. However, their mood is poor. Take some action to make them feel better:\n{1} -->
+  <QuestPartMoodBelowThresholdDesc>Gost {0} zahteva da ovu osobu održavate u dobrom raspoloženju. Međutim, njihovo raspoloženje je loše. Učinite nešto kako biste ih oraspoložili:\n\n{1}</QuestPartMoodBelowThresholdDesc>
+  
+  <!-- EN: Shuttle leaving in {0} -->
+  <QuestPartShuttleLeaveDelay>Šatl odlazi za {0}</QuestPartShuttleLeaveDelay>
+  <!-- EN: The shuttle will leave in {1}. The quest {0} requires you to load the following people or items onto the shuttle before it leaves:\n{2} -->
+  <QuestPartShuttleLeaveDelayDesc>Šatl će krenuti za {1}. Gost {0} zahteva da se sledeći ljudi ukrcaju ili predmeti natovare na šatl pre nego što on ode:\n\n{2}</QuestPartShuttleLeaveDelayDesc>
+  <!-- EN: The shuttle will leave in {0}. -->
+  <QuestPartShuttleLeaveDelayDescHidden>TODO</QuestPartShuttleLeaveDelayDescHidden>
+
+  <!-- EN: Shuttle arriving in {0} -->
+  <QuestPartShuttleArriveDelay>TODO</QuestPartShuttleArriveDelay>
+  <!-- EN: A shuttle will arrive in {1}. The quest {0} requires you to load the following people or items onto the shuttle before it leaves:\n{2} -->
+  <QuestPartShuttleArriveDelayDesc>TODO</QuestPartShuttleArriveDelayDesc>
+  <!-- EN: A shuttle will arrive in {0}. -->
+  <QuestPartShuttleArriveDelayDescHidden>TODO</QuestPartShuttleArriveDelayDescHidden>
+
+  <!-- EN: Monument will be destroyed -->
+  <DisallowedBuildingInsideMonument>Spomenik će biti uništen</DisallowedBuildingInsideMonument>
+  <!-- EN: You've built a disallowed building inside one of your monuments. The monument will be considered destroyed in {0}. -->
+  <DisallowedBuildingInsideMonumentDesc>Sagradili ste nedozvoljenu građevinu unutar spomenika. Spomenik će se smatrati uništenim za {0}.</DisallowedBuildingInsideMonumentDesc>
+
+  <!-- EN: Countdown activator {0} -->
+  <ActivatorCountdown>Aktivator za odbrojavanje {0}</ActivatorCountdown>
+  <!-- EN: There is a countdown activator ticking down, preparing to awaken nearby mechanoids. -->
+  <ActivatorCountdownDesc>Uključen je aktivator za odbrojavanje, koji uveliko odbrojava do buđenja mehanoida.</ActivatorCountdownDesc>
+  <!-- EN: {0} countdown activators -->
+  <ActivatorCountdownMultiple>{0} aktivatora za odbrojavanje</ActivatorCountdownMultiple>
+  <!-- EN: There are {0} countdown activators ticking down, preparing to awaken nearby mechanoids. -->
+  <ActivatorCountdownDescMultiple>Postoji {0} aktivatora za odbrojavanje, koji uveliko odbrojavaju do buđenja mehanoida.</ActivatorCountdownDescMultiple>
+
+  <!-- EN: Quest expires in {0} -->
+  <QuestExpiresSoon>Zadatak ističe za {0}</QuestExpiresSoon>
+  <!-- EN: The quest '{0}' will expire in {1}. -->
+  <QuestExpiresSoonDesc>Zadatak '{0}' će isteći za {1}.</QuestExpiresSoonDesc>
+
+  <!-- EN: Animal filth -->
+  <AlertAnimalFilth>TODO</AlertAnimalFilth>
+  <!-- EN: A filth-producing animal is indoors on a clean floor.\n\nAnimals produce a very large amount of filth when moving around on normal floors. Keep filth-producing animals outdoors, or on straw matting where they will produce far less filth.\n\nYou can check an animal's filth production rate in its stats by clicking the 'i' button.\n\nThese animals are the problem:\n{0} -->
+  <AlertAnimalFilthDesc>TODO</AlertAnimalFilthDesc>
+
+  <!-- EN: Pen needed -->
+  <AlertAnimalPenNeeded>TODO</AlertAnimalPenNeeded>
+  <!-- EN: Some of your tame animals are roamers. If not kept in a pen or roped to a caravan hitching spot, they will wander away. -->
+  <AlertAnimalPenNeededDesc>TODO</AlertAnimalPenNeededDesc>
+  <!-- EN: You do not have any handlers to take animals to a pen.\n\nAssign a colonist to the Handling work type. -->
+  <AlertAnimalPenNeededNoHandlers>TODO</AlertAnimalPenNeededNoHandlers>
+  <!-- EN: Create an animal pen by building a pen marker inside a fenced, barricaded, or walled area. Select the pen marker to see which animals it accepts and how many its pen can support.\n\nYour animal handlers will bring animals to their assigned pen automatically.\n\nA pen needs a door or gate to admit animals. -->
+  <AlertAnimalPenNeededDescExplanation>TODO</AlertAnimalPenNeededDescExplanation>
+  
+  <!-- EN: Pen not enclosed -->
+  <AlertAnimalPenNotEnclosed>TODO</AlertAnimalPenNotEnclosed>
+  <!-- EN: An animal pen marker is not enclosed.\n\nEnclose the pen using fences, barricades, gates, walls, or doors to prevent animals from wandering out.\n\nIf you have only unenclosed pen markers, your handlers can still lead wandering animals back home - but this must be repeated from time to time when the animals wander away once again. -->
+  <AlertAnimalPenNotEnclosedDesc>TODO</AlertAnimalPenNotEnclosedDesc>
+
+  <!-- EN: {ANIMAL_labelShort} in animal pen -->
+  <AlertPredatorInAnimalPen>TODO</AlertPredatorInAnimalPen>
+  <!-- EN: A predatory {ANIMAL_labelShort} has wandered into an animal pen.\n\nIt may decide to hunt your animals.\n\nYou can kill it, or wait and hope it leaves. -->
+  <AlertPredatorInAnimalPenDesc>TODO</AlertPredatorInAnimalPenDesc>
+
+  <!-- EN: Animal wandering away -->
+  <AlertAnimalIsRoaming>TODO</AlertAnimalIsRoaming>
+  <!-- EN: Some of your tame animals are roamers and have started to wander. If they reach the edge of the map, they will eventually leave.\n\nIf you have an enclosed animal pen, your animal handlers can bring the animal back. Animals in an animal pen will not roam.\n\nThe following animals are roaming:\n{0} -->
+  <AlertAnimalIsRoamingDesc>TODO</AlertAnimalIsRoamingDesc>
+
+  <!-- EN: Hungry pen animals -->
+  <AlertPennedAnimalHungry>TODO</AlertPennedAnimalHungry>
+  <!-- EN: Some of your penned animals are hungry.\n\nSelect a pen marker and use the Food tab to see more detail.\n\nGrass-eating animals may need a larger pen to provide enough grass. Other animals may need to be supplied with haygrass or similar food using a stockpile.\n\nThe following penned animals are hungry:\n{0} -->
+  <AlertPennedAnimalHungryDesc>TODO</AlertPennedAnimalHungryDesc>
+
+  <!-- EN: Hungry hitched animal -->
+  <AlertHitchedAnimalHungryNoFood>TODO</AlertHitchedAnimalHungryNoFood>
+  <!-- EN: Some animals tied to hitching spots are hungry. There may not be any suitable food within their reach.\n\nBring them food, or remove the hitching spot so they can find food on their own.\n\nThe following hitched animals are hungry:\n{0} -->
+  <AlertHitchedAnimalHungryNoFoodDesc>TODO</AlertHitchedAnimalHungryNoFoodDesc>
+
+  <!-- EN: Raids arriving in {0} -->
+  <AlertTimedRaidsArrivingIn>TODO</AlertTimedRaidsArrivingIn>
+  <!-- EN: Enemies have been attracted to the following sites and will start arriving in force soon.\n\n{0} -->
+  <AlertTimedRaidsArrivingInDesc>TODO</AlertTimedRaidsArrivingInDesc>
+  <!-- EN: Arriving at {0} in {1} -->
+  <AlertTimedRaidsArrivingAt>TODO</AlertTimedRaidsArrivingAt>
+
+  <!-- EN: Faction will become hostile if you stay -->
+  <FactionWillBecomeHostileIfNotLeavingWithin>TODO</FactionWillBecomeHostileIfNotLeavingWithin>
+  <!-- EN: These factions will become hostile if you stay for longer at their settlement or outpost:\n{0} -->
+  <FactionWillBecomeHostileIfNotLeavingWithinDesc>TODO</FactionWillBecomeHostileIfNotLeavingWithinDesc>
+
+  <!-- EN: {0} trees dying -->
+  <AlertMinifiedTreeAboutToDie>TODO</AlertMinifiedTreeAboutToDie>
+  <!-- EN: {0} extracted trees are going to die is less than a day. This will make some colonists unhappy because of their beliefs.\n\nYou can prevent this by replanting these trees. -->
+  <AlertMinifiedTreeAboutToDieDesc>TODO</AlertMinifiedTreeAboutToDieDesc>
+
+  <!-- EN: Need research bench -->
+  <NeedResearchBench>TODO</NeedResearchBench>
+  <!-- EN: You have an active research project '{0}'. This project requires you to build {1}. -->
+  <NeedResearchBenchDesc>TODO</NeedResearchBenchDesc>
+  
+  <!-- UNUSED -->
   <HunterLacksWeapon>Lovcu nedostaje streljačko oružje</HunterLacksWeapon>
   <HunterLacksWeaponDesc>Kolonista je postavljen za lovca, ali nema streljačko oružje.\n\nOni neće loviti bez streljačkog oružja.</HunterLacksWeaponDesc>
 
-  <AlertTatteredApparel>Poderana odeća</AlertTatteredApparel>
-  <AlertTatteredApparelDesc>Ovi kolonisti nose poderanu odeću što ih čini tužnim:\n\n{0}\nNabavite im odeću koja nije toliko oštećena.\n\nMožete im skrojiti odeću na zanatskom mestu, na krojačkom stolu ili je možete kupiti od trgovaca.</AlertTatteredApparelDesc>
-
-  <AlertUnhappyNudity>Tužna golotinja</AlertUnhappyNudity>
-  <AlertUnhappyNudityDesc>Ovi kolonisti su goli i nisu srećni povodom toga:\n\n{0}\nNabavite im odeću.\n\nMožete im skrojiti odeću na zanatskom mestu, na krojačkom stolu ili je možete kupiti od trgovaca.</AlertUnhappyNudityDesc>
-
-  <Starvation>Glad</Starvation>
-  <StarvationDesc>Ovi kolonisti umiru od gladi:\n\n{0}\nNabavite im hranu.</StarvationDesc>
-
-  <StarvationAnimals>Glad životinja</StarvationAnimals>
-  <StarvationAnimalsDesc>Životinje kolonija gladuju:\n\n{0}\nNabavite im hranu.</StarvationAnimalsDesc>
-
-  <Exhaustion>Umor</Exhaustion>
-  <ExhaustionDesc>Ovi kolonisti su umorni i potreban im je odmor:\n\n{0}\nDajte im odmora. Potreban im je krevet za koloniste. Pritom utvrdite da nisu regrutovani.</ExhaustionDesc>
-
-  <NeedFoodHopper>Potreban rezervoar za hranu</NeedFoodHopper>
-  <NeedFoodHopperDesc>Imate dozator hranljivih sastojaka bez rezervoara za hranu.\n\nDa bi radilo, postavite dozator tako da povlači sirovu hranu iz susednog rezervoara.\n\nNapravite rezervoar pored dozatora.</NeedFoodHopperDesc>
-
-  <NeedMealSource>Potreban izvor za obroke</NeedMealSource>
-  <NeedMealSourceDesc>Nemate način da spremite pravi obrok sa sirovom hranom.\n\nNapravite šporet, logorsku vatru ili dozator hranljivih sastojaka.\n\n(To ne može biti u zatvorskoj ćeliji, jer ga tako kolonisti ne mogu koristiti.)</NeedMealSourceDesc>
-
-  <NeedJoySource>Potrebna raznolikost za rekreaciju</NeedJoySource>
-  <NeedJoySourceDesc>Postoji samo {0} različitih vidova rekreacije u {1}, ali na trenutnom nivou očekivanja ({2}), kolonistima je potrebno {3} različitih vidova rekreacije kako bi ostali zadovoljni. Omogućite raznolikost rekreacije tako što ćete prirediti novi, drugačiji vid rekreacije.\n\n{4}\n\n{5}\n\nNapomena: Možete pogledati vid rekreacije za svaki predmet na njegovoj stranici podataka, pritiskom tastera 'i' .</NeedJoySourceDesc>
-  <AvailableRecreationTypes>Dostupni vidovi rekreacije</AvailableRecreationTypes>
-  <MissingRecreationTypes>Vidovi rekreacije koji nedostaju</MissingRecreationTypes>
-  <CurrentExpectationsAndRecreation>Po trenutnom očekivanju ({0}), svaka tolerancija pada za {1} po danu. Preporučljivo je imati {2} vid(ov)a rekreacije.</CurrentExpectationsAndRecreation>
-  <bored>dosadno</bored>
-
-  <Boredom>Dosada</Boredom>
-  <BoredomDesc>Ovim osobama je potrebna rekreacija ili su već postavljeni za rekreaciju, ali im je svaki dostupan vid rekreacije dosadan:\n\n{0}\n\nOmogućite im raznolikost u rekreaciji.\n\nTrenutno dostupni vidovi rekreacije za {PAWN_labelShort}:\n\n{2}</BoredomDesc>
-
-  <NeedBatteries>Potrebne baterije</NeedBatteries>
-  <NeedBatteriesDesc>Imate solarni ili aero generator, ali nemate baterije. To znači da gubite struju svaki put kad zađe sunce ili kada vetar stane.\n\nSagradite bateriju ili dve kako biste održali struju.</NeedBatteriesDesc>
-
-  <BrawlerHasRangedWeapon>Kavgadžija ima streljačko oružje</BrawlerHasRangedWeapon>
-  <BrawlerHasRangedWeaponDesc>Jedan od vaših kolonista ima ličnost Kavgadžije, ali nosi streljačko oružje. Ovo ga neće učiniti srećnim.</BrawlerHasRangedWeaponDesc>
-
-  <ShieldUserHasRangedWeapon>Korisnik štita ima streljačko oružje</ShieldUserHasRangedWeapon>
-  <ShieldUserHasRangedWeaponDesc>Jedan od vaših kolonista ima zaštitni pojas i nosi streljačko oružje. Neće moći da pucaju iz oružja kroz štit (osim na mete koje ih već dodiruju).</ShieldUserHasRangedWeaponDesc>
-
-  <NeedResearchProject>Potreban projekat za istraživanje</NeedResearchProject>
-  <NeedResearchProjectDesc>Imate opremu za istraživanje, ali niste izabrali projekat.\n\nOtvorite meni za istraživanja i izaberite projekat.</NeedResearchProjectDesc>
-
-  <ColonistsIdle>{0} kolonista nema posao</ColonistsIdle>
-  <ColonistsIdleDesc>Ovi kolonisti tumaraju bez posla:\n\n{0}\nTrebalo bi da im nađete neki produktivan posao.</ColonistsIdleDesc>
-  
-  <CaravanIdle>Karavan nije upošljen</CaravanIdle>
-  <CaravanIdleDesc>Ovi karavani čekaju da im odredite narednu destinaciju:\n\n{0}</CaravanIdleDesc>
-
-  <ColonistNeedsTreatment>Kolonistima je potreban tretman</ColonistNeedsTreatment>
-  <ColonistNeedsTreatmentDesc>Ovim kolonistima je potreban medicinski tretman. Bez njega, mogu podleći ranama ili im rane mogu ostati trajne.\n\n{0}\nTretirajte ih tako što ćete ih poslati na medicinski krevet.\n\n(Prvo, dodelite medicinski krevet klikom na običan krevet i prebacite ga u medicinski krevet. Potom, izaberite povređene koloniste i desnim klikom na medicinski krevet ih učinite pacijentima.)</ColonistNeedsTreatmentDesc>
-
-  <AlertHypothermia>Hipotermija</AlertHypothermia>
-  <AlertHypothermiaDesc>Ovi kolonisti pate od hipotermije:\n\n{0}\nPobrinite se da im je odeća prikladna za godišnja doba i da su zatvorene prostorije adekvatno zagrejane.</AlertHypothermiaDesc>
-  
-  <PatientsAwaitingMedicalOperation>{0} pacijenata čeka na medicinski zahvat</PatientsAwaitingMedicalOperation>
-  <PatientsAwaitingMedicalOperationDesc>Ovi pacijenti čekaju na medicinski zahvat:\n\n{0}\nPobrinite se da imate sve potrebne medicinske instrumente, kao i slobodnog Doktora.</PatientsAwaitingMedicalOperationDesc>
-
-  <FireInHomeArea>Požar!</FireInHomeArea>
-  <FireInHomeAreaDesc>Požar u zoni kuća.</FireInHomeAreaDesc>
-
-  <PawnsWithLifeThreateningDisease>Medicinska uzbuna</PawnsWithLifeThreateningDisease>
-  <PawnsWithLifeThreateningDiseaseDesc>Ljudi su u životnoj opasnosti zbog nekoliko ozbiljnih bolesti:\n\n{0}\nPobrinite se da dobiju najbolju moguću medicinsku negu.</PawnsWithLifeThreateningDiseaseDesc>
-  <PawnsWithLifeThreateningDiseaseAmputationDesc>Ljudi su u životnoj opasnosti zbog nekoliko ozbiljnih bolesti:\n\n{0}\nAko je moguće, razmislite o amputaciji ili zameni inficiranih udova kako bi kolonisti preživeli.</PawnsWithLifeThreateningDiseaseAmputationDesc>
-
-  <BilliardsNeedsSpace>Potreban prostor za bilijar</BilliardsNeedsSpace>
-  <BilliardsNeedsSpaceDesc>Jedan od stolova za bilijar je preprečen, što onemogućava kolonistima da ga koriste.\n\nStolu za bilijar je potreban prostor sa svih strana da bi se mogao koristiti.</BilliardsNeedsSpaceDesc>
-
-  <HunterHasShieldAndRangedWeapon>Lovac ima štit i streljačko oružje</HunterHasShieldAndRangedWeapon>
-  <HunterHasShieldAndRangedWeaponDesc>Jedan od vaših lovaca koristi streljačko oružje i nosi zaštitni pojas, što ga sprečava da puca sa daljine.\n\nOni neće moći da love dok ne skinu štit.</HunterHasShieldAndRangedWeaponDesc>
-
-  <NeedWarmClothes>Potrebna je topla odeća</NeedWarmClothes>
-  <NeedWarmClothesDesc1>Bar {0} vaših kolonista neće imati toplu odeću kada dođu hladna godišnja doba.</NeedWarmClothesDesc1>
-  <NeedWarmClothesDesc1All>Niko od vaših kolonista neće imati toplu odeću kada dođu hladna godišnja doba.</NeedWarmClothesDesc1All>
-  <NeedWarmClothesDesc2>Spoljašnja temperatura će dostići {0}.\n\nToplu odeću možete skrojiti na krojačkom stolu, ili je kupiti od trgovaca.</NeedWarmClothesDesc2>
-
-  <ImmobileCaravan>Nepokretan karavan</ImmobileCaravan>
-  <ImmobileCaravanDesc>Jedan od vaših karavana je nepokretan jer je preopterećen.\n\nMožete karavan učiniti pokretnim tako što ćete napustiti neke predmete iz liste PREDMETI.</ImmobileCaravanDesc>
-
-  <BuildingCantBeUsedRoofed>Gradnja je onemogućena zbog krova</BuildingCantBeUsedRoofed>
-  <BuildingCantBeUsedRoofedDesc>Jedna ili više vaših građevina se može koristiti samo ako nema krov, ali ova(e) ipak ima(ju) krov. Građevina(e) se neće moći koristiti dok se ne otkloni krov.</BuildingCantBeUsedRoofedDesc>
-
-  <AlertHeatstroke>Toplotni udar</AlertHeatstroke>
-  <AlertHeatstrokeDesc>Ovi ljudi su doživeli toplotni udar:\n\n{0}\nOdvedite ih na hladnije mesto. Možete rashladiti sobe pasivnim ili električnim rashladnim telima. Prostorije duboko pod zemljom su prirodno hladne ako su vratima odvojene od spoljašnjosti.</AlertHeatstrokeDesc>
-
-  <QuestPartMoodBelowThreshold>Gost je nezadovoljan</QuestPartMoodBelowThreshold>
-  <QuestPartMoodBelowThresholdDesc>Gost {0} zahteva da ovu osobu održavate u dobrom raspoloženju. Međutim, njihovo raspoloženje je loše. Učinite nešto kako biste ih oraspoložili:\n\n{1}</QuestPartMoodBelowThresholdDesc>
-  
-  <QuestPartShuttleLeaveDelay>Šatl odlazi za {0}</QuestPartShuttleLeaveDelay>
-  <QuestPartShuttleLeaveDelayDesc>Šatl će krenuti za {1}. Gost {0} zahteva da se sledeći ljudi ukrcaju ili predmeti natovare na šatl pre nego što on ode:\n\n{2}</QuestPartShuttleLeaveDelayDesc>
-
-  <DisallowedBuildingInsideMonument>Spomenik će biti uništen</DisallowedBuildingInsideMonument>
-  <DisallowedBuildingInsideMonumentDesc>Sagradili ste nedozvoljenu građevinu unutar spomenika. Spomenik će se smatrati uništenim za {0}.</DisallowedBuildingInsideMonumentDesc>
-
-  <ActivatorCountdown>Aktivator za odbrojavanje {0}</ActivatorCountdown>
-  <ActivatorCountdownDesc>Uključen je aktivator za odbrojavanje, koji uveliko odbrojava do buđenja mehanoida.</ActivatorCountdownDesc>
-  <ActivatorCountdownMultiple>{0} aktivatora za odbrojavanje</ActivatorCountdownMultiple>
-  <ActivatorCountdownDescMultiple>Postoji {0} aktivatora za odbrojavanje, koji uveliko odbrojavaju do buđenja mehanoida.</ActivatorCountdownDescMultiple>
-
-  <QuestExpiresSoon>Zadatak ističe za {0}</QuestExpiresSoon>
-  <QuestExpiresSoonDesc>Zadatak '{0}' će isteći za {1}.</QuestExpiresSoonDesc>
 </LanguageData>

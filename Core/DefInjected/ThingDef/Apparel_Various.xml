@@ -11,6 +11,11 @@
   <!-- EN: A simple T-shirt. -->
   <Apparel_BasicShirt.description>Ein einfaches T-Shirt.</Apparel_BasicShirt.description>
   
+  <!-- EN: cape -->
+  <Apparel_Cape.label>TODO</Apparel_Cape.label>
+  <!-- EN: A long cape of elegant design. It hangs over one side of the torso. -->
+  <Apparel_Cape.description>TODO</Apparel_Cape.description>
+  
   <!-- EN: button-down shirt -->
   <Apparel_CollarShirt.label>Hemd</Apparel_CollarShirt.label>
   <!-- EN: A nice-looking collared shirt with buttons. -->
@@ -58,8 +63,13 @@
   
   <!-- EN: marine armor -->
   <Apparel_PowerArmor.label>Marine-Rüstung</Apparel_PowerArmor.label>
-  <!-- EN: A suit of powered armor. Layered plasteel-weave plates are very effective at stopping attacks, with few vulnerable joint sections. Neuro-memetic assistors allow a human to wear the armor and still move easily.\n\nArmor like this is often used by imperial janissaries and rapid-incursion space marines. -->
+  <!-- EN: A suit of powered armor. Layered plasteel-weave plates are very effective at stopping attacks, with few vulnerable joint sections. Neuro-memetic assistors allow a human to wear the armor and still move easily.\n\nArmor like this is often used by rapid-incursion space marines. -->
   <Apparel_PowerArmor.description>Eine Energierüstung. Mehrschichtige Plastahlgeflechtplatten sind sehr effektiv, um Angriffe abzuwehren, und bieten nur wenige verwundbare Schnittstellen. Neuromemetische Hilfsmechanismen ermöglichen es, dass ein Mensch sich ungehindert fortbewegen kann, während er die Rüstung trägt.\n\nRüstungen wie diese werden häufig von imperialen Janitscharen und Space-Marines-Sturmtruppen verwendet.</Apparel_PowerArmor.description>
+  
+  <!-- EN: robe -->
+  <Apparel_Robe.label>TODO</Apparel_Robe.label>
+  <!-- EN: A long, flowing robe without a hood. -->
+  <Apparel_Robe.description>TODO</Apparel_Robe.description>
   
   <!-- EN: tribalwear -->
   <Apparel_TribalA.label>Stammeskleidung</Apparel_TribalA.label>

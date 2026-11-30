@@ -12,5 +12,12 @@
   <Party.finishedMessage>Die Party ist vorbei.</Party.finishedMessage>
   <!-- EN: {ORGANIZER_labelShort} is throwing a party! Everyone who goes will gain recreation and social energy, and a lasting positive mood boost. -->
   <Party.letterText>{ORGANIZER_labelShort} gibt eine Party! Jeder der hingeht verbessert seine Entspannungs- und soziale Energie und erhält eine anhaltende positive Erfahrung.</Party.letterText>
+  <!-- EN: Party -->
+  <Party.letterTitle>TODO</Party.letterTitle>
+  
+  <!-- UNUSED -->
+  <ThroneSpeech.label>Thronrede</ThroneSpeech.label>
+  <ThroneSpeech.letterText>{ORGANIZER_labelShort} hält eine Thronrede.\n\nWenn alles gut geht werden sich die Zuhörer inspirieren lassen und respektieren {ORGANIZER_labelShort} eher. Wenn es schlecht verläuft, wird die Rede sozialen Schaden anrichten. Das Ergebnis ist abhängig von den sozialen Fähigkeiten von {ORGANIZER_labelShort}.</ThroneSpeech.letterText>
+  <ThroneSpeech.letterTitle>Thronrede</ThroneSpeech.letterTitle>
   
 </LanguageData>

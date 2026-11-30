@@ -41,10 +41,17 @@
   <!-- EN: a catatonic breakdown -->
   <CatatonicBreakdown.labelNoun>ein katatonischer Zusammenbruch</CatatonicBreakdown.labelNoun>
   
+  <!-- EN: covered in firefoam -->
+  <CoveredInFirefoam.label>TODO</CoveredInFirefoam.label>
+  <!-- EN: Covered in a fire-retardant foam. -->
+  <CoveredInFirefoam.description>TODO</CoveredInFirefoam.description>
+  
   <!-- EN: cryptosleep sickness -->
   <CryptosleepSickness.label>Kryptoschlafkrankheit</CryptosleepSickness.label>
   <!-- EN: After-effects of using a cryptosleep pod. Cryptosleep suspends and replaces many bodily functions in order to prevent aging and death. Upon exiting cryptosleep, the body takes time to restart and rebalance its natural metabolic processes. While this is ongoing, the patient suffers from nausea, dizziness, and a sense of fuzziness in the mind. -->
   <CryptosleepSickness.description>Nachwirkungen eines Kryptoschlafs. Der Kryptoschlaf hemmt und ersetzt viele Körperfunktionen, um Alterung und Tod zu verhindern. Nach Beendigung des Kryptoschlafs braucht der Körper Zeit, um seine natürlichen Stoffwechselprozesse wieder in Gang zu bringen und auszugleichen. Während dieser Zeit leidet der Patient unter Übelkeit, Schwindel und Verwirrung.</CryptosleepSickness.description>
+  <!-- EN: After-effects of using a cryptosleep pod including dizziness, nausea, and vomiting. -->
+  <CryptosleepSickness.descriptionShort>TODO</CryptosleepSickness.descriptionShort>
   
   <!-- EN: drug overdose -->
   <DrugOverdose.label>Drogenüberdosis</DrugOverdose.label>
@@ -91,10 +98,8 @@
   <Pregnant.label>Trächtig</Pregnant.label>
   <!-- EN: This creature is gestating offspring. It will give birth if the pregnancy comes to term. If starved or injured, there may be a miscarriage. -->
   <Pregnant.description>Diese Kreatur bringt Nachwuchs zur Welt. Sie wird gebären, wenn die Schwangerschaft ihren Höhepunkt erreicht hat. Wenn sie verhungert oder verletzt wird, kann es zu einer Fehlgeburt kommen.</Pregnant.description>
-  <!-- EN: {0} pregnant -->
-  <Pregnant.comps.HediffComp_Discoverable.discoverLetterLabel>{0} trächtig</Pregnant.comps.HediffComp_Discoverable.discoverLetterLabel>
   <!-- EN: {0} is pregnant! -->
-  <Pregnant.comps.HediffComp_Discoverable.discoverLetterText>{0} ist trächtig!</Pregnant.comps.HediffComp_Discoverable.discoverLetterText>
+  <Pregnant.comps.HediffComp_MessageAfterTicks.message>TODO</Pregnant.comps.HediffComp_MessageAfterTicks.message>
   <!-- EN: pregnancy -->
   <Pregnant.labelNoun>Schwangerschaft</Pregnant.labelNoun>
   <!-- EN: early-stage -->
@@ -104,9 +109,20 @@
   <!-- EN: late-stage -->
   <Pregnant.stages.latestage.label>drittes Trimester</Pregnant.stages.latestage.label>
   
+  <!-- UNUSED -->
+  <Pregnant.comps.HediffComp_Discoverable.discoverLetterLabel>{0} trächtig</Pregnant.comps.HediffComp_Discoverable.discoverLetterLabel>
+  <Pregnant.comps.HediffComp_Discoverable.discoverLetterText>{0} ist trächtig!</Pregnant.comps.HediffComp_Discoverable.discoverLetterText>
+  
+  <!-- EN: psychic coma -->
+  <PsychicComa.label>TODO</PsychicComa.label>
+  <!-- EN: A form of benign coma during which the brain recovers from a psychic overload. -->
+  <PsychicComa.description>TODO</PsychicComa.description>
+  <!-- EN: a psychic coma -->
+  <PsychicComa.labelNoun>TODO</PsychicComa.labelNoun>
+  
   <!-- EN: psychic hangover -->
   <PsychicHangover.label>psychischer Kater</PsychicHangover.label>
-  <!-- EN: An after-effect of psychic entropy. Psychic hangover is bothersome, but not dangerous. -->
+  <!-- EN: An after-effect of neural heat. Psychic hangover is bothersome, but not dangerous. -->
   <PsychicHangover.description>Eine Folgeerscheinung der psychischen Entropie. Ein psychischer Kater ist lästig, aber nicht gefährlich.</PsychicHangover.description>
   <!-- EN: a psychic hangover -->
   <PsychicHangover.labelNoun>ein psychischer Kater</PsychicHangover.labelNoun>
@@ -115,22 +131,29 @@
   <!-- EN: buzzing -->
   <PsychicHangover.stages.buzzing.label>brummend</PsychicHangover.stages.buzzing.label>
   
+  <!-- EN: psychic invisibility -->
+  <PsychicInvisibility.label>psychische Unsichtbarkeit</PsychicInvisibility.label>
+  <!-- EN: Psychically-induced invisibility. This actually affects others nearby, making their brains unable to perceive the sight of this individual, even if the eyes are unaffected. -->
+  <PsychicInvisibility.description>Psychoindizierte Unsichtbarkeit. Dieses beeinflusst nahestehende, indem deren Gehirn unfähig wird die Person wahrzunehmen, selbst ohne dass die Augen beeinflusst werden.</PsychicInvisibility.description>
+  
   <!-- EN: psychic shock -->
   <PsychicShock.label>psychischer Schock</PsychicShock.label>
-  <!-- EN: A state of psychic chaos in the brain and mind. Caused by psychic attacks or critical level of psychic entropy, this effect is debilitating until it wears off. -->
+  <!-- EN: A state of psychic chaos in the brain and mind. Caused by psychic attacks or critical level of neural heat, this effect is debilitating until it wears off. -->
   <PsychicShock.description>Ein psychischer Zustand, der Chaos im Gehirn und im Verstand erzeugt. Ursache dafür sind psychische Angriffe oder eine psychische Entropie auf kritischem Niveau. Dieser Effekt lässt nach und klingt letztlich von alleine ab.</PsychicShock.description>
   <!-- EN: a psychic shock -->
   <PsychicShock.labelNoun>ein psychischer Schock</PsychicShock.labelNoun>
   
   <!-- EN: resurrection sickness -->
   <ResurrectionSickness.label>Wiederbelebungskrankheit</ResurrectionSickness.label>
-  <!-- EN: After-effects of being resurrected by mechanite injection. Artificially-kickstarted body processes take time to rebalance themselves. -->
+  <!-- EN: After-effects of resurrection. Artificially-restarted body processes take time to rebalance themselves. -->
   <ResurrectionSickness.description>Nachwirkungen der Wiederbelebung durch eine Mechaniteninjektion. Künstlich eingeleitete Körperprozesse brauchen Zeit, um sich wieder ins Gleichgewicht zu bringen.</ResurrectionSickness.description>
   
   <!-- EN: toxic buildup -->
   <ToxicBuildup.label>Vergiftung</ToxicBuildup.label>
-  <!-- EN: Poison in the bloodstream. This can come from various sources, including environmental toxins, venomous bites, or poisoned weapons.\n\nAt high doses, toxic buildup is lethal. Even at low doses, it can generate cancers.\n\nCreatures who die with toxic buildup cannot be eaten. -->
+  <!-- EN: Poison in the bloodstream. This can come from various sources, including environmental toxins, venomous bites, or poisoned weapons.\n\nAt high doses, toxic buildup is lethal. Even at low doses, it can generate cancers.\n\nIf a creature dies with toxic buildup, there's a chance that they cannot be eaten. The higher the toxic buildup, the higher the chance. -->
   <ToxicBuildup.description>Gift im Blutkreislauf. Ursache dafür sind u. a. Umweltgifte, Giftbisse oder vergiftete Waffen.\n\nIn hohen Dosen ist eine Vergiftung tödlich. In niedrigen Dosen kann sie Krebs erzeugen.\n\nKreaturen, die an einer Vergiftung gestorben sind, können nicht gegessen werden.</ToxicBuildup.description>
+  <!-- EN: {PAWN_nameDef} is showing early signs of toxic buildup. Keep {PAWN_objective} away from sources of toxins. -->
+  <ToxicBuildup.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>TODO</ToxicBuildup.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
   <!-- EN: initial -->
   <ToxicBuildup.stages.initial-0.label>beginnend</ToxicBuildup.stages.initial-0.label>
   <!-- EN: initial -->

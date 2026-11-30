@@ -7,8 +7,12 @@
   <Cougar.description>Mit zu den gefährlichsten Großkatzen zählt der Puma. Er ist normalerweise ein Einzelgänger und trotzdem, aufgrund seiner langen und scharfen Zähne und Krallen, ein hervorragender Jäger. Sie schleichen sich an ihr Opfer heran und schlagen dann aus dem Versteck heraus zu.\n\nAuch wenn Menschen normalerweise nicht auf ihrem Speiseplan stehen, so schlagen sie trotzdem kein leckeres Mahl aus verwundbarem menschlichem Fleisch aus.</Cougar.description>
   <!-- EN: left claw -->
   <Cougar.tools.left_claw.label>linker Kralle</Cougar.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Cougar.tools.left_claw.labelNoLocation>TODO</Cougar.tools.left_claw.labelNoLocation>
   <!-- EN: right claw -->
   <Cougar.tools.right_claw.label>rechter Kralle</Cougar.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Cougar.tools.right_claw.labelNoLocation>TODO</Cougar.tools.right_claw.labelNoLocation>
   <!-- EN: head -->
   <Cougar.tools.head.label>Kopf</Cougar.tools.head.label>
   
@@ -18,8 +22,12 @@
   <Lynx.description>Eine Wildkatze, die größer als eine Hauskatze, aber kleiner als ein Puma ist. Luchse überleben mit einem Speiseplan bestehend aus kleinen Vögeln und Tieren. Ihr sehr warmes Fell hält sie auch in den kältesten Monaten ihrer gefrorenen Territorien warm.</Lynx.description>
   <!-- EN: left claw -->
   <Lynx.tools.left_claw.label>linker Kralle</Lynx.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Lynx.tools.left_claw.labelNoLocation>TODO</Lynx.tools.left_claw.labelNoLocation>
   <!-- EN: right claw -->
   <Lynx.tools.right_claw.label>rechter Kralle</Lynx.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Lynx.tools.right_claw.labelNoLocation>TODO</Lynx.tools.right_claw.labelNoLocation>
   <!-- EN: head -->
   <Lynx.tools.head.label>Kopf</Lynx.tools.head.label>
   
@@ -29,8 +37,12 @@
   <Panther.description>Eine bewegliche und kraftvolle Großkatze, die im Dschungel der alten Erde beheimatet war. Der Panther ist ein Einzelgänger und greift bevorzugt aus dem Versteck heraus an. Mit dieser Vorgehensweise sind sie Meister im Erlegen von großer, wie auch kleinerer Beute. Beobachter tendieren dazu von ihrer eleganten Fortbewegungsart fasziniert zu sein, während jene, die näher herankommen, eher ihre schädelbrechende Kraft bemerken.</Panther.description>
   <!-- EN: left claw -->
   <Panther.tools.left_claw.label>linker Kralle</Panther.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Panther.tools.left_claw.labelNoLocation>TODO</Panther.tools.left_claw.labelNoLocation>
   <!-- EN: right claw -->
   <Panther.tools.right_claw.label>rechter Kralle</Panther.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Panther.tools.right_claw.labelNoLocation>TODO</Panther.tools.right_claw.labelNoLocation>
   <!-- EN: head -->
   <Panther.tools.head.label>Kopf</Panther.tools.head.label>
   

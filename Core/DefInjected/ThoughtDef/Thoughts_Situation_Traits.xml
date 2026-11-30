@@ -110,55 +110,71 @@
   <!-- EN: I feel much better at night. -->
   <NightOwlDuringTheNight.stages.night_owl_at_night.description>Ich fühle mich nachts viel besser.</NightOwlDuringTheNight.stages.night_owl_at_night.description>
   
-  <!-- EN: transhumanist pleased -->
-  <ProsthophileHappy.stages.transhumanist_pleased.label>Transhumanist: Zufrieden</ProsthophileHappy.stages.transhumanist_pleased.label>
-  <!-- EN: This artificial part is cool. I want more. -->
-  <ProsthophileHappy.stages.transhumanist_pleased.description>Dieses künstliche Körperteil gefällt mir. Kann ich noch eins haben?</ProsthophileHappy.stages.transhumanist_pleased.description>
-  <!-- EN: transhumanist quite pleased -->
-  <ProsthophileHappy.stages.transhumanist_quite_pleased.label>Transhumanist: Gut zufrieden</ProsthophileHappy.stages.transhumanist_quite_pleased.label>
-  <!-- EN: Two artificial parts are better than one. I wish I had more. -->
-  <ProsthophileHappy.stages.transhumanist_quite_pleased.description>Zwei künstliche Körperteile sind besser als eins. Ich wünsche mir noch eins!</ProsthophileHappy.stages.transhumanist_quite_pleased.description>
-  <!-- EN: transhumanist delighted -->
-  <ProsthophileHappy.stages.transhumanist_delighted.label>Transhumanist: Begeistert</ProsthophileHappy.stages.transhumanist_delighted.label>
-  <!-- EN: Three artificial parts, and my weak human flesh is receding. But I still want more machine power. -->
-  <ProsthophileHappy.stages.transhumanist_delighted.description>Drei künstliche Körperteile, das Fleisch weicht langsam. Aber ich brauche noch mehr Maschinen-Power!</ProsthophileHappy.stages.transhumanist_delighted.description>
-  <!-- EN: transhumanist enchanted -->
-  <ProsthophileHappy.stages.transhumanist_enchanted.label>Transhumanist: Verzaubert</ProsthophileHappy.stages.transhumanist_enchanted.label>
-  <!-- EN: Four artificial body parts and I am becoming more than human. But there's still some flesh that needs replacing. -->
-  <ProsthophileHappy.stages.transhumanist_enchanted.description>Vier künstliche Körperteile und ich werde langsam mehr als nur menschlich. Aber es gibt noch immer Fleisch, das ersetzt werden muss.</ProsthophileHappy.stages.transhumanist_enchanted.description>
-  <!-- EN: transhumanist overjoyed -->
-  <ProsthophileHappy.stages.transhumanist_overjoyed.label>Transhumanist: Überglücklich</ProsthophileHappy.stages.transhumanist_overjoyed.label>
-  <!-- EN: Five artificial body parts! How could an enhanced being like me ever feel sad? -->
-  <ProsthophileHappy.stages.transhumanist_overjoyed.description>Fünf künstliche Körperteile! Wie kann ein fortschrittliches Wesen wie ich jemals traurig sein?</ProsthophileHappy.stages.transhumanist_overjoyed.description>
+  <!-- EN: body modder pleased -->
+  <ProsthophileHappy.stages.body_modder_pleased.label>TODO</ProsthophileHappy.stages.body_modder_pleased.label>
+  <!-- EN: This artificial enhancement is cool. I want more. -->
+  <ProsthophileHappy.stages.body_modder_pleased.description>TODO</ProsthophileHappy.stages.body_modder_pleased.description>
+  <!-- EN: body modder quite pleased -->
+  <ProsthophileHappy.stages.body_modder_quite_pleased.label>TODO</ProsthophileHappy.stages.body_modder_quite_pleased.label>
+  <!-- EN: Two artificial enhancements are better than one. I wish I had more. -->
+  <ProsthophileHappy.stages.body_modder_quite_pleased.description>TODO</ProsthophileHappy.stages.body_modder_quite_pleased.description>
+  <!-- EN: body modder delighted -->
+  <ProsthophileHappy.stages.body_modder_delighted.label>TODO</ProsthophileHappy.stages.body_modder_delighted.label>
+  <!-- EN: Three artificial enhancements, and my weak human flesh is receding. But I still want more machine power. -->
+  <ProsthophileHappy.stages.body_modder_delighted.description>TODO</ProsthophileHappy.stages.body_modder_delighted.description>
+  <!-- EN: body modder enchanted -->
+  <ProsthophileHappy.stages.body_modder_enchanted.label>TODO</ProsthophileHappy.stages.body_modder_enchanted.label>
+  <!-- EN: Four artificial enhancements and I am becoming more than human. But there's still some flesh that needs replacing. -->
+  <ProsthophileHappy.stages.body_modder_enchanted.description>TODO</ProsthophileHappy.stages.body_modder_enchanted.description>
+  <!-- EN: body modder overjoyed -->
+  <ProsthophileHappy.stages.body_modder_overjoyed.label>TODO</ProsthophileHappy.stages.body_modder_overjoyed.label>
+  <!-- EN: Five artificial enhancements! How could an enhanced being like me ever feel sad? -->
+  <ProsthophileHappy.stages.body_modder_overjoyed.description>TODO</ProsthophileHappy.stages.body_modder_overjoyed.description>
   <!-- EN: machine body is complete -->
   <ProsthophileHappy.stages.machine_body_is_complete.label>Maschinenkörper ist fertiggestellt</ProsthophileHappy.stages.machine_body_is_complete.label>
   <!-- EN: I asked for this. -->
   <ProsthophileHappy.stages.machine_body_is_complete.description>Genau so, wie ich es haben wollte!</ProsthophileHappy.stages.machine_body_is_complete.description>
   
-  <!-- EN: transhumanist frustrated -->
-  <ProsthophileNoProsthetic.stages.transhumanist_frustrated.label>Transhumanist frustriert</ProsthophileNoProsthetic.stages.transhumanist_frustrated.label>
+  <!-- UNUSED -->
+  <ProsthophileHappy.stages.transhumanist_pleased.label>Transhumanist: Zufrieden</ProsthophileHappy.stages.transhumanist_pleased.label>
+  <ProsthophileHappy.stages.transhumanist_pleased.description>Dieses künstliche Körperteil gefällt mir. Kann ich noch eins haben?</ProsthophileHappy.stages.transhumanist_pleased.description>
+  <ProsthophileHappy.stages.transhumanist_quite_pleased.label>Transhumanist: Gut zufrieden</ProsthophileHappy.stages.transhumanist_quite_pleased.label>
+  <ProsthophileHappy.stages.transhumanist_quite_pleased.description>Zwei künstliche Körperteile sind besser als eins. Ich wünsche mir noch eins!</ProsthophileHappy.stages.transhumanist_quite_pleased.description>
+  <ProsthophileHappy.stages.transhumanist_delighted.label>Transhumanist: Begeistert</ProsthophileHappy.stages.transhumanist_delighted.label>
+  <ProsthophileHappy.stages.transhumanist_delighted.description>Drei künstliche Körperteile, das Fleisch weicht langsam. Aber ich brauche noch mehr Maschinen-Power!</ProsthophileHappy.stages.transhumanist_delighted.description>
+  <ProsthophileHappy.stages.transhumanist_enchanted.label>Transhumanist: Verzaubert</ProsthophileHappy.stages.transhumanist_enchanted.label>
+  <ProsthophileHappy.stages.transhumanist_enchanted.description>Vier künstliche Körperteile und ich werde langsam mehr als nur menschlich. Aber es gibt noch immer Fleisch, das ersetzt werden muss.</ProsthophileHappy.stages.transhumanist_enchanted.description>
+  <ProsthophileHappy.stages.transhumanist_overjoyed.label>Transhumanist: Überglücklich</ProsthophileHappy.stages.transhumanist_overjoyed.label>
+  <ProsthophileHappy.stages.transhumanist_overjoyed.description>Fünf künstliche Körperteile! Wie kann ein fortschrittliches Wesen wie ich jemals traurig sein?</ProsthophileHappy.stages.transhumanist_overjoyed.description>
+  
+  <!-- EN: body modder frustrated -->
+  <ProsthophileNoProsthetic.stages.body_modder_frustrated.label>TODO</ProsthophileNoProsthetic.stages.body_modder_frustrated.label>
   <!-- EN: Flesh is so limiting. I wish I had some kind of artificial body part. -->
+  <ProsthophileNoProsthetic.stages.body_modder_frustrated.description>TODO</ProsthophileNoProsthetic.stages.body_modder_frustrated.description>
+  
+  <!-- UNUSED -->
+  <ProsthophileNoProsthetic.stages.transhumanist_frustrated.label>Transhumanist frustriert</ProsthophileNoProsthetic.stages.transhumanist_frustrated.label>
   <ProsthophileNoProsthetic.stages.transhumanist_frustrated.description>Fleisch ist so eingeschränkt. Ich wünschte, ich hätte irgendein moderneres Körperteil.</ProsthophileNoProsthetic.stages.transhumanist_frustrated.description>
   
   <!-- EN: body purist squeamish -->
   <ProsthophobeUnhappy.stages.body_purist_squeamish.label>Körperpurist: Empfindlich</ProsthophobeUnhappy.stages.body_purist_squeamish.label>
-  <!-- EN: I hate having this unnatural thing attached to me. It feels so filthy! -->
+  <!-- EN: I hate having this unnatural enhancement. I feel filthy! -->
   <ProsthophobeUnhappy.stages.body_purist_squeamish.description>Ein künstliches Körperteil wurde an mir angebracht. Es fühlt sich so dreckig an!</ProsthophobeUnhappy.stages.body_purist_squeamish.description>
   <!-- EN: body purist disgusted -->
   <ProsthophobeUnhappy.stages.body_purist_disgusted.label>Körperpurist: Angewidert</ProsthophobeUnhappy.stages.body_purist_disgusted.label>
-  <!-- EN: Two artificial parts are sullying my natural, pure body. It makes me sick to think of it. -->
+  <!-- EN: Two artificial enhancements are sullying my natural, pure body. It makes me sick to think of it. -->
   <ProsthophobeUnhappy.stages.body_purist_disgusted.description>Zwei künstliche Körperteile haben meinen puren, natürlichen Körper verunstaltet. Es macht mich krank wenn ich daran denken muss.</ProsthophobeUnhappy.stages.body_purist_disgusted.description>
   <!-- EN: body purist violated -->
   <ProsthophobeUnhappy.stages.body_purist_violated.label>Körperpurist: Vergewaltigt</ProsthophobeUnhappy.stages.body_purist_violated.label>
-  <!-- EN: Three artificial parts violate my body's pure flesh. I shudder when I think of it... and these objects shudder with me. -->
+  <!-- EN: Three artificial enhancements violate my body's pure flesh. I shudder when I think of it... and these objects shudder with me. -->
   <ProsthophobeUnhappy.stages.body_purist_violated.description>Drei künstliche Körperteile vergewaltigen meinen Körper. Ich schaudere bei dem Gedanken daran... und diese Teile schaudern mit!</ProsthophobeUnhappy.stages.body_purist_violated.description>
   <!-- EN: body purist horrified -->
   <ProsthophobeUnhappy.stages.body_purist_horrified.label>Körperpurist: Entsetzt</ProsthophobeUnhappy.stages.body_purist_horrified.label>
-  <!-- EN: I have four artificial body parts; it's like I'm becoming a robot. What a horrifying sensation. -->
+  <!-- EN: I have four artificial enhancements; it's like I'm becoming a robot. What a horrifying sensation. -->
   <ProsthophobeUnhappy.stages.body_purist_horrified.description>Vier künstliche Körperteile... Es fühlt sich an, als wenn ich langsam zum Roboter werde! Ein schrecklicher Gedanke!</ProsthophobeUnhappy.stages.body_purist_horrified.description>
   <!-- EN: body purist nightmare -->
   <ProsthophobeUnhappy.stages.body_purist_nightmare.label>Körperpurist: Alptraum</ProsthophobeUnhappy.stages.body_purist_nightmare.label>
-  <!-- EN: Five artificial body parts... Is there anything left of me? Or am I just a robot that thinks it's human? -->
+  <!-- EN: Five artificial enhancements... Is there anything left of me? Or am I just a robot that thinks it's human? -->
   <ProsthophobeUnhappy.stages.body_purist_nightmare.description>Fünf künstliche Körperteile... Ist da noch irgendetwas von mir übrig? Oder bin ich nur ein Roboter, der denkt, er wäre menschlich?</ProsthophobeUnhappy.stages.body_purist_nightmare.description>
   <!-- EN: I have become what I hate -->
   <ProsthophobeUnhappy.stages.I_have_become_what_I_hate.label>Ich wurde, was ich hasse!</ProsthophobeUnhappy.stages.I_have_become_what_I_hate.label>
@@ -167,8 +183,13 @@
   
   <!-- EN: pyromaniac has incendiary weapon -->
   <PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.label>Pyromane hat Brandgeschosswerfer</PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.label>
-  <!-- EN: It makes me think of flame and fire. I'm so happy. -->
+  <!-- EN: It makes me think of flame and fire. I can't wait to use it. -->
   <PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.description>Sie erinnert mich an Feuer und Flammen. Ich bin so glücklich.</PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.description>
+  
+  <!-- EN: beautiful fire -->
+  <PyromaniacNearFire.stages.beautiful_fire.label>TODO</PyromaniacNearFire.stages.beautiful_fire.label>
+  <!-- EN: The sinuous flame dances, warm like love, bright like freedom, all-consuming. -->
+  <PyromaniacNearFire.stages.beautiful_fire.description>TODO</PyromaniacNearFire.stages.beautiful_fire.description>
   
   <!-- EN: undergrounder indoors -->
   <UndergrounderIndoors.stages.undergrounder_indoors.label>Stubenhocker drinnen</UndergrounderIndoors.stages.undergrounder_indoors.label>

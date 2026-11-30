@@ -16,6 +16,9 @@
   <!-- EN: I butchered someone up like an animal. -->
   <ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.description>Ich habe jemanden geschlachtet. Als wär's ein Tier.</ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.description>
   
+  <!-- EN: butchered humanlike corpse -->
+  <ButcheredHumanlikeCorpseOpinion.stages.butchered_humanlike_corpse.label>hat menschliche Leiche geschlachtet</ButcheredHumanlikeCorpseOpinion.stages.butchered_humanlike_corpse.label>
+  
   <!-- EN: catharsis -->
   <Catharsis.stages.catharsis.label>Katharsis</Catharsis.stages.catharsis.label>
   <!-- EN: It felt good to finally unbottle my feelings. -->
@@ -23,13 +26,18 @@
   
   <!-- EN: colonist banished -->
   <ColonistBanished.stages.colonist_banished.label>Kolonist verbannt</ColonistBanished.stages.colonist_banished.label>
-  <!-- EN: We just banished someone. I hope they'll make it, but I'm worried. -->
+  <!-- EN: We just banished someone. I hope they make it, but I'm worried. -->
   <ColonistBanished.stages.colonist_banished.description>Wir haben jemanden verbannt. Ich hoffe sie schaffen es, aber ich habe kein gutes Gefühl dabei.</ColonistBanished.stages.colonist_banished.description>
   
   <!-- EN: colonist banished to death -->
   <ColonistBanishedToDie.stages.colonist_banished_to_death.label>Kolonist zum Sterben verbannt</ColonistBanishedToDie.stages.colonist_banished_to_death.label>
   <!-- EN: We banished someone in such a way that there's almost no way they'll survive. -->
   <ColonistBanishedToDie.stages.colonist_banished_to_death.description>Wir haben jemanden so aus der Kolonie verbannt, der kaum eine Möglichkeit hat zu überleben.</ColonistBanishedToDie.stages.colonist_banished_to_death.description>
+  
+  <!-- EN: Colonist prisoner escaped -->
+  <ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.label>TODO</ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.label>
+  <!-- EN: Can't we keep control of our own people? I feel like anything could happen to me here. -->
+  <ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.description>TODO</ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.description>
   
   <!-- EN: defeated hostile leader {0} -->
   <DefeatedHostileFactionLeader.stages.defeated_hostile_leader.label>Habe feindlichen Anführer {0} besiegt</DefeatedHostileFactionLeader.stages.defeated_hostile_leader.label>
@@ -40,6 +48,21 @@
   <DefeatedHostileFactionLeaderOpinion.stages.defeated_hostile_leader.label>habe feindlichen Anführer besiegt</DefeatedHostileFactionLeaderOpinion.stages.defeated_hostile_leader.label>
   <DefeatedHostileFactionLeaderOpinion.stages.defeated_hostile_leader.description>Sie wollten uns zerstören und ich habe sie besiegt!</DefeatedHostileFactionLeaderOpinion.stages.defeated_hostile_leader.description>
   
+  <!-- EN: defeated insect hive -->
+  <DefeatedInsectHive.stages.defeated_insect_hive.label>TODO</DefeatedInsectHive.stages.defeated_insect_hive.label>
+  <!-- EN: The only good bug is a dead bug! -->
+  <DefeatedInsectHive.stages.defeated_insect_hive.description>TODO</DefeatedInsectHive.stages.defeated_insect_hive.description>
+  
+  <!-- EN: defeated mech cluster -->
+  <DefeatedMechCluster.stages.defeated_mech_cluster.label>TODO</DefeatedMechCluster.stages.defeated_mech_cluster.label>
+  <!-- EN: Blood beats metal, you damn machines! -->
+  <DefeatedMechCluster.stages.defeated_mech_cluster.description>TODO</DefeatedMechCluster.stages.defeated_mech_cluster.description>
+  
+  <!-- EN: denied joining -->
+  <DeniedJoining.stages.denied_joining.label>TODO</DeniedJoining.stages.denied_joining.label>
+  <!-- EN: We just denied someone's request to join us. I hope they make it. -->
+  <DeniedJoining.stages.denied_joining.description>TODO</DeniedJoining.stages.denied_joining.description>
+  
   <!-- EN: failed to rescue {0} -->
   <FailedToRescueRelative.stages.failed_to_rescue.label>Konnten {0} nicht retten</FailedToRescueRelative.stages.failed_to_rescue.label>
   <!-- EN: We had a chance to rescue my relative, and failed. I could have helped! -->
@@ -49,6 +72,11 @@
   <FreedFromSlavery.stages.freed_from_slavery.label>aus Sklaverei befreit</FreedFromSlavery.stages.freed_from_slavery.label>
   <!-- EN: I have been freed from slavery. I'm so thankful! -->
   <FreedFromSlavery.stages.freed_from_slavery.description>Ich wurde aus der Sklaverei befreit. Ich bin so dankbar!</FreedFromSlavery.stages.freed_from_slavery.description>
+  
+  <!-- EN: bloodlust organ harvested -->
+  <HarvestedOrgan_Bloodlust.stages.bloodlust_organ_harvested.label>TODO</HarvestedOrgan_Bloodlust.stages.bloodlust_organ_harvested.label>
+  <!-- EN: Extracting the flesh from their bodies is so bloody and satisfying. -->
+  <HarvestedOrgan_Bloodlust.stages.bloodlust_organ_harvested.description>TODO</HarvestedOrgan_Bloodlust.stages.bloodlust_organ_harvested.description>
   
   <!-- EN: killed someone -->
   <KilledHumanlikeBloodlust.stages.killed_someone.label>Habe jemanden getötet (Blutlust)</KilledHumanlikeBloodlust.stages.killed_someone.label>
@@ -96,9 +124,13 @@
   <NewColonyOptimism.stages.initial_optimism.description>Es ist eine schwierige Situation, aber ich bin auch aufgeregt, dass wir hier eine neue Siedlung gründen.</NewColonyOptimism.stages.initial_optimism.description>
   
   <!-- EN: nuzzled -->
-  <Nuzzled.stages.nuzzled.label>Gehätschelt</Nuzzled.stages.nuzzled.label>
+  <Nuzzled.stages.nuzzled-0.label>Gehätschelt</Nuzzled.stages.nuzzled-0.label>
   <!-- EN: A cute animal nuzzled me. -->
-  <Nuzzled.stages.nuzzled.description>Ein süßes Tier ließ sich von mir hätscheln.</Nuzzled.stages.nuzzled.description>
+  <Nuzzled.stages.nuzzled-0.description>Ein süßes Tier ließ sich von mir hätscheln.</Nuzzled.stages.nuzzled-0.description>
+  <!-- EN: nuzzled -->
+  <Nuzzled.stages.nuzzled-1.label>TODO</Nuzzled.stages.nuzzled-1.label>
+  <!-- EN: It is so cute, and supportive, and loving... I feel fulfilled and refreshed. -->
+  <Nuzzled.stages.nuzzled-1.description>TODO</Nuzzled.stages.nuzzled-1.description>
   
   <!-- EN: observed corpse -->
   <ObservedLayingCorpse.stages.observed_corpse.label>Leiche gesehen</ObservedLayingCorpse.stages.observed_corpse.label>
@@ -110,10 +142,20 @@
   <!-- EN: I saw a rotting corpse laying on the ground. It was disgusting. -->
   <ObservedLayingRottingCorpse.stages.observed_rotting_corpse.description>Ich habe eine verrottende Leiche auf dem Boden liegen sehen. Es war so eklig. Das aufgeblähte Fleisch und all die Maden...</ObservedLayingRottingCorpse.stages.observed_rotting_corpse.description>
   
+  <!-- EN: on duty -->
+  <OnDuty.stages.on_duty.label>TODO</OnDuty.stages.on_duty.label>
+  <!-- EN: I have a job to do. -->
+  <OnDuty.stages.on_duty.description>TODO</OnDuty.stages.on_duty.description>
+  
   <!-- EN: prisoner banished to death -->
   <PrisonerBanishedToDie.stages.prisoner_banished_to_death.label>Gefangenen zum Sterben verbannt</PrisonerBanishedToDie.stages.prisoner_banished_to_death.label>
   <!-- EN: We banished a prisoner in such a way that there's almost no way they'll survive. -->
   <PrisonerBanishedToDie.stages.prisoner_banished_to_death.description>Wir haben einen Gefangenen verbannt, der kaum eine Möglichkeit hat, zu überleben.</PrisonerBanishedToDie.stages.prisoner_banished_to_death.description>
+  
+  <!-- EN: used flame weapon -->
+  <PyroUsed.stages.used_flame_weapon.label>TODO</PyroUsed.stages.used_flame_weapon.label>
+  <!-- EN: The searing heat will make my foes beautiful! -->
+  <PyroUsed.stages.used_flame_weapon.description>TODO</PyroUsed.stages.used_flame_weapon.description>
   
   <!-- EN: prisoner released -->
   <ReleasedHealthyPrisoner.stages.prisoner_released.label>Gefangener wurde entlassen</ReleasedHealthyPrisoner.stages.prisoner_released.label>
@@ -159,6 +201,15 @@
   <SoakingWet.stages.soaking_wet.label>Durchnässt</SoakingWet.stages.soaking_wet.label>
   <!-- EN: I'm soaking wet. -->
   <SoakingWet.stages.soaking_wet.description>Ich bin triefend nass.</SoakingWet.stages.soaking_wet.description>
+  
+  <!-- EN: eager to travel -->
+  <TravelAnticipation.stages.eager_to_travel.label>TODO</TravelAnticipation.stages.eager_to_travel.label>
+  <!-- EN: I've been preparing this caravan for a while. I'm looking forward to the upcoming journey. -->
+  <TravelAnticipation.stages.eager_to_travel.description>TODO</TravelAnticipation.stages.eager_to_travel.description>
+  <!-- EN: excited to travel -->
+  <TravelAnticipation.stages.excited_to_travel.label>TODO</TravelAnticipation.stages.excited_to_travel.label>
+  <!-- EN: So much thought and preparation have gone into this adventure. I can't wait to set off! -->
+  <TravelAnticipation.stages.excited_to_travel.description>TODO</TravelAnticipation.stages.excited_to_travel.description>
   
   <!-- EN: was imprisoned -->
   <WasImprisoned.stages.was_imprisoned.label>wurde eingesperrt</WasImprisoned.stages.was_imprisoned.label>

@@ -6,19 +6,28 @@
   <!-- EN: A bowl-shaped furnishing used to hold a fire. Will light the surroundings and create heat. -->
   <Brazier.description>Ein schalenförmiges Objekt, in dem Feuer entfacht werden kann. Es erhellt die Umgebung und erzeugt Wärme.</Brazier.description>
   
+  <!-- EN: darklight brazier -->
+  <DarklightBrazier.label>TODO</DarklightBrazier.label>
+  <!-- EN: A specially treated brazier that illuminates its surroundings with darklight and creates heat. These satisfy royal brazier requirements. -->
+  <DarklightBrazier.description>TODO</DarklightBrazier.description>
+  
   <!-- EN: drape -->
   <Drape.label>Vorhang</Drape.label>
   <!-- EN: A decorative sheet hanging from a vertical wooden frame. Appropriate for royal rooms. -->
   <Drape.description>Ein dekorativer Vorhang, der an einem hölzernen Gestell hängt. Geeignet für königliche Gemächer.</Drape.description>
   
-  <!-- EN: grand throne -->
+  <!-- EN: grand meditation throne -->
   <GrandThrone.label>prunkvoller Thron</GrandThrone.label>
-  <!-- EN: A massive, ornate chair, designed for a noble to sit and reign. Thrones define the room in which they are placed as a throneroom, and sitting on the satisfies nobles' need for authority. -->
+  <!-- EN: A massive, ornate chair, designed for a dignity-focused psycaster to sit and meditate. Reigning on a throne is a form of meditation that builds up psyfocus. For dignity psycasters, more impressive meditation thrones and thronerooms increase the rate of psyfocus gain. -->
   <GrandThrone.description>Ein massiver verzierter Stuhl, auf dem ein Adliger sitzen und herrschen kann. Ein Thron definiert den Raum, in dem er steht, als Thronsaal. Darauf zu sitzen befriedigt das Bedürfnis des Adels nach Autorität.</GrandThrone.description>
+  <!-- EN: Throne ownership requires a person with a royal title. -->
+  <GrandThrone.comps.CompAssignableToPawn_Throne.noAssignablePawnsDesc>TODO</GrandThrone.comps.CompAssignableToPawn_Throne.noAssignablePawnsDesc>
   
-  <!-- EN: throne -->
+  <!-- EN: meditation throne -->
   <Throne.label>Thron</Throne.label>
-  <!-- EN: A large, ornate chair, designed for a noble to sit and reign. Thrones define the room in which they are placed as a throneroom, and sitting on the satisfies nobles' need for authority. -->
+  <!-- EN: A large, ornate chair designed for a dignity-focused psycaster to sit and meditate. Reigning on a throne is a form of meditation that builds up psyfocus. For dignity psycasters, more impressive meditation thrones and thronerooms increase the rate of psyfocus gain. -->
   <Throne.description>Ein großer verzierter Stuhl, auf dem ein Adliger sitzen und herrschen kann. Ein Thron definiert den Raum, in dem er steht, als Thronsaal. Darauf zu sitzen befriedigt das Bedürfnis des Adels nach Autorität.</Throne.description>
+  <!-- EN: Throne ownership requires a person with a royal title. -->
+  <Throne.comps.CompAssignableToPawn_Throne.noAssignablePawnsDesc>TODO</Throne.comps.CompAssignableToPawn_Throne.noAssignablePawnsDesc>
   
 </LanguageData>

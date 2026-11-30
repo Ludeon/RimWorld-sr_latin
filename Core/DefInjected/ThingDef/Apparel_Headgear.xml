@@ -16,14 +16,24 @@
   <!-- EN: A good-looking hat which projects a slightly urban, money-loving style. Improves social impact. -->
   <Apparel_BowlerHat.description>Ein gut aussehender Hut, welcher einen leicht urbanen, Geld liebenden Stil vermittelt. Verbessert sozialen Eindruck.</Apparel_BowlerHat.description>
   
+  <!-- EN: face mask -->
+  <Apparel_ClothMask.label>TODO</Apparel_ClothMask.label>
+  <!-- EN: A piece of fabric which covers the wearer's mouth and nose with several layers of textile. It is remarkably effective in reducing the effects of environmental toxins. -->
+  <Apparel_ClothMask.description>TODO</Apparel_ClothMask.description>
+  
   <!-- EN: cowboy hat -->
   <Apparel_CowboyHat.label>Cowboyhut</Apparel_CowboyHat.label>
   <!-- EN: Stylish yet rugged, this hat keeps the sun and rain off - and it gives anyone who wears it a bit of extra charm. It is the most important part of traditional western attire. -->
   <Apparel_CowboyHat.description>Stylisch und doch wild hält dieser Hut die Sonne und den Regen ab - und gibt jedem, der ihn trägt, das gewisse Etwas. Er ist der wichtigste Teil eines traditionellen Western-Outfits.</Apparel_CowboyHat.description>
   
+  <!-- EN: hood -->
+  <Apparel_HatHood.label>TODO</Apparel_HatHood.label>
+  <!-- EN: A draped hood which covers the head and ears. -->
+  <Apparel_HatHood.description>TODO</Apparel_HatHood.description>
+  
   <!-- EN: marine helmet -->
   <Apparel_PowerArmorHelmet.label>Marine-Helm</Apparel_PowerArmorHelmet.label>
-  <!-- EN: A marine armor helmet, with a built-in status computer and layered plasteel-weave plates.\n\nArmor like this is often used by imperial janissaries and rapid-incursion space marines. -->
+  <!-- EN: A marine armor helmet, with a built-in status computer and layered plasteel-weave plates.\n\nArmor like this is often used by rapid-incursion space marines. -->
   <Apparel_PowerArmorHelmet.description>Ein gepanzerter Helm mit eingebautem Statuscomputer und schützenden Plastahlgeflechtplatten.\n\nRüstungen wie diese werden häufig von imperialen Janitscharen und Space-Marines-Sturmtruppen verwendet.</Apparel_PowerArmorHelmet.description>
   
   <!-- EN: psychic foil helmet -->
@@ -51,9 +61,9 @@
   <!-- EN: An artistically terrifying war mask. It hides the wearer's face and makes them more confident. -->
   <Apparel_WarMask.description>Eine künstlerisch erschreckende Kriegsmaske. Sie versteckt das Gesicht des Trägers und verleiht ihm mehr Selbstbewusstsein.</Apparel_WarMask.description>
   
-  <!-- EN: war veil -->
+  <!-- EN: veil -->
   <Apparel_WarVeil.label>Kriegsschleier</Apparel_WarVeil.label>
-  <!-- EN: A war veil, made out of reinforced cloth torn to appear damaged in combat. Some believe this functions as a talisman of courage. -->
+  <!-- EN: A piece of fabric which covers the wearer's face. It protects surprisingly well against pollution. -->
   <Apparel_WarVeil.description>Ein Kriegsschleier aus verstärktem Tuch. Er wurde angerissen, um dem Träger das Aussehen eines Schlachtveteranen zu geben. Einige glauben daran, dass es ein Talisman des Mutes ist.</Apparel_WarVeil.description>
   
 </LanguageData>

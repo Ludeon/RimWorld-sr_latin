@@ -1,6 +1,16 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
+  <!-- EN: acid burn -->
+  <AcidBurn.label>TODO</AcidBurn.label>
+  <!-- EN: {0} has burned to death. -->
+  <AcidBurn.deathMessage>TODO</AcidBurn.deathMessage>
+  
+  <!-- EN: beam -->
+  <Beam.label>TODO</Beam.label>
+  <!-- EN: {0} has been beamed to death. -->
+  <Beam.deathMessage>TODO</Beam.deathMessage>
+  
   <!-- EN: bomb -->
   <Bomb.label>Explosion</Bomb.label>
   <!-- EN: {0} has died in an explosion. -->
@@ -10,6 +20,11 @@
   <BombSuper.label>Explosion</BombSuper.label>
   <!-- EN: {0} has died in an explosion. -->
   <BombSuper.deathMessage>{0} ist in einer Explosion umgekommen.</BombSuper.deathMessage>
+  
+  <!-- EN: decayed organ -->
+  <Decayed.label>TODO</Decayed.label>
+  <!-- EN: {0} died from metabolic disruptions caused by organ decay. -->
+  <Decayed.deathMessage>TODO</Decayed.deathMessage>
   
   <!-- EN: deterioration -->
   <Deterioration.label>Verderben</Deterioration.label>
@@ -26,6 +41,16 @@
   <!-- EN: {0} has been killed. -->
   <Mining.deathMessage>{0} wurde abgebaut.</Mining.deathMessage>
   
+  <!-- EN: nerve -->
+  <Nerve.label>TODO</Nerve.label>
+  <!-- EN: {0} has been killed by nerve shock. -->
+  <Nerve.deathMessage>TODO</Nerve.deathMessage>
+  
+  <!-- EN: nerve stun -->
+  <NerveStun.label>TODO</NerveStun.label>
+  <!-- EN: {0} has been killed. -->
+  <NerveStun.deathMessage>TODO</NerveStun.deathMessage>
+  
   <!-- EN: rotting -->
   <Rotting.label>Verrotten</Rotting.label>
   <!-- EN: {0} has been killed. -->
@@ -35,5 +60,15 @@
   <Smoke.label>Rauch</Smoke.label>
   <!-- EN: {0} has been killed. -->
   <Smoke.deathMessage>{0} starb an einer Rauchvergiftung.</Smoke.deathMessage>
+  
+  <!-- EN: thump -->
+  <Thump.label>TODO</Thump.label>
+  <!-- EN: {0} has been shot to death. -->
+  <Thump.deathMessage>TODO</Thump.deathMessage>
+  
+  <!-- EN: vaporize -->
+  <Vaporize.label>TODO</Vaporize.label>
+  <!-- EN: {0} has been vaporized by extreme heat. -->
+  <Vaporize.deathMessage>TODO</Vaporize.deathMessage>
   
 </LanguageData>

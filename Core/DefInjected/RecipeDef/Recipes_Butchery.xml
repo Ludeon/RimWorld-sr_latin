@@ -8,11 +8,18 @@
   <!-- EN: Butchering. -->
   <ButcherCorpseFlesh.jobString>Schlachtet Kreatur.</ButcherCorpseFlesh.jobString>
   
-  <!-- EN: disassemble mechanoid -->
+  <!-- EN: shred mechanoid or drone -->
   <ButcherCorpseMechanoid.label>zerlege Mechanoiden</ButcherCorpseMechanoid.label>
-  <!-- EN: Disassemble a dead mechanoid into its component parts. -->
+  <!-- EN: Shred a dead mechanoid or drone to salvage usable material. -->
   <ButcherCorpseMechanoid.description>Zerlegt einen Mechanoiden in seine Einzelteile.</ButcherCorpseMechanoid.description>
-  <!-- EN: Disassembling mechanoid. -->
+  <!-- EN: Shredding mechanoid. -->
   <ButcherCorpseMechanoid.jobString>Zerlegt Mechanoiden.</ButcherCorpseMechanoid.jobString>
+  
+  <!-- EN: smash mechanoid or drone -->
+  <SmashCorpseMechanoid.label>TODO</SmashCorpseMechanoid.label>
+  <!-- EN: Smash a dead mechanoid or drone with simple hand tools to salvage usable material. -->
+  <SmashCorpseMechanoid.description>TODO</SmashCorpseMechanoid.description>
+  <!-- EN: Smashing mechanoid. -->
+  <SmashCorpseMechanoid.jobString>TODO</SmashCorpseMechanoid.jobString>
   
 </LanguageData>

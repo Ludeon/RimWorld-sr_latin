@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: [PAWN_nameDef] was born during a time of unrest on [PAWN_possessive] homeworld, as climate change threatened mass starvation and flooding. As [PAWN_pronoun] grew up the situation worsened - billions died and peaceful states descended into anarchy. [PAWN_nameDef] and [PAWN_possessive] parents did whatever they had to do to survive. -->
+  <ApocalypseSurvivor23.description>[PAWN_nameDef] wurde auf [PAWN_possessive]er Heimatwelt in eine Zeit von klimawandelbedingten Hungersnöten und Überschwemmungen hineingeboren. Als [PAWN_pronoun] aufwuchs verschlechterte sich die Situation weiter - Milliarden Menschen starben und friedliche Staaten verfielen in Anarchie. [PAWN_nameDef] und [PAWN_possessive]e Eltern taten alles, um zu überleben.</ApocalypseSurvivor23.description>
+  <!-- EN: apocalypse survivor -->
+  <ApocalypseSurvivor23.title>Apokalypseüberlebender</ApocalypseSurvivor23.title>
+  <ApocalypseSurvivor23.titleFemale>Apokalypseüberlebende</ApocalypseSurvivor23.titleFemale>
+  <!-- EN: survivor -->
+  <ApocalypseSurvivor23.titleShort>Überlebender</ApocalypseSurvivor23.titleShort>
+  <ApocalypseSurvivor23.titleShortFemale>Überlebende</ApocalypseSurvivor23.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] grew up in cave complex deep beneath the surface of an inhospitable world. [PAWN_pronoun] worked with the other children tending the tribe's fungus crops. -->
+  <CaveworldTender26.description>TODO</CaveworldTender26.description>
+  <!-- EN: caveworld tender -->
+  <CaveworldTender26.title>TODO</CaveworldTender26.title>
+  <!-- EN: cave kid -->
+  <CaveworldTender26.titleShort>TODO</CaveworldTender26.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] worked as a digger in the massive underground cave complex.\n\n[PAWN_pronoun] knows rock so well that [PAWN_pronoun] can almost navigate caves by smell. -->
+  <CaveworldTunneler48.description>[PAWN_nameDef] arbeitete als {PAWN_gender ? Gräber : Gräberin} in einem riesigen Untergrundkomplex.\n\n[PAWN_pronoun] kennt sich mit Gesteinen so gut aus, dass [PAWN_pronoun] allein nach dem Geruch durch Höhlen navigieren könnte.</CaveworldTunneler48.description>
+  <!-- EN: caveworld tunneler -->
+  <CaveworldTunneler48.title>Höhlenweltgräber</CaveworldTunneler48.title>
+  <CaveworldTunneler48.titleFemale>Höhlenweltgräberin</CaveworldTunneler48.titleFemale>
+  <!-- EN: tunneler -->
+  <CaveworldTunneler48.titleShort>Tunnelgräber</CaveworldTunneler48.titleShort>
+  <CaveworldTunneler48.titleShortFemale>Tunnelgräberin</CaveworldTunneler48.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] never knew [PAWN_possessive] parents. [PAWN_possessive] earliest memories were of drudgery in the mines and workhouses of [PAWN_possessive] industrial world.\n\nBecause of this, [PAWN_pronoun] never received a proper education. -->
+  <IndustrialOrphan13.description>[PAWN_nameDef] kannte nie [PAWN_possessive]e Eltern. [PAWN_possessive]e frühesten Erinnerungen handelten von der Schufterei in den Minen und Fabrikhallen auf [PAWN_possessive]er industriellen Welt.\n\nAus diesem Grund erhielt [PAWN_pronoun] nie eine richtige schulische Ausbildung.</IndustrialOrphan13.description>
+  <!-- EN: industrial orphan -->
+  <IndustrialOrphan13.title>Industriewaise</IndustrialOrphan13.title>
+  <!-- EN: orphan -->
+  <IndustrialOrphan13.titleShort>Waise</IndustrialOrphan13.titleShort>
+  
+  <!-- EN: Born to the administrators of a rimworld colony, [PAWN_nameDef] was enrolled in a youth program that taught military scouting skills.\n\n[PAWN_pronoun] learned to survive in the wilderness, to obey, and not to ask questions. -->
+  <Scout44.description>Aufgewachsen bei Verwaltern einer Randwelt-Kolonie, musste [PAWN_nameDef] an einem Jugendprogramm teilnehmen, wo [PAWN_pronoun] in militärische Aufklärung unterrichtet wurde.\n\n[PAWN_pronoun] lernte in der Wildnis zu überleben, zu gehorchen und keine Fragen zu stellen.</Scout44.description>
+  <!-- EN: scout -->
+  <Scout44.title>Späher</Scout44.title>
+  <Scout44.titleFemale>Späherin</Scout44.titleFemale>
+  <!-- EN: scout -->
+  <Scout44.titleShort>Späher</Scout44.titleShort>
+  <Scout44.titleShortFemale>Späherin</Scout44.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] grew up in a shelter deep beneath a toxic world. [PAWN_pronoun] received a comprehensive education, but had no opportunity to do physical labour. -->
+  <ShelterChild50.description>[PAWN_nameDef] wuchs in einem Bunker tief unter der Oberfläche einer toxischen Welt auf. [PAWN_pronoun] erhielt eine umfassende Ausbildung, aber hatte keine Gelegenheit, körperliche Arbeit zu verrichten.</ShelterChild50.description>
+  <!-- EN: shelter child -->
+  <ShelterChild50.title>Bunkerkind</ShelterChild50.title>
+  <!-- EN: shelterkid -->
+  <ShelterChild50.titleShort>Bunkerkind</ShelterChild50.titleShort>
+  
+  <!-- EN: On the most corrupt urbworlds, scientists without a moral compass commit unspeakable atrocities in the name of research. [PAWN_nameDef] was kept alone in a sealed facility from birth and subjected to a variety of behavioural experiments in an attempt to turn [PAWN_objective] into a perfect super-soldier. -->
+  <TestSubject15.description>Auf den korruptesten Fabrikwelten begehen skrupellose Wissenschaftler im Namen der Forschung entsetzliche Gräueltaten. [PAWN_nameDef] wurde von Geburt an allein in einer versiegelten Einrichtung gehalten und einer Vielzahl von Verhaltensexperimenten unterzogen, um [PAWN_objective] zu einem perfekten Supersoldaten zu machen.</TestSubject15.description>
+  <!-- EN: test subject -->
+  <TestSubject15.title>Testsubjekt</TestSubject15.title>
+  <!-- EN: testee -->
+  <TestSubject15.titleShort>Subjekt</TestSubject15.titleShort>
+  
+  <!-- EN: The urbworlds - ancient and deep industrial cityscapes bursting with humanity and poison. [PAWN_nameDef] grew up in the dark, unwanted reaches of such a place. [PAWN_pronoun] had to fight for every scrap of food. -->
+  <UrbworldUrchin61.description>Die Fabrikwelten - uralte und tiefindustrielle Landschaften, überfüllt mit Menschen und Gift. [PAWN_nameDef] wuchs im dunklen und unerwünschten Teil der Welt auf. [PAWN_pronoun] musste für [PAWN_possessive] Essen kämpfen.</UrbworldUrchin61.description>
+  <!-- EN: urbworld urchin -->
+  <UrbworldUrchin61.title>Fabrikweltstraßenkind</UrbworldUrchin61.title>
+  <!-- EN: urchin -->
+  <UrbworldUrchin61.titleShort>Straßenkind</UrbworldUrchin61.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was tasked with watching [PAWN_possessive] family's herds, but often shirked [PAWN_possessive] duties to go exploring the crashed warships scattered around the planet. -->
+  <WreckageExplorer93.description>[PAWN_nameDef] wurde damit beauftragt, die Herden [PAWN_possessive]er Familie zu überwachen, aber oft entzog [PAWN_pronoun] sich [PAWN_possessive]en Pflichten, um die zerstörten Kriegsschiffe, die auf dem Planeten überall verstreut waren, zu erforschen.</WreckageExplorer93.description>
+  <!-- EN: wreckage explorer -->
+  <WreckageExplorer93.title>Wrackforscher</WreckageExplorer93.title>
+  <WreckageExplorer93.titleFemale>Wrackforscherin</WreckageExplorer93.titleFemale>
+  <!-- EN: explorer -->
+  <WreckageExplorer93.titleShort>Forscher</WreckageExplorer93.titleShort>
+  <WreckageExplorer93.titleShortFemale>Forscherin</WreckageExplorer93.titleShortFemale>
+  
+</LanguageData>

@@ -59,51 +59,77 @@
   <!-- EN: I had a great time in a wonderful rec room. I could stay there forever. -->
   <JoyActivityInImpressiveRecRoom.stages.wondrously_impressive_rec_room.description>Ich hatte eine sehr gute Zeit im besten Aufenthaltsraum, den man sich nur vorstellen kann. Hier könnte ich für immer bleiben.</JoyActivityInImpressiveRecRoom.stages.wondrously_impressive_rec_room.description>
   
-  <!-- EN: awful barrack -->
+  <!-- EN: awful barracks -->
+  <SleptInBarracks.stages.awful_barracks.label>TODO</SleptInBarracks.stages.awful_barracks.label>
+  <!-- EN: I had to sleep in an awful barracks. Not only was it a horrible room, but I also had to share it! -->
+  <SleptInBarracks.stages.awful_barracks.description>TODO</SleptInBarracks.stages.awful_barracks.description>
+  <!-- EN: dull barracks -->
+  <SleptInBarracks.stages.dull_barracks.label>TODO</SleptInBarracks.stages.dull_barracks.label>
+  <!-- EN: I had to sleep in a dull barracks. Not only that, but I also had to share it with other people. -->
+  <SleptInBarracks.stages.dull_barracks.description>TODO</SleptInBarracks.stages.dull_barracks.description>
+  <!-- EN: mediocre barracks -->
+  <SleptInBarracks.stages.mediocre_barracks.label>TODO</SleptInBarracks.stages.mediocre_barracks.label>
+  <!-- EN: I had to sleep in a mediocre barracks with other people around. I really don't like this. -->
+  <SleptInBarracks.stages.mediocre_barracks.description>TODO</SleptInBarracks.stages.mediocre_barracks.description>
+  <!-- EN: decent barracks -->
+  <SleptInBarracks.stages.decent_barracks.label>TODO</SleptInBarracks.stages.decent_barracks.label>
+  <!-- EN: I slept in a decent barracks, but I really dislike sharing a sleeping space. -->
+  <SleptInBarracks.stages.decent_barracks.description>TODO</SleptInBarracks.stages.decent_barracks.description>
+  <!-- EN: slightly impressive barracks -->
+  <SleptInBarracks.stages.slightly_impressive_barracks.label>TODO</SleptInBarracks.stages.slightly_impressive_barracks.label>
+  <!-- EN: I got to sleep in a pretty nice barracks. But I really don't like sharing a room with others. -->
+  <SleptInBarracks.stages.slightly_impressive_barracks.description>TODO</SleptInBarracks.stages.slightly_impressive_barracks.description>
+  <!-- EN: impressive barracks -->
+  <SleptInBarracks.stages.impressive_barracks.label>TODO</SleptInBarracks.stages.impressive_barracks.label>
+  <!-- EN: I got to sleep in an impressive barracks. It sucks that I had to share it, though. -->
+  <SleptInBarracks.stages.impressive_barracks.description>TODO</SleptInBarracks.stages.impressive_barracks.description>
+  <!-- EN: very impressive barracks -->
+  <SleptInBarracks.stages.very_impressive_barracks.label>TODO</SleptInBarracks.stages.very_impressive_barracks.label>
+  <!-- EN: I slept in a very impressive barracks. I don't even mind sharing it. -->
+  <SleptInBarracks.stages.very_impressive_barracks.description>TODO</SleptInBarracks.stages.very_impressive_barracks.description>
+  <!-- EN: extremely impressive barracks -->
+  <SleptInBarracks.stages.extremely_impressive_barracks.label>TODO</SleptInBarracks.stages.extremely_impressive_barracks.label>
+  <!-- EN: I slept in an extremely impressive barracks. I don't even mind sharing it. -->
+  <SleptInBarracks.stages.extremely_impressive_barracks.description>TODO</SleptInBarracks.stages.extremely_impressive_barracks.description>
+  <!-- EN: unbelievably impressive barracks -->
+  <SleptInBarracks.stages.unbelievably_impressive_barracks.label>TODO</SleptInBarracks.stages.unbelievably_impressive_barracks.label>
+  <!-- EN: The barracks I slept in was so impressive that I don't even mind sharing it. -->
+  <SleptInBarracks.stages.unbelievably_impressive_barracks.description>TODO</SleptInBarracks.stages.unbelievably_impressive_barracks.description>
+  <!-- EN: wondrously impressive barracks -->
+  <SleptInBarracks.stages.wondrously_impressive_barracks.label>TODO</SleptInBarracks.stages.wondrously_impressive_barracks.label>
+  <!-- EN: I slept in a barracks that was simply wondrous. Even sharing such a space makes me happy. -->
+  <SleptInBarracks.stages.wondrously_impressive_barracks.description>TODO</SleptInBarracks.stages.wondrously_impressive_barracks.description>
+  
+  <!-- UNUSED -->
   <SleptInBarracks.stages.awful_barrack.label>abscheulicher Schlafsaal</SleptInBarracks.stages.awful_barrack.label>
-  <!-- EN: I had to sleep in an awful barrack. Not only was it a horrible room, but I also had to share it! -->
   <SleptInBarracks.stages.awful_barrack.description>Ich schlief an einem abscheulichen Ort. Und ich musste den Platz auch noch mit anderen teilen.</SleptInBarracks.stages.awful_barrack.description>
-  <!-- EN: dull barrack -->
   <SleptInBarracks.stages.dull_barrack.label>langweiliger Schlafsaal</SleptInBarracks.stages.dull_barrack.label>
-  <!-- EN: I had to sleep in a dull barrack. Not only that, but I also had to share it with other people. -->
   <SleptInBarracks.stages.dull_barrack.description>Ich schlief in einem langweiligen Raum und musste ihn auch noch mit anderen teilen.</SleptInBarracks.stages.dull_barrack.description>
-  <!-- EN: mediocre barrack -->
   <SleptInBarracks.stages.mediocre_barrack.label>mittelmäßiger Schlafsaal</SleptInBarracks.stages.mediocre_barrack.label>
-  <!-- EN: I had to sleep in a mediocre barrack with other people around. I really don't like this. -->
   <SleptInBarracks.stages.mediocre_barrack.description>Ich schlief in einem mittelmäßigen Schlafsaal und musste den Raum auch noch teilen. Mir gefällt das wirklich nicht.</SleptInBarracks.stages.mediocre_barrack.description>
-  <!-- EN: decent barrack -->
   <SleptInBarracks.stages.decent_barrack.label>brauchbarer Schlafsaal</SleptInBarracks.stages.decent_barrack.label>
-  <!-- EN: I slept in a decent barrack, but I really dislike sharing a sleeping space. -->
   <SleptInBarracks.stages.decent_barrack.description>Ich schlief in einem ganz angenehmen Schlafsaal. Ich wünschte nur, dass ich den Raum nicht mit anderen teilen müsste.</SleptInBarracks.stages.decent_barrack.description>
-  <!-- EN: slightly impressive barrack -->
   <SleptInBarracks.stages.slightly_impressive_barrack.label>fast eindrucksvoller Schlafsaal</SleptInBarracks.stages.slightly_impressive_barrack.label>
-  <!-- EN: I got to sleep in a pretty nice barrack. But I really don't like sharing a room with others. -->
   <SleptInBarracks.stages.slightly_impressive_barrack.description>Ich schlief in einem wirklich ganz netten Schlafsaal. Ich wünschte nur, ich hätte mein eigenes Schlafzimmer.</SleptInBarracks.stages.slightly_impressive_barrack.description>
-  <!-- EN: impressive barrack -->
   <SleptInBarracks.stages.impressive_barrack.label>eindrucksvoller Schlafsaal</SleptInBarracks.stages.impressive_barrack.label>
-  <!-- EN: I got to sleep in an impressive barrack. It sucks that I had to share it, though. -->
   <SleptInBarracks.stages.impressive_barrack.description>Ich schlief in einem eindrucksvollen Schlafsaal. Ich mag ihn, aber ich wünschte, ich hätte mein eigenes Schlafzimmer.</SleptInBarracks.stages.impressive_barrack.description>
-  <!-- EN: very impressive barrack -->
   <SleptInBarracks.stages.very_impressive_barrack.label>sehr eindrucksvoller Schlafsaal</SleptInBarracks.stages.very_impressive_barrack.label>
-  <!-- EN: I slept in a very impressive barrack. I don't even mind sharing it. -->
   <SleptInBarracks.stages.very_impressive_barrack.description>Ich schlief in einem sehr beeindruckenden Schlafsaal. Es stört mich nicht einmal, dass ich ihn nicht für mich alleine habe.</SleptInBarracks.stages.very_impressive_barrack.description>
-  <!-- EN: extremely impressive barrack -->
   <SleptInBarracks.stages.extremely_impressive_barrack.label>extrem eindrucksvoller Schlafsaal</SleptInBarracks.stages.extremely_impressive_barrack.label>
-  <!-- EN: I slept in an extremely impressive barrack. I don't even mind sharing it. -->
   <SleptInBarracks.stages.extremely_impressive_barrack.description>Ich schlief in einem extrem eindrucksvollen Schlafsaal. Es stört mich nicht einmal, dass ich ihn mit anderen teilen muss.</SleptInBarracks.stages.extremely_impressive_barrack.description>
-  <!-- EN: unbelievably impressive barrack -->
   <SleptInBarracks.stages.unbelievably_impressive_barrack.label>unglaublich eindrucksvoller Schlafsaal</SleptInBarracks.stages.unbelievably_impressive_barrack.label>
-  <!-- EN: The barrack I slept in was so impressive that I don't even mind sharing it. -->
   <SleptInBarracks.stages.unbelievably_impressive_barrack.description>Ich schlief in einem so unglaublich eindrucksvollen Schlafsaal, dass es nicht einmal schlimm ist, den Raum mit anderen zu teilen.</SleptInBarracks.stages.unbelievably_impressive_barrack.description>
-  <!-- EN: wondrously impressive barrack -->
   <SleptInBarracks.stages.wondrously_impressive_barrack.label>übernatürlich traumhafter Schlafsaal</SleptInBarracks.stages.wondrously_impressive_barrack.label>
-  <!-- EN: I slept in a barrack that was simply wondrous. Even sharing such a space makes me happy. -->
   <SleptInBarracks.stages.wondrously_impressive_barrack.description>Ich schlief in einem Saal, der einfach nur perfekt ist. Selbst das Teilen mit anderen ist wunderbar.</SleptInBarracks.stages.wondrously_impressive_barrack.description>
   
   <!-- EN: awful bedroom -->
   <SleptInBedroom.stages.awful_bedroom.label>abscheuliches Schlafzimmer</SleptInBedroom.stages.awful_bedroom.label>
   <!-- EN: I had to sleep in an awful room. -->
   <SleptInBedroom.stages.awful_bedroom.description>Ich schlief an einem abscheulichen Ort.</SleptInBedroom.stages.awful_bedroom.description>
+  <!-- EN: mediocre bedroom -->
+  <SleptInBedroom.stages.mediocre_bedroom.label>TODO</SleptInBedroom.stages.mediocre_bedroom.label>
+  <!-- EN: I slept in a mediocre bedroom. Better than the alternative. -->
+  <SleptInBedroom.stages.mediocre_bedroom.description>TODO</SleptInBedroom.stages.mediocre_bedroom.description>
   <!-- EN: decent bedroom -->
   <SleptInBedroom.stages.decent_bedroom.label>brauchbares Schlafzimmer</SleptInBedroom.stages.decent_bedroom.label>
   <!-- EN: I got to sleep in a pretty decent bedroom. -->

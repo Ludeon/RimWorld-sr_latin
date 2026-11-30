@@ -11,6 +11,11 @@
   <!-- EN: To make colonists work at a table, select the table and open the Bills tab. Here, you can say what meals to cook, what things to craft, what creatures to butcher. -->
   <BillsTab.helpText>Wähle einen Arbeitstisch aus und klicke auf dem Tab 'Aufgaben', um zu bestimmen, welche Arbeiten an diesem Tisch durchgeführt werden sollen. Je nach Arbeitstisch können z.B. Mahlzeiten gekocht, Gegenstände hergestellt oder Kreaturen geschlachtet werden.</BillsTab.helpText>
   
+  <!-- EN: books -->
+  <Books.label>TODO</Books.label>
+  <!-- EN: Colonists read books for recreation, to gain skills, to unlock research, and more. You can see a specific book's effects by selecting it and opening its 'Details' tab.\n\nTo choose what colonists will read, open the ASSIGN tab and configure READING POLICIES.\n\nStore books in bookcases to passively enhance intellectual and reading work done nearby, and increase the beauty of the bookcase. Bookcases passively increase research speed, XP gained from reading, and recreation gained from reading in the same room. -->
+  <Books.helpText>TODO</Books.helpText>
+  
   <!-- EN: Build orbital trade beacon -->
   <BuildOrbitalTradeBeacon.label>Orbitales Funkfeuer bauen</BuildOrbitalTradeBeacon.label>
   <!-- EN: To send items or silver to orbital traders, you must build an ORBITAL TRADE BEACON and place a stockpile of items near it. -->
@@ -20,6 +25,8 @@
   <Capturing.label>Gefangen nehmen</Capturing.label>
   <!-- EN: When an enemy is downed on the ground but not dead, you can CAPTURE them.\n\nTo capture, select a colonist, right-click on the incapacitated enemy, and select Capture.\n\nYou'll need an extra bed marked for prisoner use. -->
   <Capturing.helpText>Feinde, die bewusstlos auf dem Boden liegen, können gefangen genommen werden.\n\nWähle einen Kolonisten aus, klicke mit der rechten Maustaste auf den bewusstlosen Feind und benutze 'Fangen'.\n\nBeachte, dass dafür ein Bett vorhanden sein muss, das für Gefangene markiert ist.</Capturing.helpText>
+  <!-- EN: When an enemy is downed on the ground but not dead, you can CAPTURE them.\n\nTo capture, select a colonist, press the left trigger button on the incapacitated enemy, and select Capture.\n\nYou'll need an extra bed marked for prisoner use. -->
+  <Capturing.helpTextController>TODO</Capturing.helpTextController>
   
   <!-- EN: Door opening speeds -->
   <DoorOpenSpeed.label>Tür-Auf-Geschwindigkeit</DoorOpenSpeed.label>
@@ -46,25 +53,38 @@
   <!-- EN: You can assign colonists to take specific drugs on a specific schedule. For example, you can make them take infection-blocking drugs regularly, or drink a beer a day to stay happy.\n\nOpen the ASSIGN tab and press the 'Manage drug policies' button. Create a new drug policy. Then, you can assign this policy to colonists.\n\nColonists can still take drugs not in their policy. You can tell them what to do, but they also follow their own desires! -->
   <DrugPolicies.helpText>Für jeden Kolonisten kannst du einen Zeitplan bestimmen, wann sie welche Drogen einnehmen sollen. Z.B. kannst du sie regelmäßig Drogen gegen Infektionen einnehmen lassen, oder täglich ein Bier trinken lassen, um sie bei Laune zu halten.\n\nÖffne den Tab ZUWEISUNG, drücke auf die Schaltfläche 'Drogenrichtlinien' und erstelle eine neue Richtlinie. Danach kannst du deinen Kolonisten diese Richtlinie zuweisen.\n\nBeachte, dass Kolonisten auch Drogen außerhalb der vorgegebenen Zeit einnehmen können. Du kannst ihnen vorschreiben, was sie tun sollen, aber den Kolonisten sind ihre Bedürfnisse wichtiger!</DrugPolicies.helpText>
   
+  <!-- EN: Positioning fighters -->
+  <GroupGotoHereDragging.label>TODO</GroupGotoHereDragging.label>
+  <!-- EN: Right-click and drag to have your drafted fighters form a line.\n\nSpread out - bunched-up targets are easy to hit! -->
+  <GroupGotoHereDragging.helpText>TODO</GroupGotoHereDragging.helpText>
+  <!-- EN: Hold the left trigger button and drag to have your drafted fighters form a line.\n\nSpread out - bunched-up targets are easy to hit! -->
+  <GroupGotoHereDragging.helpTextController>TODO</GroupGotoHereDragging.helpTextController>
+  
   <!-- EN: Interacting with traders -->
   <InteractingWithTraders.label>Interaktion mit Händlern</InteractingWithTraders.label>
-  <!-- EN: You can talk to people with ? over their heads.\n\nSelect a colonist and right-click on the character with ? attached to his head. -->
+  <!-- EN: You can talk to people with ? over their heads.\n\nSelect a colonist and right-click on the character with ? attached to their head. -->
   <InteractingWithTraders.helpText>Du kannst Leute, die mit einem ? markiert sind, ansprechen.\n\nWähle einen Kolonisten aus und klicke mit der rechten Maustaste auf eine Person, die ein Fragezeichen neben ihrem Kopf hat.</InteractingWithTraders.helpText>
+  <!-- EN: You can talk to people with ? over their heads.\n\nSelect a colonist and press the left trigger button on the character with ? attached to their head. -->
+  <InteractingWithTraders.helpTextController>TODO</InteractingWithTraders.helpTextController>
   
   <!-- EN: Using the comms console -->
   <OpeningComms.label>Funkanlage nutzen</OpeningComms.label>
   <!-- EN: To communicate, select a colonist and right-click on the comms console. -->
   <OpeningComms.helpText>Wähle einen Kolonisten aus und klicke mit der rechten Maustaste auf die Funkanlage, um Kontakt mit einer anderen Fraktion aufzubauen.</OpeningComms.helpText>
+  <!-- EN: To communicate, select a colonist and press the left trigger button on the comms console. -->
+  <OpeningComms.helpTextController>TODO</OpeningComms.helpTextController>
   
   <!-- EN: Prisoner tab -->
   <PrisonerTab.label>Gefängnis-Tab</PrisonerTab.label>
-  <!-- EN: Look in a prisoner's 'Prisoner' tab to set how they'll be treated.\n\nYou can set whether they'll be recruited, ignored or executed, whether they eat, and what kind of medical care they get.\n\nColonists with the Warden work type will interact with the prisoner. -->
+  <!-- EN: Look in a prisoner's 'Prisoner' tab to set how they'll be treated.\n\nYou can set whether they'll be recruited, ignored, or executed, and what kind of medical care they get. You can set food restrictions for the prisoner in their health tab.\n\nColonists with the Warden work type will interact with the prisoner. -->
   <PrisonerTab.helpText>Schau dir den Gefängnis-Tab von Gefangenen an, um zu bestimmen, wie sie behandelt werden sollen.\n\nStelle ein, ob sie rekrutiert, ignoriert oder exekutiert werden sollen, ob sie Essen bekommen dürfen und welche medizinische Versorgung maximal erlaubt ist.\n\nBeachte, dass nur Kolonisten, die als Aufseher bestimmt sind, mit den Gefangenen interagieren können.</PrisonerTab.helpText>
   
   <!-- EN: Order queueing -->
   <QueueOrders.label>Befehlswarteschlange</QueueOrders.label>
   <!-- EN: When giving commands to pawns, you can queue up multiple orders by holding "shift". This also works when giving jobs to undrafted pawns. -->
   <QueueOrders.helpText>Halte die Umschalt-Taste gedrückt, während du die Kolonisten befehligst, um mehrere Befehle in eine Warteschlange einzureihen. Dies funktioniert auch bei Kolonisten, die nicht im Kampfmodus sind.</QueueOrders.helpText>
+  <!-- EN: When giving commands to pawns, you can queue up multiple orders by holding {Key:QueueOrder}. This also works when giving jobs to undrafted pawns. -->
+  <QueueOrders.helpTextController>TODO</QueueOrders.helpTextController>
   
   <!-- EN: Reforming caravans -->
   <ReformCaravan.label>Karawanen reformieren</ReformCaravan.label>
@@ -75,11 +95,18 @@
   <Rescuing.label>Retten</Rescuing.label>
   <!-- EN: To rescue a wounded person, select a healthy colonist and then right-click on the wounded one.\n\nIf you rescue a non-colonist, they won't necessarily join your colony. They may simply walk away after healing. If you want to guarantee that they join, capture them and recruit them. -->
   <Rescuing.helpText>Bewusstlose Personen können gerettet werden. Wähle einen gesunden Kolonisten aus und klicke dann mit der rechten Maustaste auf den Bewusstlosen.\n\nEs besteht die Chance, dass Personen, die nicht zur deiner Kolonie gehören, deiner Kolonie beitreten werden. Ansonsten werden sie einfach weglaufen, nachdem sie geheilt worden sind. Um einen Beitritt zu erzwingen, musst du sie gefangen nehmen und versuchen zu rekrutieren.</Rescuing.helpText>
+  <!-- EN: To rescue a wounded person, select a healthy colonist and then press the left trigger button on the wounded one.\n\nIf you rescue a non-colonist, they won't necessarily join your colony. They may simply walk away after healing. If you want to guarantee that they join, capture them and recruit them. -->
+  <Rescuing.helpTextController>TODO</Rescuing.helpTextController>
   
   <!-- EN: Set what plant to grow -->
   <SetGrowingZonePlant.label>Anbauzonen konfigurieren</SetGrowingZonePlant.label>
   <!-- EN: You can set what to plant in a growing zone. You can even grow trees!\n\nJust select the growing zone, open the Growing tab, and click the 'plant' button. -->
   <SetGrowingZonePlant.helpText>Du kannst festlegen, was die Kolonisten in einer Anbauzone anbauen sollen. Es sind auch Bäume möglich!\n\nWähle einfach eine Anbauzone aus und klicke auf die Schaltfläche 'Pflanze'.</SetGrowingZonePlant.helpText>
+  
+  <!-- EN: Shelves -->
+  <Shelves.label>TODO</Shelves.label>
+  <!-- EN: Shelves store three times as much as empty ground. Items on shelves will also never deteriorate and don't affect the beauty of their surroundings.\n\nYou can link shelves into groups and configure them as one. First, select two or more shelves, then click 'Link storage settings'. -->
+  <Shelves.helpText>TODO</Shelves.helpText>
   
   <!-- EN: Shield belts -->
   <ShieldBelts.label>Energieschildgürtel</ShieldBelts.label>

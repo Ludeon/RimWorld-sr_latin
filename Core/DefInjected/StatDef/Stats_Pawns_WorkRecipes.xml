@@ -11,14 +11,14 @@
   <!-- EN: The speed at which this person butchers flesh creatures. -->
   <ButcheryFleshSpeed.description>Wie schnell das Individuum eine Kreatur schlachten kann.</ButcheryFleshSpeed.description>
   
-  <!-- EN: mechanoid disassembly efficiency -->
+  <!-- EN: mechanoid shredding efficiency -->
   <ButcheryMechanoidEfficiency.label>Demontageeffizienz</ButcheryMechanoidEfficiency.label>
-  <!-- EN: The amount of materials yielded when this person disassembles a dead mechanoid.\n\nThe actual amount is also related to the mechanoid's size. -->
+  <!-- EN: The amount of materials yielded when this person shreds a dead mechanoid for resources.\n\nThe actual amount is also related to the mechanoid's size. -->
   <ButcheryMechanoidEfficiency.description>Wie viel Material das Individuum aus einem Mechanoiden gewinnen kann.\n\nDie tatsächliche Menge ist auch von der Größe des Mechanoiden abhängig.</ButcheryMechanoidEfficiency.description>
   
-  <!-- EN: mechanoid disassembly speed -->
+  <!-- EN: mechanoid shredding speed -->
   <ButcheryMechanoidSpeed.label>Demontagegeschwindigkeit</ButcheryMechanoidSpeed.label>
-  <!-- EN: The speed at which this person can disassemble a mechanoid. -->
+  <!-- EN: The speed at which this person can shred a mechanoid for resources. -->
   <ButcheryMechanoidSpeed.description>Wie schnell das Individuum einen Mechanoiden in Einzelteile zerlegen kann.</ButcheryMechanoidSpeed.description>
   
   <!-- EN: cooking speed -->

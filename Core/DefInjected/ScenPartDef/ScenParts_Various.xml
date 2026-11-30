@@ -4,8 +4,14 @@
   <!-- EN: create incident -->
   <CreateIncident.label>erstelle Ereignis</CreateIncident.label>
   
+  <!-- EN: create quest -->
+  <CreateQuest.label>TODO</CreateQuest.label>
+  
   <!-- EN: disable incident -->
   <DisableIncident.label>deaktiviere Ereignis</DisableIncident.label>
+  
+  <!-- EN: disable quest -->
+  <DisableQuest.label>TODO</DisableQuest.label>
   
   <!-- EN: forced health condition -->
   <ForcedHediff.label>erzwinge Gesundheitszustand</ForcedHediff.label>
@@ -22,6 +28,9 @@
   <!-- EN: naked -->
   <Naked.label>Nackt</Naked.label>
   
+  <!-- EN: no possessions -->
+  <NoPossessions.label>TODO</NoPossessions.label>
+  
   <!-- EN: characters explode on death -->
   <OnPawnDeathExplode.label>Charaktere explodieren bei Tod</OnPawnDeathExplode.label>
   
@@ -30,6 +39,9 @@
   
   <!-- EN: permanent game condition -->
   <PermanentGameCondition.label>permanente Bedingung</PermanentGameCondition.label>
+  
+  <!-- EN: planet layer type -->
+  <PlanetLayer.label>TODO</PlanetLayer.label>
   
   <!-- EN: disallow building -->
   <Rule_DisallowBuilding.label>deaktiviere Konstruktion</Rule_DisallowBuilding.label>

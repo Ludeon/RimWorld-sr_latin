@@ -11,6 +11,11 @@
   <!-- EN: The percentage yield someone receives when they shear, milk, or otherwise gather resources from a living animal.\n\nHigher percentages reduce the chance of wasting the product. -->
   <AnimalGatherYield.description>Der prozentuale Ertrag, den diese Person erhält, wenn sie ein lebendes Tier schert, melkt oder anderweitig Ressourcen von diesem Tier gewinnt.\n\nHöhere Prozentsätze verringern die Chance, das Produkt zu verschwenden.</AnimalGatherYield.description>
   
+  <!-- EN: cleaning speed multiplier -->
+  <CleaningSpeed.label>TODO</CleaningSpeed.label>
+  <!-- EN: A multiplier on how fast this cleans up filth from the ground. -->
+  <CleaningSpeed.description>TODO</CleaningSpeed.description>
+  
   <!-- EN: construction speed -->
   <ConstructionSpeed.label>Baugeschwindigkeit</ConstructionSpeed.label>
   <!-- EN: The speed at which this person constructs and repairs buildings. -->
@@ -21,10 +26,30 @@
   <!-- EN: The chance that this person will succeed in constructing something.\nFailing means wasting time and resources. -->
   <ConstructSuccessChance.description>Die Chance, dass es dieser Person gelingt, etwas zu bauen.\nBei Misserfolg wurden Zeit und Ressourcen verschwendet.</ConstructSuccessChance.description>
   
+  <!-- EN: deep drilling speed -->
+  <DeepDrillingSpeed.label>TODO</DeepDrillingSpeed.label>
+  <!-- EN: A speed at which this person uses a deep drill to extract underground resources. -->
+  <DeepDrillingSpeed.description>TODO</DeepDrillingSpeed.description>
+  
+  <!-- EN: drug crop harvest yield -->
+  <DrugHarvestYield.label>TODO</DrugHarvestYield.label>
+  <!-- EN: The yield this person gets when harvesting drug crops.\n\nLow yields give a chance that this person will accidentally waste the harvest. High yields increase the yield from each plant. -->
+  <DrugHarvestYield.description>TODO</DrugHarvestYield.description>
+  
   <!-- EN: repair success chance -->
   <FixBrokenDownBuildingSuccessChance.label>Reparaturerfolgschance</FixBrokenDownBuildingSuccessChance.label>
   <!-- EN: The chance that this person will successfully repair a broken down building using a component.\n\nFailing means wasting time and resources.\nNote that this only applies to repairing breakdowns, which is different from repairing damage. -->
   <FixBrokenDownBuildingSuccessChance.description>Die Chance, dass es dieser Person gelingt, eine defekte Konstruktion mit Hilfe eines Bauteils zu reparieren.\n\nBei Misserfolg wurden Zeit und Ressourcen verschwendet.\nBeachte, dass dies nur für die Reparatur von defekten Konstruktionen gilt - Schadensreparaturen sind etwas anderes.</FixBrokenDownBuildingSuccessChance.description>
+  
+  <!-- EN: hacking speed -->
+  <HackingSpeed.label>TODO</HackingSpeed.label>
+  <!-- EN: How fast this person can hack into computer terminals. -->
+  <HackingSpeed.description>TODO</HackingSpeed.description>
+  
+  <!-- EN: hacking stealth -->
+  <HackingStealth.label>TODO</HackingStealth.label>
+  <!-- EN: How much hacking progress can be made on average before this person is temporarily locked out of a computer system. Only certain systems are capable of detecting hacking. -->
+  <HackingStealth.description>TODO</HackingStealth.description>
   
   <!-- EN: hunting stealth -->
   <HuntingStealth.label>Tarnung beim Jagen</HuntingStealth.label>
@@ -33,12 +58,12 @@
   
   <!-- EN: mining speed -->
   <MiningSpeed.label>Gesteinsgewinnungsgeschwindigkeit</MiningSpeed.label>
-  <!-- EN: A speed at which this person digs at walls and drills for deep resources. -->
+  <!-- EN: A speed at which this person mines away walls. -->
   <MiningSpeed.description>Wie schnell diese Person Gesteine abbaut und nach tiefen Ressourcen bohrt.</MiningSpeed.description>
   
   <!-- EN: mining yield -->
   <MiningYield.label>Gesteinsgewinnungsertrag</MiningYield.label>
-  <!-- EN: The percentage of mined resources a miner will produce.\n\nThis applies to both wall mining and deep drill mining.\nThis doesn't affect the production rate of rock chunks. -->
+  <!-- EN: The percentage of mined resources a miner will produce.\n\nThis applies to both wall mining and deep drill mining.\nThis doesn't affect the production rate of rock chunks from deep drills. -->
   <MiningYield.description>Der prozentuale Ertrag, den diese Person erhält, wenn sie Gesteine abbaut oder nach tiefen Ressourcen bohrt.\n\nDies hat keinen Einfluss auf die Erzeugungsrate von Gesteinsbrocken.</MiningYield.description>
   
   <!-- EN: plant harvest yield -->
@@ -50,6 +75,11 @@
   <PlantWorkSpeed.label>Pflanzenarbeitsgeschwindigkeit</PlantWorkSpeed.label>
   <!-- EN: The speed at which this person sows and harvests plants. -->
   <PlantWorkSpeed.description>Wie schnell diese Person Pflanzen anbaut und erntet.</PlantWorkSpeed.description>
+  
+  <!-- EN: reading speed -->
+  <ReadingSpeed.label>TODO</ReadingSpeed.label>
+  <!-- EN: A multiplier on how fast this person can read. -->
+  <ReadingSpeed.description>TODO</ReadingSpeed.description>
   
   <!-- EN: research speed -->
   <ResearchSpeed.label>Forschungsgeschwindigkeit</ResearchSpeed.label>
@@ -65,5 +95,7 @@
   <WorkSpeedGlobal.label>globale Arbeitsgeschwindigkeit</WorkSpeedGlobal.label>
   <!-- EN: A multiplier on a character's speed at doing any kind of work. -->
   <WorkSpeedGlobal.description>Wie schnell ein Individuum eine beliebige Arbeit erledigt.</WorkSpeedGlobal.description>
+  <!-- EN: Offset from mechanitor -->
+  <WorkSpeedGlobal.parts.2.label>TODO</WorkSpeedGlobal.parts.2.label>
   
 </LanguageData>

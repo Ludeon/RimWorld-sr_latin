@@ -6,6 +6,10 @@
   <Ancients.description>Personen aus früheren Zeiten.</Ancients.description>
   <!-- EN: Ancients -->
   <Ancients.fixedName>Antiker</Ancients.fixedName>
+  <!-- EN: leader -->
+  <Ancients.leaderTitle>TODO</Ancients.leaderTitle>
+  <!-- EN: Ancient soldiers are attacking. -->
+  <Ancients.messageDefendersAttacking>TODO</Ancients.messageDefendersAttacking>
   <!-- EN: ancient -->
   <Ancients.pawnSingular>Antiker</Ancients.pawnSingular>
   <!-- EN: ancients -->
@@ -16,16 +20,25 @@
   <AncientsHostile.description>Personen aus früheren Zeiten.</AncientsHostile.description>
   <!-- EN: Ancients -->
   <AncientsHostile.fixedName>Antiker</AncientsHostile.fixedName>
+  <!-- EN: leader -->
+  <AncientsHostile.leaderTitle>TODO</AncientsHostile.leaderTitle>
+  <!-- EN: Ancient soldiers are attacking. -->
+  <AncientsHostile.messageDefendersAttacking>TODO</AncientsHostile.messageDefendersAttacking>
   <!-- EN: ancient -->
   <AncientsHostile.pawnSingular>Antiker</AncientsHostile.pawnSingular>
   <!-- EN: ancients -->
   <AncientsHostile.pawnsPlural>Antiker</AncientsHostile.pawnsPlural>
   
-  <!-- EN: insects -->
+  <!-- EN: insect geneline -->
   <Insect.label>Insekten</Insect.label>
+  <!-- EN: These giant insect-like creatures live underground and burrow up to attack when attracted by noise or pheromone signals. Originally from the planet Sorne, interstellar entrepreneurs managed to capture, genetically-modify, and vat-grow the insect colonies for use as weapons. It's not clear who placed Sorne insects on this planet, but they are here and as dangerous as ever. -->
   <Insect.description>Normalerweise aggressive und aufdringliche Insekten.</Insect.description>
   <!-- EN: Sorne Geneline -->
   <Insect.fixedName>Sorne-Genlinie</Insect.fixedName>
+  <!-- EN: leader -->
+  <Insect.leaderTitle>TODO</Insect.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <Insect.messageDefendersAttacking>TODO</Insect.messageDefendersAttacking>
   <!-- EN: insect -->
   <Insect.pawnSingular>Insekt</Insect.pawnSingular>
   <!-- EN: insects -->
@@ -33,8 +46,13 @@
   
   <!-- EN: mechanoid hive -->
   <Mechanoid.label>Mechanoidennest</Mechanoid.label>
+  <!-- EN: Killer machines of unknown origin. Hidden in ancient structures, under mounds of dust, or at the bottom of the ocean, mechanoids can self-maintain for thousands of years. This group of mechs seems to be unified in purpose, but not well-coordinated in action. While local scholars believe they're autonomous weapons left over from an ancient war, tribal legends describe them as the demonic servants of a sleeping god. -->
   <Mechanoid.description>Ein Nest mit uralten Robotern mit der Fähigkeit, sich selbst zu reproduzieren.</Mechanoid.description>
   <Mechanoid.fixedName>Mechanoidennest</Mechanoid.fixedName>
+  <!-- EN: leader -->
+  <Mechanoid.leaderTitle>TODO</Mechanoid.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <Mechanoid.messageDefendersAttacking>TODO</Mechanoid.messageDefendersAttacking>
   <!-- EN: mechanoid -->
   <Mechanoid.pawnSingular>Mechanoid</Mechanoid.pawnSingular>
   <!-- EN: mechanoids -->

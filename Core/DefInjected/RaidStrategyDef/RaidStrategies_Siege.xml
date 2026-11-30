@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: It looks like they want to besiege the colony and pound you with mortars from a distance. You can try to wait them out - or go get them. -->
+  <Siege.arrivalTextEnemy>Es sieht so aus, als ob sie die Kolonie belagern wollen. Sie werden Mörser benutzen, um deine Kolonisten aus der Ferne zu bombardieren. Entweder wartest du, bis es vorbei ist, oder du greifst sie an.</Siege.arrivalTextEnemy>
+  <!-- EN: It looks like they want to use siege tactics to help you. -->
+  <Siege.arrivalTextFriendly>Es sieht so aus, als ob sie dir mit Belagerungsgeräten helfen wollen.</Siege.arrivalTextFriendly>
+  <!-- EN: Siege -->
+  <Siege.letterLabelEnemy>Belagerung</Siege.letterLabelEnemy>
+  <!-- EN: Friendlies -->
+  <Siege.letterLabelFriendly>Verbündete</Siege.letterLabelFriendly>
+  
+</LanguageData>

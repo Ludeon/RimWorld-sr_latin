@@ -36,6 +36,21 @@
   <!-- EN: A simple double-wide bed that lays on the floor, usually made of cloth or leather, often lined with fur. It is lightweight and can be rolled up for easy transport, but it is not quite as comfortable as a typical bed. Caravans can use bedrolls while traveling for better sleep. -->
   <BedrollDouble.description>Ein einfaches, extra breites Bett, in dem man auf dem Boden schlafen kann. Es wird normalerweise aus Stoff oder Leder hergestellt und besitzt oft auch ein Innenfell. Der Schlafsack ist leicht und kann zum Transport zusammengerollt werden. Er ist aber nicht so bequem wie ein richtiges Bett. Karawanen können Schlafsäcke zur besseren Erholung verwenden.</BedrollDouble.description>
   
+  <!-- EN: bookcase -->
+  <Bookcase.label>TODO</Bookcase.label>
+  <!-- EN: A wide bookcase for storing and displaying up to ten books. Books stored here will passively enhance academic work done nearby, and increase the beauty of the bookcase. The stored books will never deteriorate. -->
+  <Bookcase.description>TODO</Bookcase.description>
+  
+  <!-- EN: small bookcase -->
+  <BookcaseSmall.label>TODO</BookcaseSmall.label>
+  <!-- EN: A narrow bookcase for storing and displaying up to five books. Books stored here will passively enhance academic work done nearby, and increase the beauty of the bookcase. The stored books will never deteriorate. -->
+  <BookcaseSmall.description>TODO</BookcaseSmall.description>
+  
+  <!-- EN: couch -->
+  <Couch.label>TODO</Couch.label>
+  <!-- EN: A large double-wide seat which is cushioned for maximum comfort. Perfect for a luxurious rec room or a homey reading nook. -->
+  <Couch.description>TODO</Couch.description>
+  
   <!-- EN: dining chair -->
   <DiningChair.label>Stuhl</DiningChair.label>
   <!-- EN: A comfortable and attractive chair. Can be used at tables, work stations, and elsewhere. -->
@@ -61,6 +76,11 @@
   <!-- EN: A small bedside table which makes nearby beds a little bit more comfortable. Must be placed directly adjacent to the head of the bed. Placing more than one end table near the same bed has no effect. -->
   <EndTable.description>Ein kleiner Tisch fürs Bett. Macht nahe Betten ein wenig gemütlicher. Muss direkt neben dem Kopfende platziert werden. Mehr als einen Nachttisch pro Bett aufzustellen, gibt keinen zusätzlichen Effekt.</EndTable.description>
   
+  <!-- EN: flood light -->
+  <FloodLight.label>TODO</FloodLight.label>
+  <!-- EN: A high-intensity light that's good for large outdoor spaces. -->
+  <FloodLight.description>TODO</FloodLight.description>
+  
   <!-- EN: hospital bed -->
   <HospitalBed.label>Krankenbett</HospitalBed.label>
   <!-- EN: A bed specially designed for use in hospitals. Adjustable for a patient and festooned with built-in equipment, it improves medical outcomes over normal beds. -->
@@ -78,8 +98,13 @@
   
   <!-- EN: shelf -->
   <Shelf.label>Regal</Shelf.label>
-  <!-- EN: A shelf for storing miscellaneous items. Items stored in this will not affect room beauty and they won't deteriorate, even if outside. -->
+  <!-- EN: A triple-stack shelf that holds three times as much as empty ground. Items stored inside will never deteriorate and don't affect the beauty of their surroundings.\n\nSince shelf space is limited, shelves cannot hold chunks, buildings, plants and large corpses. -->
   <Shelf.description>Ein Regal zur Aufbewahrung verschiedener Gegenstände. Gegenstände, die darin aufbewahrt werden, haben keinen Einfluss auf die Attraktivität des Raumes und verrotten nicht, selbst wenn sich das Regal im Freien befindet.</Shelf.description>
+  
+  <!-- EN: small shelf -->
+  <ShelfSmall.label>TODO</ShelfSmall.label>
+  <!-- EN: A small triple-stack shelf that holds three times as much as empty ground. Items stored inside will never deteriorate and don't affect the beauty of their surroundings.\n\nSince shelf space is limited, shelves cannot hold chunks, buildings, plants and large corpses. -->
+  <ShelfSmall.description>TODO</ShelfSmall.description>
   
   <!-- EN: sleeping spot -->
   <SleepingSpot.label>Schlafplatz</SleepingSpot.label>
@@ -87,24 +112,9 @@
   <SleepingSpot.description>Kennzeichnet eine Stelle auf dem Boden, auf der Leute schlafen sollen. Nicht bequem.</SleepingSpot.description>
   
   <!-- EN: standing lamp -->
-  <StandingLamp.label>Stehlampe</StandingLamp.label>
+  <StandingLamp.label>Stehlampe (rot)</StandingLamp.label>
   <!-- EN: An electrical standing lamp that lights an area. People need light to move and work at full speed. -->
-  <StandingLamp.description>Eine Stehlampe, die eine Fläche beleuchtet. Leute benötigen Licht, um mit maximaler Geschwindigkeit gehen bzw. arbeiten zu können.</StandingLamp.description>
-  
-  <!-- EN: standing lamp (blue) -->
-  <StandingLamp_Blue.label>Stehlampe (blau)</StandingLamp_Blue.label>
-  <!-- EN: A standing lamp that lights an area in blue. -->
-  <StandingLamp_Blue.description>Eine Stehlampe, die eine Fläche blau beleuchtet. Leute benötigen Licht, um mit maximaler Geschwindigkeit gehen bzw. arbeiten zu können.</StandingLamp_Blue.description>
-  
-  <!-- EN: standing lamp (green) -->
-  <StandingLamp_Green.label>Stehlampe (grün)</StandingLamp_Green.label>
-  <!-- EN: A standing lamp that lights an area in green. -->
-  <StandingLamp_Green.description>Eine Stehlampe, die eine Fläche grün beleuchtet. Leute benötigen Licht, um mit maximaler Geschwindigkeit gehen bzw. arbeiten zu können.</StandingLamp_Green.description>
-  
-  <!-- EN: standing lamp (red) -->
-  <StandingLamp_Red.label>Stehlampe (rot)</StandingLamp_Red.label>
-  <!-- EN: A standing lamp that lights an area in red. -->
-  <StandingLamp_Red.description>Eine Stehlampe, die eine Fläche rot beleuchtet. Leute benötigen Licht, um mit maximaler Geschwindigkeit gehen bzw. arbeiten zu können.</StandingLamp_Red.description>
+  <StandingLamp.description>Eine Stehlampe, die eine Fläche rot beleuchtet. Leute benötigen Licht, um mit maximaler Geschwindigkeit gehen bzw. arbeiten zu können.</StandingLamp.description>
   
   <!-- EN: stool -->
   <Stool.label>Hocker</Stool.label>
@@ -142,5 +152,15 @@
   <TorchLamp.label>Fackel</TorchLamp.label>
   <!-- EN: A wooden torch for lighting an area. People need light to move and work at full speed. Can be automatically refueled with wood. Produces a small amount of heat. -->
   <TorchLamp.description>Eine hölzerne Fackel, die eine Fläche beleuchtet. Leute benötigen Licht, um mit maximaler Geschwindigkeit gehen bzw. arbeiten zu können. Sie kann automatisch mit Brennstoff (Holz) aufgefüllt werden. Erzeugt eine geringe Menge Wärme.</TorchLamp.description>
+  
+  <!-- EN: wall torch lamp -->
+  <TorchWallLamp.label>TODO</TorchWallLamp.label>
+  <!-- EN: A wall-mounted wooden torch for lighting an area. It is not as bright as a regular torch lamp, but it can be mounted on walls. Produces a small amount of heat. -->
+  <TorchWallLamp.description>TODO</TorchWallLamp.description>
+  
+  <!-- EN: wall lamp -->
+  <WallLamp.label>TODO</WallLamp.label>
+  <!-- EN: A wall-mounted lamp that lights an area using electricity. It is less powerful than a standing lamp, but can be mounted on walls. -->
+  <WallLamp.description>TODO</WallLamp.description>
   
 </LanguageData>

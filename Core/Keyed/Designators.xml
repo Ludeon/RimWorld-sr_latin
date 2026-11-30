@@ -1,141 +1,353 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
+  <!-- EN: Cancel -->
   <DesignatorCancel>Otkazivanje</DesignatorCancel>
+  <!-- EN: Cancel designated building, mining, hauling, harvesting, and all other designations. -->
   <DesignatorCancelDesc>Otkažite izabranu građevinu, rudarstvo, odvlačenje, žetvu i sve što je izabrano.</DesignatorCancelDesc>
 
+  <!-- EN: Cut plants -->
   <DesignatorCutPlants>Iseci biljke</DesignatorCutPlants>
+  <!-- EN: Marks plants to be cut and destroyed. The plant will be completely removed, and any food or resource yield will be harvested. -->
   <DesignatorCutPlantsDesc>Označite biljke za koje želite da budu uništene. Biljka će biti uklonjena, a sva hrana ili bilo koji resurs će biti pokupljen.</DesignatorCutPlantsDesc>
 
+  <!-- EN: Deconstruct -->
   <DesignatorDeconstruct>Razgradnja</DesignatorDeconstruct>
+  <!-- EN: Deconstruct this and reclaim part of its resources. -->
   <DesignatorDeconstructDesc>Razgradite ovo i dobićete deo njegovih resursa.</DesignatorDeconstructDesc>
 
+  <!-- EN: Deconstruct conduit -->
+  <DesignatorDeconstructConduit>TODO</DesignatorDeconstructConduit>
+  <!-- EN: Deconstruct power conduits and reclaim part of their resources. -->
+  <DesignatorDeconstructConduitDesc>TODO</DesignatorDeconstructConduitDesc>
+
+  <!-- EN: Uninstall -->
   <DesignatorUninstall>Uklanjanje</DesignatorUninstall>
+  <!-- EN: Uninstall this so it can be moved, sold, or installed somewhere else. -->
   <DesignatorUninstallDesc>Uklonite ovo kako biste ga pomerili, prodali ili instalirali negde drugde.</DesignatorUninstallDesc>
 
+  <!-- EN: Extract tree -->
+  <DesignatorExtractTree>TODO</DesignatorExtractTree>
+  <!-- EN: Extract this tree while keeping it alive so it can be replanted somewhere else. -->
+  <DesignatorExtractTreeDesc>TODO</DesignatorExtractTreeDesc>
+
+  <!-- EN: Harvest -->
   <DesignatorHarvest>Žetva</DesignatorHarvest>
+  <!-- EN: Marks plants to be harvested for their food or other products. -->
   <DesignatorHarvestDesc>Označite biljke koje želite da požanjete kako biste dobili hranu ili druge proizvode.</DesignatorHarvestDesc>
 
+  <!-- EN: Chop wood -->
   <DesignatorHarvestWood>Seča drva</DesignatorHarvestWood>
+  <!-- EN: Marks trees to be chopped down for wood. -->
   <DesignatorHarvestWoodDesc>Odaberite drva koja želite poseći.</DesignatorHarvestWoodDesc>
 
+  <!-- EN: Haul things -->
   <DesignatorHaulThings>Odvlačenje stvari</DesignatorHaulThings>
+  <!-- EN: Mark rock chunks and other items to be hauled to dumping areas. Not needed for things like food or corpses, which are always haulable. -->
   <DesignatorHaulThingsDesc>Odaberite kamenje i druge predmete koje želite da odvučete do deponija. Nije potrebno za stvari poput hrane ili leševa koje su svakako prenosive.</DesignatorHaulThingsDesc>
+  <!-- EN: Can only designate haulable but non-always-hauled things (like rock chunks). -->
   <MustHaulHaulables>Možete izabrati samo prenosive stvari, ali ne i one koje se ne mogu uvek prenositi (npr. kamenje).</MustHaulHaulables>
 
+  <!-- EN: Hunt -->
   <DesignatorHunt>Lov</DesignatorHunt>
+  <!-- EN: Mark animals to be hunted by your hunters.\n\nOnly hunters with suitable ranged weapons will hunt. -->
   <DesignatorHuntDesc>Izaberite životinje koje će vaši lovci loviti.</DesignatorHuntDesc>
 
+  <!-- EN: Mine -->
   <DesignatorMine>Kopanje</DesignatorMine>
+  <!-- EN: Designate areas of rock to be mined out. -->
   <DesignatorMineDesc>Odaberite zone kamenja koje želite da iskopate.</DesignatorMineDesc>
 
-  <DesignatorSmoothSurface>Glatka površina</DesignatorSmoothSurface>
-  <DesignatorSmoothSurfaceDesc>Odaberite grub kameni teren koji želite uglačati.</DesignatorSmoothSurfaceDesc>
+  <!-- EN: Mine vein -->
+  <DesignatorMineVein>TODO</DesignatorMineVein>
+  <!-- EN: Designate an area of rock to be mined. Colonists will continue to mine until all connected rock of the same type has been mined. -->
+  <DesignatorMineVeinDesc>TODO</DesignatorMineVeinDesc>
 
+  <!-- EN: Smooth surface -->
+  <DesignatorSmoothSurface>Glatka površina</DesignatorSmoothSurface>
+  <!-- EN: Designate rough stone terrain and walls to be smoothed. -->
+  <DesignatorSmoothSurfaceDesc>Odaberite grub kameni teren koji želite uglačati.</DesignatorSmoothSurfaceDesc>
+  <!-- EN: Smooth walls -->
+  <DesignatorSmoothWalls>TODO</DesignatorSmoothWalls>
+  <!-- EN: Designate rough stone walls to be smoothed. -->
+  <DesignatorSmoothWallsDesc>TODO</DesignatorSmoothWallsDesc>
+  <!-- EN: Smooth terrain -->
+  <DesignatorSmoothFloors>TODO</DesignatorSmoothFloors>
+  <!-- EN: Designate rough stone terrain to be smoothed. -->
+  <DesignatorSmoothFloorsDesc>TODO</DesignatorSmoothFloorsDesc>
+
+  <!-- EN: Plan -->
   <DesignatorPlan>Plan</DesignatorPlan>
+  <!-- EN: Place planning designations. These don't do anything except help you plan future expansions.\n\nRight-click to hide or unhide all planning zones. -->
   <DesignatorPlanDesc>Postavite oznake planiranja. One ne čine ništa, već samo pomažu pri planiranju budućeg razvoja.</DesignatorPlanDesc>
 
+  <!-- EN: Remove plans -->
   <DesignatorPlanRemove>Uklanjanje planova</DesignatorPlanRemove>
+  <!-- EN: Remove planning designations. -->
   <DesignatorPlanRemoveDesc>Uklonite oznake planiranja.</DesignatorPlanRemoveDesc>
 
+  <!-- EN: Forbid -->
   <DesignatorForbid>Zabrana</DesignatorForbid>
+  <!-- EN: Mark items as forbidden. Colonists will not be able to interact with the designated items. -->
   <DesignatorForbidDesc>Označite predmete kao zabranjene. Kolonisti neće moći da interaguju sa zabranjenim predmetima.</DesignatorForbidDesc>
 
+  <!-- EN: Allow -->
   <DesignatorUnforbid>Dozvola</DesignatorUnforbid>
+  <!-- EN: Mark items as not forbidden. Colonists will be able to interact with the designated items. -->
   <DesignatorUnforbidDesc>Označite predmete kao dozvoljene. Kolonisti će moći da interaguju sa dozvoljenim predmetima.</DesignatorUnforbidDesc>
 
+  <!-- EN: Expand home area -->
   <DesignatorAreaHomeExpand>Proširenje zone kuća</DesignatorAreaHomeExpand>
+  <!-- EN: Colonists will repair buildings, clean floors, and extinguish fires only in the home area. -->
   <DesignatorAreaHomeExpandDesc>Kolonisti će popravljati građevine, čistiti podove i gasiti požare samo u zoni kuća.</DesignatorAreaHomeExpandDesc>
+  <!-- EN: Clear home area -->
   <DesignatorAreaHomeClear>Brisanje zone kuća</DesignatorAreaHomeClear>
+  <!-- EN: Removes a home area. Colonists will no longer clean, repair, or extinguish fires here. -->
   <DesignatorAreaHomeClearDesc>Zona kuća se uklanja. Kolonisti više neće čistiti, popravljati niti gasiti požare tamo.</DesignatorAreaHomeClearDesc>
 
+  <!-- EN: Build roof area -->
   <DesignatorAreaBuildRoofExpand>Izgradnja krovne zone</DesignatorAreaBuildRoofExpand>
+  <!-- EN: Colonists will build roofs in this area. -->
   <DesignatorAreaBuildRoofExpandDesc>Kolonisti će graditi krovove u ovoj zoni.</DesignatorAreaBuildRoofExpandDesc>
 
+  <!-- EN: Remove roof area -->
   <DesignatorAreaNoRoofExpand>Brisanje krovne zone</DesignatorAreaNoRoofExpand>
+  <!-- EN: Colonists will remove roofs in this area (except overhead mountain, which cannot be removed). -->
   <DesignatorAreaNoRoofExpandDesc>Kolonisti će ukloniti krovove u ovoj zoni (osim planina iznad glava).</DesignatorAreaNoRoofExpandDesc>
 
+  <!-- EN: Ignore roof area -->
   <DesignatorAreaIgnoreRoofExpand>Ignorisanje krovne zone</DesignatorAreaIgnoreRoofExpand>
+  <!-- EN: Colonists will ignore roofs in this area. -->
   <DesignatorAreaIgnoreRoofExpandDesc>Kolonisti će ignorisati krovove u ovoj zoni.</DesignatorAreaIgnoreRoofExpandDesc>
 
+  <!-- EN: Snow removal area -->
   <DesignatorAreaSnowClearExpand>Proširenje zone bez snega</DesignatorAreaSnowClearExpand>
+  <!-- EN: Create an area which colonists will try to keep clear of snow. -->
   <DesignatorAreaSnowClearExpandDesc>Napravite zonu koju će kolonisti pokušavati da čiste od snega.</DesignatorAreaSnowClearExpandDesc>
+  <!-- EN: Clear snow removal area -->
   <DesignatorAreaSnowClearClear>Brisanje zone bez snega</DesignatorAreaSnowClearClear>
+  <!-- EN: Removes a snow removal area. Colonists will no longer try to keep this area clear of snow. -->
   <DesignatorAreaSnowClearClearDesc>Zona bez snega se uklanja. Kolonisti više neće pokušavati da čiste sneg u ovoj zoni.</DesignatorAreaSnowClearClearDesc>
 
+  <!-- EN: Expand allowed area -->
   <DesignatorExpandAreaAllowed>Proširenje dozvoljene zone</DesignatorExpandAreaAllowed>
+  <!-- EN: Expand an allowed area.\n\nAllowed areas are defined areas you can assign to colonists. Colonists will not accept work or fulfill their needs outside their allowed area. -->
   <DesignatorExpandAreaAllowedDesc>Proširite dozvoljenu zonu.\n\nDozvoljene zone su zone koje možete dodeliti kolonistima. Kolonisti neće prihvatiti posao niti ispuniti svoje potrebe izvan dozvoljene zone.</DesignatorExpandAreaAllowedDesc>
+  <!-- EN: Clear allowed area -->
   <DesignatorClearAreaAllowed>Brisanje dozvoljene zone</DesignatorClearAreaAllowed>
+  <!-- EN: Clear cells from an allowed area.\n\nAllowed area are defined areas you can assign to colonists. Colonists will not accept work or fulfill their needs outside their allowed area. -->
   <DesignatorClearAreaAllowedDesc>Uklonite ćelije iz dozvoljene zone.\n\nDozvoljene zone su zone koje možete dodeliti kolonistima. Kolonisti neće prihvatiti posao niti ispuniti svoje potrebe izvan dozvoljene zone.</DesignatorClearAreaAllowedDesc>
+  <!-- EN: Manage areas... -->
   <ManageAreas>Upravljanje zonama...</ManageAreas>
+  <!-- EN: Manage auto-slaughter... -->
+  <ManageAutoSlaughter>TODO</ManageAutoSlaughter>
 
+  <!-- EN: Create a zone where your colonists will try to grow a certain kind of plant. -->
   <DesignatorGrowingZoneDesc>Napravite zonu u kojoj će vaši kolonisti pokušavati da gaje određenu sortu biljaka.</DesignatorGrowingZoneDesc>
 
+  <!-- EN: Create a stockpile where your colonists will store resources.\nThis tool can also expand any existing stockpile. -->
   <DesignatorZoneCreateStorageResourcesDesc>Napravite zalihe gde će vaši kolonisti ostavljati resurse.\nOva alatka takođe može proširiti trenutne zalihe.</DesignatorZoneCreateStorageResourcesDesc>
 
+  <!-- EN: Create a stockpile where your colonists will store junk.\nThis tool can also expand any existing stockpile. -->
   <DesignatorZoneCreateStorageDumpingDesc>Napravite zalihe gde će vaši kolonisti ostavljati smeće.\nOva alatka takođe može proširiti trenutne zalihe.</DesignatorZoneCreateStorageDumpingDesc>
 
+  <!-- EN: Shrink zones -->
   <DesignatorZoneDelete>Smanjenje zona</DesignatorZoneDelete>
+  <!-- EN: Shrink zone -->
   <DesignatorZoneDeleteSingular>Smanjenje zone</DesignatorZoneDeleteSingular>
+  <!-- EN: Remove zones, like stockpile zones or growing zones. -->
   <DesignatorZoneDeleteDesc>Uklonite zone poput zaliha ili zona za uzgajanje.</DesignatorZoneDeleteDesc>
 
+  <!-- EN: Expand zone -->
   <DesignatorZoneExpand>Proširenje zone</DesignatorZoneExpand>
   
+  <!-- EN: Claim -->
   <DesignatorClaim>Prisvajanje</DesignatorClaim>
+  <!-- EN: Claim neutral structures for the colony, including ancient ruins and abandoned siege bases. Claimed structures can be repaired and maintained by your colonists. -->
   <DesignatorClaimDesc>Za koloniju prisvojite prirodne strukture poput antičkih ruševina i napuštenih opsadnih baza. Prisvojene strukture vaši kolonisti mogu popravljati i održavati.</DesignatorClaimDesc>
 
+  <!-- EN: Remove floor -->
   <DesignatorRemoveFloor>Uklanjanje poda</DesignatorRemoveFloor>
+  <!-- EN: Remove floors to reveal the terrain underneath. -->
   <DesignatorRemoveFloorDesc>Uklonite podove kako biste otkrili teren koji se nalazi ispod.</DesignatorRemoveFloorDesc>
 
+  <!-- EN: Remove bridge -->
   <DesignatorRemoveBridge>Uklanjanje mosta</DesignatorRemoveBridge>
+  <!-- EN: Deconstruct bridges to reclaim partial resources. -->
   <DesignatorRemoveBridgeDesc>Uklonite mostove kako biste otkrili teren koji se nalazi ispod.</DesignatorRemoveBridgeDesc>
 
+  <!-- EN: Strip -->
   <DesignatorStrip>Skidanje</DesignatorStrip>
+  <!-- EN: Strip apparel from corpses and the wounded. -->
   <DesignatorStripDesc>Skinite odeću sa leševa i povređenih.</DesignatorStripDesc>
 
+  <!-- EN: Open -->
   <DesignatorOpen>Otvaranje</DesignatorOpen>
+  <!-- EN: Open containers. -->
   <DesignatorOpenDesc>Otvorite kontejnere.</DesignatorOpenDesc>
   
+  <!-- EN: Eject fuel -->
+  <DesignatorEjectFuel>TODO</DesignatorEjectFuel>
+  <!-- EN: Eject all contained fuel onto the ground. -->
+  <DesignatorEjectFuelDesc>TODO</DesignatorEjectFuelDesc>
+
+  <!-- EN: Slaughter -->
   <DesignatorSlaughter>Klanje</DesignatorSlaughter>
+  <!-- EN: Slaughter a tame animal. -->
   <DesignatorSlaughterDesc>Zakoljite pripitomljenu životinju.</DesignatorSlaughterDesc>
 
+  <!-- EN: Tame -->
   <DesignatorTame>Pripotomljavanje</DesignatorTame>
+  <!-- EN: Tame a wild animal. -->
   <DesignatorTameDesc>Pripitomite divlju životinju.</DesignatorTameDesc>
+  <!-- EN: Scaria infected animals can't be tamed. -->
+  <CantTameScaria>TODO</CantTameScaria>
+
+  <!-- EN: Release to wild -->
+  <DesignatorReleaseAnimalToWild>TODO</DesignatorReleaseAnimalToWild>
+  <!-- EN: Release an animal back into the wild. -->
+  <DesignatorReleaseAnimalToWildDesc>TODO</DesignatorReleaseAnimalToWildDesc>
+
+  <!-- EN: Study -->
+  <DesignatorStudy>TODO</DesignatorStudy>
+  <!-- EN: Study this object to learn more about it. -->
+  <DesignatorStudyDesc>TODO</DesignatorStudyDesc>
+
+  <!-- EN: Paint building... -->
+  <DesignatorPaintBuilding>TODO</DesignatorPaintBuilding>
+  <!-- EN: Designate walls and buildings to be painted using dye from tinctoria plants, which you can grow. Only certain buildings can be painted. -->
+  <DesignatorPaintBuildingDesc>TODO</DesignatorPaintBuildingDesc>
+  <!-- EN: Paint floor... -->
+  <DesignatorPaintFloor>TODO</DesignatorPaintFloor>
+  <!-- EN: Designate floors to be painted using dye from tinctoria plants, which you can grow. Only certain floors can be painted. -->
+  <DesignatorPaintFloorDesc>TODO</DesignatorPaintFloorDesc>
+
+  <!-- EN: Remove paint -->
+  <DesignatorRemovePaint>TODO</DesignatorRemovePaint>
+  <!-- EN: Remove paint from walls, buildings, and floors. -->
+  <DesignatorRemovePaintDesc>TODO</DesignatorRemovePaintDesc>
+  <!-- EN: Remove floor paint -->
+  <DesignatorRemoveFloorPaint>TODO</DesignatorRemoveFloorPaint> 
+  <!-- EN: Remove paint from floors. -->
+  <DesignatorRemoveFloorPaintDesc>TODO</DesignatorRemoveFloorPaintDesc> 
+  <!-- EN: Paint -->
+  <Paint>TODO</Paint>
+  <!-- EN: Color -->
+  <Color>TODO</Color>
+
+  <!-- EN: Color picker -->
+  <DesignatorEyedropper>TODO</DesignatorEyedropper>
+  <!-- EN: Grab existing color -->
+  <GrabExistingColor>TODO</GrabExistingColor>
+  <!-- EN: Grab a color from an existing building. -->
+  <DesignatorEyeDropperDesc_Paint>TODO</DesignatorEyeDropperDesc_Paint>
+  <!-- EN: Grab a color from an existing carpet. -->
+  <DesignatorEyeDropperDesc_Carpet>TODO</DesignatorEyeDropperDesc_Carpet>
+  <!-- EN: Select a painted building. -->
+  <SelectAPaintedBuilding>TODO</SelectAPaintedBuilding>
+  <!-- EN: Select colored carpet. -->
+  <SelectColoredFloor>TODO</SelectColoredFloor>
+  <!-- EN: Grab -->
+  <Grab>TODO</Grab>
+  <!-- EN: Grabbed color -->
+  <GrabbedColor>TODO</GrabbedColor>
+
+  <!-- EN: Expand plan -->
+  <DesignatorExpandPlan>TODO</DesignatorExpandPlan>
+  <!-- EN: New plan -->
+  <NewPlan>TODO</NewPlan>
+  
+  <!-- EN: Shrink plan -->
+  <DesignatorPlanShrinkSingular>TODO</DesignatorPlanShrinkSingular>
+  <!-- EN: Remove plans. -->
+  <DesignatorPlanShrinkDesc>TODO</DesignatorPlanShrinkDesc>
 
   <!-- Failure messages -->
+  <!-- EN: Unchosen material -->
   <UnchosenStuff>Neizabran materijal</UnchosenStuff>
+  <!-- EN: Too close to map edge. -->
   <TooCloseToMapEdge>Preblizu ivici mape.</TooCloseToMapEdge>
+  <!-- EN: Out of bounds. -->
   <OutOfBounds>Izvan granica.</OutOfBounds>
+  <!-- EN: Cannot place in undiscovered areas. -->
   <CannotPlaceInUndiscovered>Ne možete postaviti u neotkrivenim zonama.</CannotPlaceInUndiscovered>
+  <!-- EN: Interaction spot is blocked by {1_labelShort}. -->
   <InteractionSpotBlocked>Tačka za interakciju je blokirana od strane {1_labelShort}.</InteractionSpotBlocked>
+  <!-- EN: Interaction spot is out of bounds. -->
   <InteractionSpotOutOfBounds>Tačka za interakciju je izvan granica.</InteractionSpotOutOfBounds>
+  <!-- EN: Interaction spot will be blocked by {1_labelShort}. -->
   <InteractionSpotWillBeBlocked>Tačka za interakciju će biti blokirana od strane {1_labelShort}.</InteractionSpotWillBeBlocked>
+  <!-- EN: {0} would block {1}'s interaction spot. -->
   <WouldBlockInteractionSpot>{0} bi blokirao tačku za interakciju od {1}.</WouldBlockInteractionSpot>
+  <!-- EN: The terrain here is already {0}. -->
   <TerrainIsAlready>Ovde je teren već {0}.</TerrainIsAlready>
+  <!-- EN: There is already foundation here. -->
+  <FoundationAlreadyExists>TODO</FoundationAlreadyExists>
+  <!-- EN: The existing terrain here cannot be removed. -->
+  <TerrainUnremovable>TODO</TerrainUnremovable>
+  <!-- EN: The surface is already marked for smoothing. -->
   <SurfaceBeingSmoothed>Površina je već obeležena za uglačavanje.</SurfaceBeingSmoothed>
+  <!-- EN: Identical thing already exists here. -->
   <IdenticalThingExists>Ovde već postoji isti predmet.</IdenticalThingExists>
+  <!-- EN: Identical blueprint already exists here. -->
   <IdenticalBlueprintExists>Ovde već postoji isti nacrt.</IdenticalBlueprintExists>
+  <!-- EN: {0_label} cannot be built on this terrain. -->
   <TerrainCannotSupport>{0_label} ne može biti izgrađeno na ovom terenu.</TerrainCannotSupport>
+  <!-- EN: {0_label} requires terrain that supports: {1_label} -->
   <TerrainCannotSupport_TerrainAffordance>{0_label} zahteva teren koji podržava: {1_label}</TerrainCannotSupport_TerrainAffordance>
+  <!-- EN: {0_label} (when made of {2_label}) requires terrain that supports: {1_label} -->
   <TerrainCannotSupport_TerrainAffordanceFromStuff>{0_label} (kad je napravljeno od {2_label}) zahteva teren koji podržava: {1_label}</TerrainCannotSupport_TerrainAffordanceFromStuff>
+  <!-- EN: Space already occupied. -->
   <SpaceAlreadyOccupied>Ovaj prostor je već okupiran.</SpaceAlreadyOccupied>
+  <!-- EN: Space being smoothed. -->
   <SpaceBeingSmoothed>Ovaj prostor je već uglačan.</SpaceBeingSmoothed>
+  <!-- EN: Must target a removable floor. -->
   <TerrainMustBeRemovable>Morate izabrati pod koji se može ukloniti.</TerrainMustBeRemovable>
+  <!-- EN: The waterwheel must be on moving water. -->
   <MustBeOnMovingWater>Vodenica mora biti na tekućoj vodi.</MustBeOnMovingWater>
+  <!-- EN: Interaction spot will overlap with the interaction spot of {1_labelShort}. -->
   <InteractionSpotWillOverlap>Tačka za interakciju će se preklapati sa tačkom za interakciju od {1_labelShort}.</InteractionSpotWillOverlap>
+  <!-- EN: Interaction spot overlaps with the interaction spot of {1_labelShort}. -->
   <InteractionSpotOverlaps>Tačka za interakciju se preklapa sa tačkom za interakciju od {1_labelShort}.</InteractionSpotOverlaps>
+  <!-- EN: Cannot place monument over: {0}. -->
+  <CannotPlaceMonumentOver>TODO</CannotPlaceMonumentOver>
+  <!-- EN: Cannot build on: {0}. -->
+  <CannotPlaceMonumentOnTerrain>TODO</CannotPlaceMonumentOnTerrain>
+  <!-- EN: Cannot place monument over: {0}. -->
+  <MonumentOverlapsBuilding>TODO</MonumentOverlapsBuilding>
+  <!-- EN: Monument cannot be placed adjacent to: {0}. -->
   <MonumentAdjacentToBuilding>Obeleživači spomenika se ne mogu postaviti odmah pored neke građevine.</MonumentAdjacentToBuilding>
+  <!-- EN: Cannot be planted here -->
+  <CannotBePlantedHere>TODO</CannotBePlantedHere>
   
   <!-- Mouse attachments -->
+  <!-- EN: Expand {0} or\nCreate new {1} -->
   <ExpandOrCreateZone>Proširite {0} ili\nNapravite novu {1}</ExpandOrCreateZone>
+  <!-- EN: Create new {0} -->
   <CreateNewZone>Napravite novu {0}</CreateNewZone>
   
+  <!-- EN: Expand {0} or\nCreate new plan -->
+  <ExpandOrCreatePlan>TODO</ExpandOrCreatePlan>
+  <!-- EN: Create new plan -->
+  <CreateNewPlan>TODO</CreateNewPlan>
+  
   <!-- Desc helpers -->
+  <!-- EN: Transmits power -->
   <TransmitsPower>Prenosi struju</TransmitsPower>
+  <!-- EN: Construction needed -->
   <ConstructionNeeded>Potrebna je izgradnja</ConstructionNeeded>
+  <!-- EN: None of your {0} have this skill. -->
   <NoColonistWithSkillTip>Nijedan od vaših {0} nema ovu veštinu.</NoColonistWithSkillTip>
+  <!-- EN: {0} needed -->
   <SkillNeededForConstructing>Potrebno {0}</SkillNeededForConstructing>
+  <!-- EN: None of your {0} have all skills required. -->
   <NoColonistWithAllSkillsForConstructing>Nijedan od vaših {0} nema sve potrebne veštine.</NoColonistWithAllSkillsForConstructing>
+  <!-- EN: All of your {0} who have this skill are not assigned to {1}. -->
   <AllColonistsWithSkillHaveDisabledConstructingTip>Svi vaši {0} koji imaju potrebne veštine nisu dodeljeni na {1}.</AllColonistsWithSkillHaveDisabledConstructingTip>
+
+  <!-- EN: Extract skull -->
+  <DesignatorExtractSkull>TODO</DesignatorExtractSkull>
+  <!-- EN: Extract the skull from a corpse. -->
+  <DesignatorExtractSkullDesc>TODO</DesignatorExtractSkullDesc>
 
 </LanguageData>

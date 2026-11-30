@@ -10,7 +10,7 @@
   
   <!-- EN: high on wake-up -->
   <WakeUpHigh.label>Muntermacherrausch</WakeUpHigh.label>
-  <!-- EN: Wake-up in the bloodstream. Fills the need for rest by stimulating the brain. -->
+  <!-- EN: Wake-up in the bloodstream. It fills the need for rest by stimulating the brain, and increases focus, allowing faster work. It also increases the psyfocus gains from meditation. -->
   <WakeUpHigh.description>Muntermacher im Blutkreislauf. Blockiert das Bedürfnis nach Schlaf durch Stimulation des Gehirns.</WakeUpHigh.description>
   <!-- EN: a wake-up high -->
   <WakeUpHigh.labelNoun>ein Muntermacherrausch</WakeUpHigh.labelNoun>
@@ -20,12 +20,13 @@
   <!-- EN: A built-up tolerance to wake-up. The more severe this tolerance is, the more wake-up it takes to get the same effect. -->
   <WakeUpTolerance.description>Eine wachsende Toleranz gegenüber Muntermacher. Je ausgeprägter diese Toleranz, desto mehr Muntermacher ist nötig, um die gleiche Wirkung zu erzielen.</WakeUpTolerance.description>
   <!-- EN: small -->
-  <WakeUpTolerance.stages.small-0.label>gering</WakeUpTolerance.stages.small-0.label>
-  <!-- EN: small -->
-  <WakeUpTolerance.stages.small-1.label>gering</WakeUpTolerance.stages.small-1.label>
+  <WakeUpTolerance.stages.small.label>gering</WakeUpTolerance.stages.small.label>
   <!-- EN: large -->
   <WakeUpTolerance.stages.large.label>erheblich</WakeUpTolerance.stages.large.label>
   <!-- EN: massive -->
   <WakeUpTolerance.stages.massive.label>massiv</WakeUpTolerance.stages.massive.label>
+  
+  <!-- UNUSED -->
+  <WakeUpTolerance.stages.small-1.label>gering</WakeUpTolerance.stages.small-1.label>
   
 </LanguageData>

@@ -3,7 +3,7 @@
   
   <!-- EN: destroy apparel -->
   <DestroyApparel.label>Kleidung zerstören</DestroyApparel.label>
-  <!-- EN: Use heat to destroy unwanted apparels. This process is faster than smelting, and works on non-smeltable items, but yields no resources. -->
+  <!-- EN: Use heat to destroy unwanted apparel. This process is faster than smelting, and works on non-smeltable items, but yields no resources. -->
   <DestroyApparel.description>Greife auf Hitze zurück, um unerwünschte Kleidung zu zerstören. Dieser Prozess ist schneller als das Einschmelzen, und funktioniert bei nicht-einschmelzbaren Gegenständen, liefert aber keine Ressourcen.</DestroyApparel.description>
   <!-- EN: Destroying apparel. -->
   <DestroyApparel.jobString>Zerstört Kleidung.</DestroyApparel.jobString>
@@ -26,6 +26,8 @@
   <Make_ChemfuelFromOrganics.label>stelle Kraftstoff her (organisch)</Make_ChemfuelFromOrganics.label>
   <!-- EN: Make a batch of chemfuel by extracting biofuel from organic feedstocks. -->
   <Make_ChemfuelFromOrganics.description>Raffiniere Kraftstoff, indem Biodiesel aus organischer Materie extrahiert wird.</Make_ChemfuelFromOrganics.description>
+  <!-- EN: feedstock -->
+  <Make_ChemfuelFromOrganics.ingredients.0.filter.customSummary>TODO</Make_ChemfuelFromOrganics.ingredients.0.filter.customSummary>
   <!-- EN: Refining chemfuel from organics. -->
   <Make_ChemfuelFromOrganics.jobString>Raffiniert Kraftstoff.</Make_ChemfuelFromOrganics.jobString>
   
@@ -70,6 +72,13 @@
   <SmeltApparel.description>Greife auf Hitze und starke Elektromagnete zurück, um metallische Bekleidung wie Rüstungen in nützliche Ressourcen zu zerlegen.</SmeltApparel.description>
   <!-- EN: Smelting apparel. -->
   <SmeltApparel.jobString>Schmilzt Kleidung ein.</SmeltApparel.jobString>
+  
+  <!-- EN: smelt or destroy thing -->
+  <SmeltOrDestroyThing.label>TODO</SmeltOrDestroyThing.label>
+  <!-- EN: Use heat and strong electromagnets to break down metallic things like weapons and armor into useful resources, or destroy them if they are not smeltable. -->
+  <SmeltOrDestroyThing.description>TODO</SmeltOrDestroyThing.description>
+  <!-- EN: Smelting/destroying things. -->
+  <SmeltOrDestroyThing.jobString>TODO</SmeltOrDestroyThing.jobString>
   
   <!-- EN: smelt weapon -->
   <SmeltWeapon.label>Waffe einschmelzen</SmeltWeapon.label>

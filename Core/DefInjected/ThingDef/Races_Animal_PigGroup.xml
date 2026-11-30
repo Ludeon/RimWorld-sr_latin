@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: chinchilla -->
+  <Chinchilla.label>Chinchilla</Chinchilla.label>
+  <!-- EN: A small, nimble rodent. Its fur is softer than just about anything in the universe, making it very valuable as a trade good. -->
+  <Chinchilla.description>Ein kleines, flinkes Nagetier, das ein außergewöhnlich weiches Fell hat, wie es kein zweites im Universum gibt. Aufgrund dieser Tatsache erzielt das Fell sehr gute Preise beim Händler.</Chinchilla.description>
+  <!-- EN: left claw -->
+  <Chinchilla.tools.left_claw.label>linker Pfote</Chinchilla.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Chinchilla.tools.left_claw.labelNoLocation>TODO</Chinchilla.tools.left_claw.labelNoLocation>
+  <!-- EN: right claw -->
+  <Chinchilla.tools.right_claw.label>rechter Pfote</Chinchilla.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Chinchilla.tools.right_claw.labelNoLocation>TODO</Chinchilla.tools.right_claw.labelNoLocation>
+  <!-- EN: head -->
+  <Chinchilla.tools.head.label>Kopf</Chinchilla.tools.head.label>
+  
+  <!-- EN: deer -->
+  <Deer.label>Rotwild</Deer.label>
+  <!-- EN: A medium-sized herding herbivore which prefers to live in mixed forests and plains. Deer are very quick. -->
+  <Deer.description>Ein mittelgroßes, pflanzenfressendes Herdentier das in Ebenen und Wäldern lebt. Rotwild ist sehr schnell.</Deer.description>
+  <!-- EN: venison -->
+  <Deer.race.meatLabel>Wildfleisch</Deer.race.meatLabel>
+  <!-- EN: left hoof -->
+  <Deer.tools.left_hoof.label>linkem Huf</Deer.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Deer.tools.left_hoof.labelNoLocation>TODO</Deer.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Deer.tools.right_hoof.label>rechtem Huf</Deer.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Deer.tools.right_hoof.labelNoLocation>TODO</Deer.tools.right_hoof.labelNoLocation>
+  <!-- EN: teeth -->
+  <Deer.tools.teeth.label>Zähne</Deer.tools.teeth.label>
+  <!-- EN: head -->
+  <Deer.tools.head.label>Kopf</Deer.tools.head.label>
+  
+  <!-- EN: gazelle -->
+  <Gazelle.label>Gazelle</Gazelle.label>
+  <!-- EN: A small, extremely quick antelope known for its amazingly long leap. -->
+  <Gazelle.description>Eine kleine, extrem schnelle Antilope, die für ihre unglaublich weiten Sprünge bekannt ist.</Gazelle.description>
+  <!-- EN: left hoof -->
+  <Gazelle.tools.left_hoof.label>linkem Huf</Gazelle.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Gazelle.tools.left_hoof.labelNoLocation>TODO</Gazelle.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Gazelle.tools.right_hoof.label>rechtem Huf</Gazelle.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Gazelle.tools.right_hoof.labelNoLocation>TODO</Gazelle.tools.right_hoof.labelNoLocation>
+  <!-- EN: head -->
+  <Gazelle.tools.head.label>Kopf</Gazelle.tools.head.label>
+  
+  <!-- EN: ibex -->
+  <Ibex.label>Steinbock</Ibex.label>
+  <!-- EN: The wild ancestor of the domesticated goat. Ibexes live on marginal territory where most antelopes couldn't survive, eating lichens and sparse mountain plants. They're famous for dextrously hopping across bare cliff faces - and for their violent ramming attack. -->
+  <Ibex.description>Ein widerstandsfähiger, wilder Verwandter der Hausziege. Steinböcke leben in kargen Gebieten, in denen keine Antilope überleben könnte, und ernähren sich von Moosen und seltenen Bergpflanzen. Sie sind bekannt dafür, an steilsten Klippen herumzuhüpfen, wie auch für ihren aggressiven Ramm-Angriff.</Ibex.description>
+  <!-- EN: left hoof -->
+  <Ibex.tools.left_hoof.label>linkem Huf</Ibex.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Ibex.tools.left_hoof.labelNoLocation>TODO</Ibex.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Ibex.tools.right_hoof.label>rechtem Huf</Ibex.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Ibex.tools.right_hoof.labelNoLocation>TODO</Ibex.tools.right_hoof.labelNoLocation>
+  <!-- EN: head -->
+  <Ibex.tools.head.label>Kopf</Ibex.tools.head.label>
+  
+  <!-- EN: pig -->
+  <Pig.label>Schwein</Pig.label>
+  <!-- EN: Pigs were one of the first animals domesticated by humans. They are an efficient source of meat, and are easy to feed because they will eat almost anything. -->
+  <Pig.description>Das Schwein ist eines der ersten von Menschen gezähmten Tiere. Es wird hauptsächlich für sein Fleisch und sein Leder gezüchtet, und da es ein Allesfresser ist, kann man es sehr einfach füttern. Auch wenn Schweine vom Gemüt her eher eigennützig sind, können sie doch auch für komplexe Tätigkeiten trainiert werden.</Pig.description>
+  <!-- EN: pork -->
+  <Pig.race.meatLabel>Schweinefleisch</Pig.race.meatLabel>
+  <!-- EN: head -->
+  <Pig.tools.head.label>Kopf</Pig.tools.head.label>
+  
+  <!-- EN: wild boar -->
+  <WildBoar.label>Wildschwein</WildBoar.label>
+  <!-- EN: This hairy omnivore is descended from escaped pigs and evolved for living in the wild.\n\nIts tusks make it a better fighter than its domesticated pig cousins. Unfortunately, it is too unruly to be trained in the most complex tasks. -->
+  <WildBoar.description>Auch wenn einige Kulturen es als unrein ansehen, ist dieser verwilderte Nachfahre des Hausschweins bekannt für den speziellen Geschmack seines Fleisches.</WildBoar.description>
+  <!-- EN: tusk -->
+  <WildBoar.tools.tusk.label>Hauer</WildBoar.tools.tusk.label>
+  <!-- EN: head -->
+  <WildBoar.tools.head.label>Kopf</WildBoar.tools.head.label>
+  
+</LanguageData>

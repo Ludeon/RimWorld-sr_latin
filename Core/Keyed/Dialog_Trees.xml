@@ -1,41 +1,76 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
+  <!-- EN: {0} hurls some epithets into the microphone and disconnects. -->
   <FactionGreetingHostile>{0} baca neke epitete u mikrofon i diskonektuje se.</FactionGreetingHostile>
+  <!-- EN: {0} demands that you make a gesture of goodwill, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed. Until then, {0_pronoun} is unwilling to talk.\n\nMuttering an insult, {0_pronoun} disconnects. -->
   <FactionGreetingHostileAppreciative>{0} zahteva od tebe gest dobre volje, poput donošenja poklona jednom od {0_possessive} naselja ili oslobađanja zatvorenika zajednice {0_possessive} bez povreda. Do tada, {0_pronoun} ne želi da priča.\n\nMrmljajući uvredu, {0_pronoun} se diskonektuje.</FactionGreetingHostileAppreciative>
+  <!-- EN: {0} greets {NEGOTIATOR_labelShort} and asks what business you want to handle. -->
   <FactionGreetingWary>{0} pozdravlja {NEGOTIATOR_labelShort} i pita kakav posao želite da odradite.</FactionGreetingWary>
+  <!-- EN: {0} greets {NEGOTIATOR_labelShort} warmly and asks what {LEADER_pronoun} can do to help you. -->
   <FactionGreetingWarm>{0} toplo pozdravlja {NEGOTIATOR_labelShort} i pita šta {LEADER_pronoun} može da uradi za vas.</FactionGreetingWarm>
 
+  <!-- EN: won't do {0} -->
   <WorkTypeDisablesOption>ne želi uraditi {0}</WorkTypeDisablesOption>
+  <!-- EN: Disconnect -->
   <Disconnect>Diskonektovanje</Disconnect>
 
   <!-- Gift offer -->
+  <!-- EN: Offer gift -->
   <OfferGift>Ponudite poklon</OfferGift>
+  <!-- EN: must be ally -->
   <MustBeAlly>mora biti saveznik</MustBeAlly>
+  <!-- EN: need {0} goodwill -->
   <NeedGoodwill>potrebno {0} dobre volje</NeedGoodwill>
+  <!-- EN: need {0} silver near trade beacons -->
   <NeedSilverLaunchable>potrebno {0} srebra blizu mesta trampe</NeedSilverLaunchable>
+  <!-- EN: not enough silver -->
   <NotEnoughSilver>nema dovoljno srebra</NotEnoughSilver>
+  <!-- EN: {0} silver for {1} goodwill -->
   <SilverForGoodwill>{0} srebra za {1} dobre volje</SilverForGoodwill>
+  <!-- EN: {0} thanks you.\n\n(Goodwill improved by {1}) -->
   <SilverGiftSent>{0} vam zahvaljuje.\n\n(Dobra volja povećana za {1})</SilverGiftSent>
 
   <!-- Trade caravan request -->
+  <!-- EN: Request a trade caravan (cost: {0} goodwill) -->
   <RequestTrader>Zatražite karavan za trampu (košta: {0} dobre volje)</RequestTrader>
+  <!-- EN: {0} asks what kind of trade caravan you want. -->
   <ChooseTraderKind>{0} vas pita kakav karavan za trampu želite.</ChooseTraderKind>
+  <!-- EN: {0} agrees to send you a trade caravan. It will arrive within a few days. -->
   <TraderSent>{0} odobrava da vam pošalje karavan za trampu. Karavan će stići za par dana.</TraderSent>
+  <!-- EN: wait {0} -->
   <WaitTime>čekanje {0}</WaitTime>
+
+  <!-- Orbital trade request -->
+  <!-- EN: Request orbital trader (cost: {0} goodwill) -->
+  <RequestOrbitalTrader>TODO</RequestOrbitalTrader>
+  <!-- EN: {0} asks what kind of orbital trader you want. -->
+  <ChooseOrbitalTraderKind>TODO</ChooseOrbitalTraderKind>
+  <!-- EN: {0} will ask an orbital trader to visit you. It will arrive within a few hours. -->
+  <OrbitalTraderSent>TODO</OrbitalTraderSent>
   
   <!-- AI core request -->
+  <!-- EN: Request the location of a {0} (cost: {1} silver) -->
   <RequestAICoreInformation>Zatražite lokaciju {0} (košta: {1} srebra)</RequestAICoreInformation>
+  <!-- EN: {0} sends the requested information and wishes you good luck. -->
   <RequestAICoreInformationResult>{0} salje zatražene informacije i želi vam svu sreću.</RequestAICoreInformationResult>
+  <!-- EN: no more locations known -->
   <NoKnownAICore>nema više poznatih lokacija</NoKnownAICore>  
   
   <!-- Military aid request -->
+  <!-- EN: Request immediate military aid (cost: {0} goodwill) -->
   <RequestMilitaryAid>Zatražite hitnu vojnu pomoć (košta: {0} dobre volje)</RequestMilitaryAid>
+  <!-- EN: {0} will not help you fight other factions who are not their enemies. This includes some who are currently threatening you, {1}. Do you still want to call for aid? -->
   <MilitaryAidConfirmMutualEnemy>{0} vam neće pomoći u borbi sa zajednicama koje nisu njihovi neprijatelji. Ovo uključuje nekoga ko vam trenutno preti, {1}. Da li i dalje želite da pozovete pomoć?</MilitaryAidConfirmMutualEnemy>
+  <!-- EN: Yes, call them anyway. -->
   <CallConfirm>Da, pozovi ih svakako.</CallConfirm>
+  <!-- EN: No, never mind. -->
   <CallCancel>Ne, ne želim.</CallCancel>
+  <!-- EN: {0} agrees to send fighters to help you. -->
   <MilitaryAidSent>{0} pristaje da vam pošalje borce u pomoć.</MilitaryAidSent>
+  <!-- EN: {0} apologizes and says they won't be able to arrive in time.\n\n(This faction's technology level is too low for transport pods) -->
   <CantSendMilitaryAidInTime>{0} se izvinjava i kaže da neće stići na vreme.\n\n(Nivo ove zajednice je premali za transportne kapsule)</CantSendMilitaryAidInTime>
+  <!-- EN: hostile visitors present -->
   <HostileVisitorsPresent>neprijateljski posetioci su prisutni</HostileVisitorsPresent>
 
 </LanguageData>

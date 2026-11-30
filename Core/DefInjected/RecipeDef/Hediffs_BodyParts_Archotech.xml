@@ -22,4 +22,14 @@
   <!-- EN: Installing archotech leg. -->
   <InstallArchotechLeg.jobString>Implantiert ArchoTech Bein.</InstallArchotechLeg.jobString>
   
+  <!-- UNUSED -->
+  <InstallPsychicSilencer.label>implantiere psychischen Dämpfer</InstallPsychicSilencer.label>
+  <InstallPsychicSilencer.description>Implantiere einen psychischen Dämpfer.</InstallPsychicSilencer.description>
+  <InstallPsychicSilencer.jobString>Implantiert psychischen Dämpfer.</InstallPsychicSilencer.jobString>
+  
+  <!-- UNUSED -->
+  <RemovePsychicSilencer.label>entferne psychischen Dämpfer</RemovePsychicSilencer.label>
+  <RemovePsychicSilencer.description>Entferne den psychischen Dämpfer.</RemovePsychicSilencer.description>
+  <RemovePsychicSilencer.jobString>Entfernt psychischen Dämpfer.</RemovePsychicSilencer.jobString>
+  
 </LanguageData>

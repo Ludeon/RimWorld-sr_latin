@@ -1,13 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
-  <!-- EN: downgrade psychic amplifier -->
-  <DowngradePsychicAmplifier.label>stufe psychischen Verstärker herab</DowngradePsychicAmplifier.label>
-  <!-- EN: Downgrade a psychic amplifier. -->
-  <DowngradePsychicAmplifier.description>Stufe einen psychischen Verstärker herab.</DowngradePsychicAmplifier.description>
-  <!-- EN: Downgrading a psychic amplifier. -->
-  <DowngradePsychicAmplifier.jobString>Stuft einen psychischen Verstärker herab.</DowngradePsychicAmplifier.jobString>
-  
   <!-- EN: install psychic harmonizer -->
   <InstallPsychicHarmonizer.label>implantiere psychischen Harmonisierer</InstallPsychicHarmonizer.label>
   <!-- EN: Install a psychic harmonizer. -->

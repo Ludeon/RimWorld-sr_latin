@@ -1,79 +1,79 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
-  <!-- EN: Rauer Granit -->
+  <!-- EN: rough Granit -->
   <Granite_Rough.label>Rauer Granit</Granite_Rough.label>
-  <!-- EN: Rauer, natürlicher Boden aus Granit. -->
+  <!-- EN: Rough, natural Granit ground. -->
   <Granite_Rough.description>Rauer, natürlicher Boden aus Granit.</Granite_Rough.description>
   
-  <!-- EN: Grob behauener Granit -->
+  <!-- EN: rough-hewn Granit -->
   <Granite_RoughHewn.label>Grob behauener Granit</Granite_RoughHewn.label>
-  <!-- EN: Grob geschnittener Boden aus Granit. -->
+  <!-- EN: Roughly cut natural Granit floor. -->
   <Granite_RoughHewn.description>Grob geschnittener Boden aus Granit.</Granite_RoughHewn.description>
   
-  <!-- EN: Glatter Granit -->
+  <!-- EN: smooth Granit -->
   <Granite_Smooth.label>Glatter Granit</Granite_Smooth.label>
-  <!-- EN: Geglätteter, natürlicher Boden aus Granit. -->
+  <!-- EN: Smoothed natural Granit floor. -->
   <Granite_Smooth.description>Geglätteter, natürlicher Boden aus Granit.</Granite_Smooth.description>
   
-  <!-- EN: Rauer Kalkstein -->
+  <!-- EN: rough Kalkstein -->
   <Limestone_Rough.label>Rauer Kalkstein</Limestone_Rough.label>
-  <!-- EN: Rauer, natürlicher Boden aus Kalkstein. -->
+  <!-- EN: Rough, natural Kalkstein ground. -->
   <Limestone_Rough.description>Rauer, natürlicher Boden aus Kalkstein.</Limestone_Rough.description>
   
-  <!-- EN: Grob behauener Kalkstein -->
+  <!-- EN: rough-hewn Kalkstein -->
   <Limestone_RoughHewn.label>Grob behauener Kalkstein</Limestone_RoughHewn.label>
-  <!-- EN: Grob geschnittener Boden aus Kalkstein. -->
+  <!-- EN: Roughly cut natural Kalkstein floor. -->
   <Limestone_RoughHewn.description>Grob geschnittener Boden aus Kalkstein.</Limestone_RoughHewn.description>
   
-  <!-- EN: Glatter Kalkstein -->
+  <!-- EN: smooth Kalkstein -->
   <Limestone_Smooth.label>Glatter Kalkstein</Limestone_Smooth.label>
-  <!-- EN: Geglätteter, natürlicher Boden aus Kalkstein. -->
+  <!-- EN: Smoothed natural Kalkstein floor. -->
   <Limestone_Smooth.description>Geglätteter, natürlicher Boden aus Kalkstein.</Limestone_Smooth.description>
   
-  <!-- EN: Rauer Marmor -->
+  <!-- EN: rough Marmor -->
   <Marble_Rough.label>Rauer Marmor</Marble_Rough.label>
-  <!-- EN: Rauer, natürlicher Boden aus Marmor. -->
+  <!-- EN: Rough, natural Marmor ground. -->
   <Marble_Rough.description>Rauer, natürlicher Boden aus Marmor.</Marble_Rough.description>
   
-  <!-- EN: Grob behauener Marmor -->
+  <!-- EN: rough-hewn Marmor -->
   <Marble_RoughHewn.label>Grob behauener Marmor</Marble_RoughHewn.label>
-  <!-- EN: Grob geschnittener Boden aus Marmor. -->
+  <!-- EN: Roughly cut natural Marmor floor. -->
   <Marble_RoughHewn.description>Grob geschnittener Boden aus Marmor.</Marble_RoughHewn.description>
   
-  <!-- EN: Glatter Marmor -->
+  <!-- EN: smooth Marmor -->
   <Marble_Smooth.label>Glatter Marmor</Marble_Smooth.label>
-  <!-- EN: Geglätteter, natürlicher Boden aus Marmor. -->
+  <!-- EN: Smoothed natural Marmor floor. -->
   <Marble_Smooth.description>Geglätteter, natürlicher Boden aus Marmor.</Marble_Smooth.description>
   
-  <!-- EN: Rauer Sandstein -->
+  <!-- EN: rough Sandstein -->
   <Sandstone_Rough.label>Rauer Sandstein</Sandstone_Rough.label>
-  <!-- EN: Rauer, natürlicher Boden aus Sandstein. -->
+  <!-- EN: Rough, natural Sandstein ground. -->
   <Sandstone_Rough.description>Rauer, natürlicher Boden aus Sandstein.</Sandstone_Rough.description>
   
-  <!-- EN: Grob behauener Sandstein -->
+  <!-- EN: rough-hewn Sandstein -->
   <Sandstone_RoughHewn.label>Grob behauener Sandstein</Sandstone_RoughHewn.label>
-  <!-- EN: Grob geschnittener Boden aus Sandstein. -->
+  <!-- EN: Roughly cut natural Sandstein floor. -->
   <Sandstone_RoughHewn.description>Grob geschnittener Boden aus Sandstein.</Sandstone_RoughHewn.description>
   
-  <!-- EN: Glatter Sandstein -->
+  <!-- EN: smooth Sandstein -->
   <Sandstone_Smooth.label>Glatter Sandstein</Sandstone_Smooth.label>
-  <!-- EN: Geglätteter, natürlicher Boden aus Sandstein. -->
+  <!-- EN: Smoothed natural Sandstein floor. -->
   <Sandstone_Smooth.description>Geglätteter, natürlicher Boden aus Sandstein.</Sandstone_Smooth.description>
   
-  <!-- EN: Rauer Schiefer -->
+  <!-- EN: rough Schiefer -->
   <Slate_Rough.label>Rauer Schiefer</Slate_Rough.label>
-  <!-- EN: Rauer, natürlicher Boden aus Schiefer. -->
+  <!-- EN: Rough, natural Schiefer ground. -->
   <Slate_Rough.description>Rauer, natürlicher Boden aus Schiefer.</Slate_Rough.description>
   
-  <!-- EN: Grob behauener Schiefer -->
+  <!-- EN: rough-hewn Schiefer -->
   <Slate_RoughHewn.label>Grob behauener Schiefer</Slate_RoughHewn.label>
-  <!-- EN: Grob geschnittener Boden aus Schiefer. -->
+  <!-- EN: Roughly cut natural Schiefer floor. -->
   <Slate_RoughHewn.description>Grob geschnittener Boden aus Schiefer.</Slate_RoughHewn.description>
   
-  <!-- EN: Glatter Schiefer -->
+  <!-- EN: smooth Schiefer -->
   <Slate_Smooth.label>Glatter Schiefer</Slate_Smooth.label>
-  <!-- EN: Geglätteter, natürlicher Boden aus Schiefer. -->
+  <!-- EN: Smoothed natural Schiefer floor. -->
   <Slate_Smooth.description>Geglätteter, natürlicher Boden aus Schiefer.</Slate_Smooth.description>
   
 </LanguageData>

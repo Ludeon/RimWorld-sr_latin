@@ -1,6 +1,11 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
+  <!-- EN: abandoned camp -->
+  <AbandonedCamp.label>TODO</AbandonedCamp.label>
+  <!-- EN: An abandoned camp. -->
+  <AbandonedCamp.description>TODO</AbandonedCamp.description>
+  
   <!-- EN: abandoned settlement -->
   <AbandonedSettlement.label>verlassene Siedlung</AbandonedSettlement.label>
   <!-- EN: An abandoned settlement. -->
@@ -10,6 +15,11 @@
   <AttackedNonPlayerCaravan.label>angegriffene Karawane</AttackedNonPlayerCaravan.label>
   <!-- EN: A caravan under attack. -->
   <AttackedNonPlayerCaravan.description>Ein laufender Angriff auf eine Karawane.</AttackedNonPlayerCaravan.description>
+  
+  <!-- EN: camp -->
+  <Camp.label>TODO</Camp.label>
+  <!-- EN: A caravan has set up camp here temporarily. -->
+  <Camp.description>TODO</Camp.description>
   
   <!-- EN: caravan -->
   <Caravan.label>Karawane</Caravan.label>
@@ -31,6 +41,9 @@
   <!-- EN: A site designated for peace talks. -->
   <PeaceTalks.description>Ein neutraler Ort, an dem Friedensgespräche abgehalten werden sollen.</PeaceTalks.description>
   
+  <!-- EN: pocket map -->
+  <PocketMap.label>TODO</PocketMap.label>
+  
   <!-- EN: waypoint -->
   <RoutePlannerWaypoint.label>Wegpunkt</RoutePlannerWaypoint.label>
   <!-- EN: A temporary waypoint. -->
@@ -41,9 +54,16 @@
   <!-- EN: A base of one of the factions. -->
   <Settlement.description>Eine Siedlung einer Fraktion.</Settlement.description>
   
-  <!-- EN: transport pods -->
+  <!-- EN: site -->
+  <Site.label>TODO</Site.label>
+  
+  <!-- UNUSED -->
   <TravelingTransportPods.label>Transportkapseln</TravelingTransportPods.label>
-  <!-- EN: Transport pods in flight. -->
   <TravelingTransportPods.description>Sub-Orbitale Transportkapseln.</TravelingTransportPods.description>
+  
+  <!-- EN: transport pods -->
+  <TravellingTransporters.label>TODO</TravellingTransporters.label>
+  <!-- EN: Transport pods in flight. -->
+  <TravellingTransporters.description>TODO</TravellingTransporters.description>
   
 </LanguageData>

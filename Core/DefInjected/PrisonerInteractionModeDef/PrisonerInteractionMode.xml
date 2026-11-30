@@ -3,17 +3,30 @@
   
   <!-- EN: recruit -->
   <AttemptRecruit.label>Anwerben</AttemptRecruit.label>
+  <!-- EN: Wardens will attempt to recruit the prisoner. If the prisoner still has resistance, wardens will speak to them to reduce it. -->
+  <AttemptRecruit.description>TODO</AttemptRecruit.description>
   
   <!-- EN: execute -->
   <Execution.label>Exekutieren</Execution.label>
+  <!-- EN: A warden will execute the prisoner on the spot by cutting. This can affect the mood of other prisoners and colonists. -->
+  <Execution.description>TODO</Execution.description>
   
-  <!-- EN: no interaction -->
+  <!-- EN: maintain only -->
+  <MaintainOnly.label>TODO</MaintainOnly.label>
+  <!-- EN: Just feed the prisoner and provide for their basic needs, without attempting any other interaction. -->
+  <MaintainOnly.description>TODO</MaintainOnly.description>
+  
+  <!-- UNUSED -->
   <NoInteraction.label>keine Interaktion</NoInteraction.label>
   
-  <!-- EN: reduce resistance -->
+  <!-- EN: reduce resistance only -->
   <ReduceResistance.label>reduziere Widerstand</ReduceResistance.label>
+  <!-- EN: If the prisoner still has resistance, wardens will speak to them to reduce it. No recruit attempts will be made. -->
+  <ReduceResistance.description>TODO</ReduceResistance.description>
   
   <!-- EN: release -->
   <Release.label>Freilassen</Release.label>
+  <!-- EN: A warden will release the prisoner. -->
+  <Release.description>TODO</Release.description>
   
 </LanguageData>

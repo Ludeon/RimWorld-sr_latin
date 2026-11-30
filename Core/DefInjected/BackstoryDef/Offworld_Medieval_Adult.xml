@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: As a smith on a medieval world, [PAWN_nameDef] gained a reputation for the high quality of [PAWN_possessive] work. [PAWN_pronoun] wasn't bad at using the swords [PAWN_pronoun] forged either. -->
+  <Blacksmith72.description>Als Schmied auf einer mittelalterlichen Welt machte [PAWN_nameDef] sich einen Ruf mit [PAWN_possessive]en hochqualitativen Arbeiten. [PAWN_pronoun] konnte außerdem gut mit Schwertern umgehen, die [PAWN_pronoun] selbst geschmiedet hatte.</Blacksmith72.description>
+  <!-- EN: blacksmith -->
+  <Blacksmith72.title>Schmied</Blacksmith72.title>
+  <Blacksmith72.titleFemale>Schmiedin</Blacksmith72.titleFemale>
+  <!-- EN: blacksmith -->
+  <Blacksmith72.titleShort>Schmied</Blacksmith72.titleShort>
+  <Blacksmith72.titleShortFemale>Schmiedin</Blacksmith72.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] lived in the forest near a village. Though many of the villagers feared [PAWN_objective], sick villagers would come to [PAWN_objective] to purchase salves and poultices made from the herbs [PAWN_pronoun] grew in [PAWN_possessive] garden. [PAWN_pronoun] was happy to help them — for a price. -->
+  <Herbalist54.description>[PAWN_nameDef] lebte in einem Wald in der Nähe eines Dorfes. Obwohl [PAWN_pronoun] von vielen Dorfbewohnern gefürchtet wurde, kamen sie immer, um Salben und Arzneipflaster zu kaufen, die mit den Kräutern aus [PAWN_possessive]em Garten hergestellt worden sind. [PAWN_pronoun] war froh, ihnen zu helfen – sofern der Preis stimmte.</Herbalist54.description>
+  <!-- EN: herbalist -->
+  <Herbalist54.title>Kräutersammler</Herbalist54.title>
+  <Herbalist54.titleFemale>Kräutersammlerin</Herbalist54.titleFemale>
+  <!-- EN: herbalist -->
+  <Herbalist54.titleShort>Kräutersammler</Herbalist54.titleShort>
+  <Herbalist54.titleShortFemale>Kräutersammlerin</Herbalist54.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] worked as a doctor on a medieval planet. [PAWN_pronoun] firmly believes that most ailments can be cured with a little bloodletting.\n\n[PAWN_pronoun] was also a master anaesthetist, developing a specialty technique that involved a heavy blow to the head. -->
+  <MedievalDoctor40.description>[PAWN_nameDef] arbeitete als Quacksalber auf einem mittelalterlichen Planeten. [PAWN_pronoun] war der festen Überzeugung, dass die meisten Krankheiten mit ein wenig Aderlass geheilt werden konnten.\n\n[PAWN_pronoun] war auch ein Meister der Anästhesie; [PAWN_pronoun] entwickelte eine spezielle Technik, die einen schweren Schlag auf den Kopf beinhaltete.</MedievalDoctor40.description>
+  <!-- EN: medieval doctor -->
+  <MedievalDoctor40.title>mittelalterlicher Quacksalber</MedievalDoctor40.title>
+  <!-- EN: quack -->
+  <MedievalDoctor40.titleShort>Quacksalber</MedievalDoctor40.titleShort>
+  
+  <!-- EN: Tilling, hoeing, guiding ox carts, pushing wheelbarrows. Digging ditches, planting seeds, predicting the harvest.\n\nMedieval-level farmers aren't educated in the usual sense, but they know a lot about growing plants without technology. That said, such a life can leave one  incapable of participating in technology-driven activities. -->
+  <MedievalFarmOaf58.description>Anbauen, Hacken, Ochsenkarren führen, Räderkarren schieben. Gräben ausheben, Saat anpflanzen, Ernte vorhersagen.\n\nMittelalterliche Bauern sind nicht im eigentlichen Sinne ausgebildet, aber sie wissen eine ganze Menge über Feldarbeit ohne technologische Hilfe. Andererseits sind sie auch nicht gerade die hellsten Kerzen auf der Geburtstagstorte.</MedievalFarmOaf58.description>
+  <!-- EN: medieval farm oaf -->
+  <MedievalFarmOaf58.title>mittelalterlicher Bauer</MedievalFarmOaf58.title>
+  <!-- EN: oaf -->
+  <MedievalFarmOaf58.titleShort>Bauer</MedievalFarmOaf58.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a lord on a pre-industrial planet. [PAWN_pronoun] went to parties, managed the underlings, and even learned some swordplay.\n\n[PAWN_possessive] soft hands did not hold a tool once during that entire time. Now, [PAWN_pronoun] considers manual labor to be beneath [PAWN_objective]. -->
+  <MedievalLord57.description>[PAWN_nameDef] war ein Feudalherr auf einem vorindustriellen Planeten. [PAWN_pronoun] ging auf Bälle, hat [PAWN_possessive]e Untertanen regiert und mit dem Schwert gekämpft.\n\n[PAWN_possessive]e gepflegten Hände haben während der ganzen Zeit nie ein Werkzeug gehalten. [PAWN_pronoun] erachtet handwerkliche Arbeit als unter [PAWN_possessive]er Würde.</MedievalLord57.description>
+  <!-- EN: medieval lord -->
+  <MedievalLord57.title>mittelalterlicher Feudalherr</MedievalLord57.title>
+  <!-- EN: noble -->
+  <MedievalLord57.titleShort>Adliger</MedievalLord57.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a traveling entertainer on a medieval world and [PAWN_pronoun] could always be found telling stories or singing songs.\n\nThe roads were dangerous, so [PAWN_pronoun] is capable of protecting [PAWN_objective]self. However, [PAWN_pronoun] would always move on when there was hard labour to be done. -->
+  <MedievalMinstrel95.description>[PAWN_nameDef] war ein reisender Unterhalter in einer mittelalterlichen Welt.\n\nStändig erzählte [PAWN_pronoun] Geschichten und sang Lieder, und war in der Lage, sich selbst vor Gefahren auf der Straße zu schützen. Aber bei anständiger Arbeit war [PAWN_pronoun] plötzlich verschwunden.</MedievalMinstrel95.description>
+  <!-- EN: medieval minstrel -->
+  <MedievalMinstrel95.title>mittelalterlicher Minnesänger</MedievalMinstrel95.title>
+  <MedievalMinstrel95.titleFemale>mittelalterliche Minnsesängerin</MedievalMinstrel95.titleFemale>
+  <!-- EN: minstrel -->
+  <MedievalMinstrel95.titleShort>Minnesänger</MedievalMinstrel95.titleShort>
+  <MedievalMinstrel95.titleShortFemale>Minnesängerin</MedievalMinstrel95.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] explored the oceans on a wooden ship, seeking out plant and animal specimens from exotic places, and occasionally fending off pirates. [PAWN_pronoun] loved the sea so much [PAWN_pronoun] refused to do all but the barest minimum of work on land, except to sell the treasures [PAWN_pronoun] had collected. -->
+  <MedievalSailor97.description>[PAWN_nameDef] erkundete die Ozeane auf einem Holzschiff, spürte Pflanzen- und Tierexemplare an exotischen Orten auf und bekämpfte gelegentlich Piraten. [PAWN_pronoun] liebte das Meer so sehr, dass [PAWN_pronoun] [PAWN_possessive]e Arbeiten an Land auf ein Minimum beschränkte, es sei denn, es ging darum, die gesammelten Schätze zu verkaufen.</MedievalSailor97.description>
+  <!-- EN: medieval sailor -->
+  <MedievalSailor97.title>mittelalterlicher Seefahrer</MedievalSailor97.title>
+  <MedievalSailor97.titleFemale>mittelalterliche Seefahrerin</MedievalSailor97.titleFemale>
+  <!-- EN: sailor -->
+  <MedievalSailor97.titleShort>Seefahrer</MedievalSailor97.titleShort>
+  <MedievalSailor97.titleShortFemale>Seefahrerin</MedievalSailor97.titleShortFemale>
+  
+  <!-- EN: On a medieval world, the fastest way to send a message is to give it to somebody on a horse and hope they survive the journey. [PAWN_nameDef] was that somebody. -->
+  <MessageCarrier77.description>Um auf einer mittelalterlichen Welt eine Nachricht so schnell wie möglich zu überbringen, musste man nur jemanden auf ein Pferd setzen, und hoffen, dass [PAWN_pronoun] lebend ankam. [PAWN_nameDef] war dieser jemand.</MessageCarrier77.description>
+  <!-- EN: message carrier -->
+  <MessageCarrier77.title>Kurier</MessageCarrier77.title>
+  <MessageCarrier77.titleFemale>Kurierin</MessageCarrier77.titleFemale>
+  <!-- EN: messenger -->
+  <MessageCarrier77.titleShort>Kurier</MessageCarrier77.titleShort>
+  <MessageCarrier77.titleShortFemale>Kurierin</MessageCarrier77.titleShortFemale>
+  
+  <!-- EN: As the food taster for a medieval king, [PAWN_nameDef] sampled any dish served at the royal table. [PAWN_pronoun] lived a decadent lifestyle at court, growing fat and doing very little real work. -->
+  <Taster16.description>Als Vorkoster eines mittelalterlichen Königs musste [PAWN_nameDef] jedes Gericht, das am königlichen Tisch serviert wurde, ausprobieren. [PAWN_pronoun] hatte einen dekadenten Lebensstil am Hof, wurde fett und musste so gut wie nie arbeiten.</Taster16.description>
+  <!-- EN: taster -->
+  <Taster16.title>Vorkoster</Taster16.title>
+  <!-- EN: taster -->
+  <Taster16.titleShort>Vorkoster</Taster16.titleShort>
+  
+</LanguageData>

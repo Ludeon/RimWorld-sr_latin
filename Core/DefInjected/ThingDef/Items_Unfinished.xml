@@ -4,6 +4,12 @@
   <!-- EN: minified thing -->
   <MinifiedThing.label>verpackter Gegenstand</MinifiedThing.label>
   
+  <!-- EN: minified thing -->
+  <MinifiedThingRealtimeDraw.label>TODO</MinifiedThingRealtimeDraw.label>
+  
+  <!-- EN: minified tree -->
+  <MinifiedTree.label>TODO</MinifiedTree.label>
+  
   <!-- EN: unfinished apparel -->
   <UnfinishedApparel.label>unfertige Kleidung</UnfinishedApparel.label>
   <!-- EN: An unfinished piece of an apparel. -->
@@ -39,10 +45,20 @@
   <!-- EN: An unfinished prosthetic. -->
   <UnfinishedHealthItemProsthetic.description>Ein unfertiges prothetisches Teil.</UnfinishedHealthItemProsthetic.description>
   
+  <!-- EN: unfinished mask -->
+  <UnfinishedMask.label>TODO</UnfinishedMask.label>
+  <!-- EN: An unfinished mask. -->
+  <UnfinishedMask.description>TODO</UnfinishedMask.description>
+  
   <!-- EN: unfinished metal armor -->
   <UnfinishedMetallicTechArmor.label>unfertige Metallrüstung</UnfinishedMetallicTechArmor.label>
   <!-- EN: An unfinished piece of metal armor. -->
   <UnfinishedMetallicTechArmor.description>Ein unfertiges Teil einer Metallrüstung.</UnfinishedMetallicTechArmor.description>
+  
+  <!-- EN: unfinished pack -->
+  <UnfinishedPack.label>TODO</UnfinishedPack.label>
+  <!-- EN: An unfinished piece of a pack. -->
+  <UnfinishedPack.description>TODO</UnfinishedPack.description>
   
   <!-- EN: unfinished sculpture -->
   <UnfinishedSculpture.label>unfertige Skulptur</UnfinishedSculpture.label>

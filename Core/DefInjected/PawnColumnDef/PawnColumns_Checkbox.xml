@@ -7,11 +7,17 @@
   <!-- EN: Follow master while the master is doing field work (hunting or taming animals). -->
   <FollowFieldwork.headerTip>Folge dem Meister, wenn er auf der Jagd oder beim Zähmen ist.</FollowFieldwork.headerTip>
   
-  <!-- EN: Mark animals to be hunted by your hunters. -->
+  <!-- EN: Mark animals to be hunted by your hunters.\n\nOnly hunters with suitable ranged weapons will hunt. -->
   <Hunt.headerTip>Markiere Tiere, die von deinen Jägern gejagt werden sollen.</Hunt.headerTip>
+  
+  <!-- EN: Release to wild -->
+  <ReleaseAnimalToWild.headerTip>TODO</ReleaseAnimalToWild.headerTip>
   
   <!-- EN: Slaughter -->
   <Slaughter.headerTip>Schlachten</Slaughter.headerTip>
+  
+  <!-- EN: Sterilize -->
+  <Sterile.headerTip>TODO</Sterile.headerTip>
   
   <!-- EN: Tame a wild animal. -->
   <Tame.headerTip>Zähme ein wildes Tier.</Tame.headerTip>

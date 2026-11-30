@@ -3,47 +3,59 @@
   
   <!-- EN: chemical want -->
   <DrugDesireFascination.stages.chemical_want.label>chemisches Verlangen</DrugDesireFascination.stages.chemical_want.label>
-  <!-- EN: I'm fascinated by drugs. It's been a long time since I felt the hit. -->
+  <!-- EN: I'm fascinated by drugs. I want to experience them more. -->
   <DrugDesireFascination.stages.chemical_want.description>Ich bin fasziniert von Drogen. Es ist schon lange her, dass ich in den Genuss gekommen bin.</DrugDesireFascination.stages.chemical_want.description>
   <!-- EN: chemical hunger -->
   <DrugDesireFascination.stages.chemical_hunger.label>chemischer Hunger</DrugDesireFascination.stages.chemical_hunger.label>
-  <!-- EN: I'm fascinated by drugs. It's been a very long time since I felt one. -->
+  <!-- EN: I'm fascinated by drugs. I want to experience them a lot harder. -->
   <DrugDesireFascination.stages.chemical_hunger.description>Ich bin fasziniert von Drogen. Es ist schon lange her, dass ich in den Genuss gekommen bin.</DrugDesireFascination.stages.chemical_hunger.description>
   <!-- EN: chemical starvation -->
   <DrugDesireFascination.stages.chemical_starvation.label>chemisches Verhungern</DrugDesireFascination.stages.chemical_starvation.label>
-  <!-- EN: I'm fascinated by drugs. It's been forever since I felt one. -->
+  <!-- EN: I'm fascinated by drugs. I want them! More intensity! -->
   <DrugDesireFascination.stages.chemical_starvation.description>Ich bin fasziniert von Drogen. Es ist schon ewig her, dass ich in den Genuss gekommen bin.</DrugDesireFascination.stages.chemical_starvation.description>
   
   <!-- EN: chemical comfort -->
   <DrugDesireFascinationSatisfied.stages.chemical_comfort.label>chemisches Wohlbefinden</DrugDesireFascinationSatisfied.stages.chemical_comfort.label>
-  <!-- EN: I'm fascinated by drugs, and I got to experience one not long ago. -->
+  <!-- EN: I'm fascinated by drugs, and I love satisfying my desires. -->
   <DrugDesireFascinationSatisfied.stages.chemical_comfort.description>Ich bin fasziniert von Drogen, und ich habe vor nicht allzu langer Zeit eine solche Erfahrung gemacht.</DrugDesireFascinationSatisfied.stages.chemical_comfort.description>
   <!-- EN: chemical satisfaction -->
   <DrugDesireFascinationSatisfied.stages.chemical_satisfaction.label>chemische Befriedigung</DrugDesireFascinationSatisfied.stages.chemical_satisfaction.label>
-  <!-- EN: I'm fascinated by drugs, and I just got to experience one. -->
+  <!-- EN: I'm fascinated by drugs, and I am fully satisfied with my drug consumption. -->
   <DrugDesireFascinationSatisfied.stages.chemical_satisfaction.description>Ich bin fasziniert von Drogen, und ich konnte gerade eine solche Erfahrung machen.</DrugDesireFascinationSatisfied.stages.chemical_satisfaction.description>
   
   <!-- EN: chemical want -->
   <DrugDesireInterest.stages.chemical_want.label>chemisches Verlangen</DrugDesireInterest.stages.chemical_want.label>
-  <!-- EN: I'm interested in drugs. It's been a while since I tried some. -->
+  <!-- EN: I'm interested in drugs. I want to try more. -->
   <DrugDesireInterest.stages.chemical_want.description>Ich interessiere mich für Drogen. Es ist schon eine Weile her, dass ich welche ausprobiert habe.</DrugDesireInterest.stages.chemical_want.description>
   <!-- EN: chemical hunger -->
   <DrugDesireInterest.stages.chemical_hunger.label>chemischer Hunger</DrugDesireInterest.stages.chemical_hunger.label>
-  <!-- EN: I'm interested in drugs. I haven't had the chance to experience one in a long while. -->
+  <!-- EN: I'm interested in drugs. I want to experience a lot more. -->
   <DrugDesireInterest.stages.chemical_hunger.description>Ich interessiere mich für Drogen. Ich hatte schon lange nicht mehr die Gelegenheit, eine solche Erfahrung zu machen.</DrugDesireInterest.stages.chemical_hunger.description>
   <!-- EN: chemical starvation -->
   <DrugDesireInterest.stages.chemical_starvation.label>chemisches Verhungern</DrugDesireInterest.stages.chemical_starvation.label>
-  <!-- EN: I'm interested in drugs. It's been so long since I tried one. -->
+  <!-- EN: I'm interested in drugs. I want to consume drugs really badly. -->
   <DrugDesireInterest.stages.chemical_starvation.description>Ich interessiere mich für Drogen. Es ist schon so lange her, dass ich welche ausprobiert habe.</DrugDesireInterest.stages.chemical_starvation.description>
   
   <!-- EN: chemical comfort -->
   <DrugDesireInterestSatisfied.stages.chemical_comfort.label>chemisches Wohlbefinden</DrugDesireInterestSatisfied.stages.chemical_comfort.label>
-  <!-- EN: I'm interested in drugs. I took some not long ago, and it's good. -->
+  <!-- EN: I'm interested in drugs. I enjoyed satisfying my desire. -->
   <DrugDesireInterestSatisfied.stages.chemical_comfort.description>Ich interessiere mich für Drogen. Ich habe vor nicht allzu langer Zeit welche genommen, und es fühlt sich gut an.</DrugDesireInterestSatisfied.stages.chemical_comfort.description>
   <!-- EN: chemical satisfaction -->
   <DrugDesireInterestSatisfied.stages.chemical_satisfaction.label>chemische Befriedigung</DrugDesireInterestSatisfied.stages.chemical_satisfaction.label>
-  <!-- EN: I'm interested in drugs. I just took one and it was great! -->
+  <!-- EN: I'm interested in drugs. I am really satisfied with all the drugs I've gotten recently. -->
   <DrugDesireInterestSatisfied.stages.chemical_satisfaction.description>Ich interessiere mich für Drogen. Ich habe gerade eine genommen und es war großartig!</DrugDesireInterestSatisfied.stages.chemical_satisfaction.description>
+  
+  <!-- UNUSED -->
+  <NeedAuthority.stages.total_authority.label>absolute Macht</NeedAuthority.stages.total_authority.label>
+  <NeedAuthority.stages.total_authority.description>Niemand kann je denken, dass ich auch nur irgendetwas mit den niederen Rängen gemein haben könnte. Jeder erkennt meinen Stand an. Das ist so erfüllend. </NeedAuthority.stages.total_authority.description>
+  <NeedAuthority.stages.strong_authority.label>starke Autorität</NeedAuthority.stages.strong_authority.label>
+  <NeedAuthority.stages.strong_authority.description>Ich bin gut erkennbar besser als das gemeine Volk. Es ist gut so standesgemäß zu regieren.</NeedAuthority.stages.strong_authority.description>
+  <NeedAuthority.stages.uncertain_authority.label>unsichere Autorität</NeedAuthority.stages.uncertain_authority.label>
+  <NeedAuthority.stages.uncertain_authority.description>Meine Position fühlt sich nicht ausreichend anerkannt an. Ich muss regieren und meinen Stand gegenüber den niederen Leuten etablieren. </NeedAuthority.stages.uncertain_authority.description>
+  <NeedAuthority.stages.weak_authority.label>schwache Autorität</NeedAuthority.stages.weak_authority.label>
+  <NeedAuthority.stages.weak_authority.description>Ich hatte in letzter Zeit kaum Möglichkeiten zu regieren. Man kann mich kaum noch vom gemeinen Volk unterscheiden. Das ist ein sehr schwerwiegendes Problem.</NeedAuthority.stages.weak_authority.description>
+  <NeedAuthority.stages.no_authority.label>keine Autorität</NeedAuthority.stages.no_authority.label>
+  <NeedAuthority.stages.no_authority.description>Mein Stand wird komplett ignoriert. Ich bin gezwungen, Tag für Tag wie ein normaler Bürger zu leben. Das ist ein Skandal!</NeedAuthority.stages.no_authority.description>
   
   <!-- EN: hideous environment -->
   <NeedBeauty.stages.hideous_environment.label>abscheuliche Umgebung</NeedBeauty.stages.hideous_environment.label>
@@ -119,6 +131,27 @@
   <NeedFood.stages.extreme_starvation.label>nahe dem Hungertod</NeedFood.stages.extreme_starvation.label>
   <!-- EN: Food... food... anything... please... -->
   <NeedFood.stages.extreme_starvation.description>Essen... Essen... Nur einen kleinen Bissen... Alles... Bitte...</NeedFood.stages.extreme_starvation.description>
+  
+  <!-- EN: just outdoors -->
+  <NeedIndoors.stages.just_outdoors.label>TODO</NeedIndoors.stages.just_outdoors.label>
+  <!-- EN: I shouldn't be outdoors. -->
+  <NeedIndoors.stages.just_outdoors.description>TODO</NeedIndoors.stages.just_outdoors.description>
+  <!-- EN: outdoors -->
+  <NeedIndoors.stages.outdoors.label>TODO</NeedIndoors.stages.outdoors.label>
+  <!-- EN: I've been outside too much recently. -->
+  <NeedIndoors.stages.outdoors.description>TODO</NeedIndoors.stages.outdoors.description>
+  <!-- EN: long outdoors -->
+  <NeedIndoors.stages.long_outdoors.label>TODO</NeedIndoors.stages.long_outdoors.label>
+  <!-- EN: Being outside so much is wrong for me. -->
+  <NeedIndoors.stages.long_outdoors.description>TODO</NeedIndoors.stages.long_outdoors.description>
+  <!-- EN: very long outdoors -->
+  <NeedIndoors.stages.very_long_outdoors.label>TODO</NeedIndoors.stages.very_long_outdoors.label>
+  <!-- EN: I've been outside way too much recently. This open space is so disturbing. -->
+  <NeedIndoors.stages.very_long_outdoors.description>TODO</NeedIndoors.stages.very_long_outdoors.description>
+  <!-- EN: brutal outdoors -->
+  <NeedIndoors.stages.brutal_outdoors.label>TODO</NeedIndoors.stages.brutal_outdoors.label>
+  <!-- EN: These open spaces are driving me insane! -->
+  <NeedIndoors.stages.brutal_outdoors.description>TODO</NeedIndoors.stages.brutal_outdoors.description>
   
   <!-- EN: recreation-starved -->
   <NeedJoy.stages.recreationstarved.label>absoluter Entspannungsmangel</NeedJoy.stages.recreationstarved.label>

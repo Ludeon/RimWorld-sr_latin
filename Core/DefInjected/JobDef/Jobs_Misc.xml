@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
-  <!-- EN: applying techprint TargetB. -->
+  <!-- EN: applying TargetB. -->
   <ApplyTechprint.reportString>wendet Techprint TargetB an.</ApplyTechprint.reportString>
   
   <!-- EN: melee attacking TargetA. -->
@@ -14,22 +14,61 @@
   <BeatFire.reportString>tritt Feuer aus.</BeatFire.reportString>
   
   <!-- EN: Doing something. -->
+  <Carried.reportString>TODO</Carried.reportString>
+  
+  <!-- EN: Doing something. -->
   <CastAbilityOnThing.reportString>macht etwas.</CastAbilityOnThing.reportString>
+  
+  <!-- EN: Doing something. -->
+  <CastAbilityOnThingMelee.reportString>TODO</CastAbilityOnThingMelee.reportString>
+  
+  <!-- EN: Doing something. -->
+  <CastAbilityOnThingUninterruptible.reportString>TODO</CastAbilityOnThingUninterruptible.reportString>
+  
+  <!-- EN: Doing something. -->
+  <CastAbilityOnWorldTile.reportString>TODO</CastAbilityOnWorldTile.reportString>
+  
+  <!-- EN: Doing something. -->
+  <CastAbilityTouch.reportString>TODO</CastAbilityTouch.reportString>
+  
+  <!-- EN: Doing something. -->
+  <CastJump.reportString>TODO</CastJump.reportString>
   
   <!-- EN: clearing snow. -->
   <ClearSnow.reportString>räumt Schnee beiseite.</ClearSnow.reportString>
   
+  <!-- EN: delivering TargetA. -->
+  <DeliverToBed.reportString>TODO</DeliverToBed.reportString>
+  
+  <!-- EN: delivering TargetA. -->
+  <DeliverToCell.reportString>TODO</DeliverToCell.reportString>
+  
+  <!-- EN: dismissing trader. -->
+  <DismissTrader.reportString>TODO</DismissTrader.reportString>
+  
   <!-- EN: dropping TargetA. -->
   <DropEquipment.reportString>lässt TargetA fallen.</DropEquipment.reportString>
   
+  <!-- EN: Ejecting fuel from TargetA. -->
+  <EjectFuel.reportString>TODO</EjectFuel.reportString>
+  
+  <!-- EN: emptying TargetA. -->
+  <EmptyThingContainer.reportString>TODO</EmptyThingContainer.reportString>
+  
   <!-- EN: entering cryptosleep casket. -->
   <EnterCryptosleepCasket.reportString>legt sich in Kryptoschlafkapsel.</EnterCryptosleepCasket.reportString>
+  
+  <!-- EN: entering TargetA. -->
+  <EnterPortal.reportString>TODO</EnterPortal.reportString>
   
   <!-- EN: entering TargetA. -->
   <EnterTransporter.reportString>betritt TargetA.</EnterTransporter.reportString>
   
   <!-- EN: equipping TargetA. -->
   <Equip.reportString>rüstet sich mit TargetA aus.</Equip.reportString>
+  
+  <!-- EN: extinguishing fires nearby. -->
+  <ExtinguishFiresNearby.reportString>TODO</ExtinguishFiresNearby.reportString>
   
   <!-- EN: extinguishing self. -->
   <ExtinguishSelf.reportString>löscht sich selbst.</ExtinguishSelf.reportString>
@@ -52,6 +91,12 @@
   <!-- EN: following TargetA. -->
   <FollowClose.reportString>folgt TargetA.</FollowClose.reportString>
   
+  <!-- EN: following TargetA. -->
+  <FollowRoper.reportString>TODO</FollowRoper.reportString>
+  
+  <!-- EN: making TargetA wear TargetB. -->
+  <ForceTargetWear.reportString>TODO</ForceTargetWear.reportString>
+  
   <!-- EN: taking TargetA. -->
   <GiveToPackAnimal.reportString>nimmt TargetA.</GiveToPackAnimal.reportString>
   
@@ -71,7 +116,13 @@
   <HaulCorpseToPublicPlace.reportString>trägt TargetA.</HaulCorpseToPublicPlace.reportString>
   
   <!-- EN: hauling TargetA. -->
+  <HaulToPortal.reportString>TODO</HaulToPortal.reportString>
+  
+  <!-- EN: hauling TargetA. -->
   <HaulToTransporter.reportString>trägt TargetA.</HaulToTransporter.reportString>
+  
+  <!-- EN: idling. -->
+  <IdleWhileDespawned.reportString>TODO</IdleWhileDespawned.reportString>
   
   <!-- EN: igniting TargetA. -->
   <Ignite.reportString>entzündet TargetA.</Ignite.reportString>
@@ -82,11 +133,23 @@
   <!-- EN: consuming TargetA. -->
   <Ingest.reportString>isst TargetA.</Ingest.reportString>
   
+  <!-- EN: installing TargetB in TargetA. -->
+  <InstallImplant.reportString>TODO</InstallImplant.reportString>
+  
   <!-- EN: insulting TargetA. -->
   <Insult.reportString>beleidigt TargetA.</Insult.reportString>
   
+  <!-- EN: activating TargetA. -->
+  <InteractThing.reportString>TODO</InteractThing.reportString>
+  
   <!-- EN: lying down. -->
   <LayDown.reportString>legt sich hin.</LayDown.reportString>
+  
+  <!-- EN: lying down. -->
+  <LayDownAwake.reportString>TODO</LayDownAwake.reportString>
+  
+  <!-- EN: lying down. -->
+  <LayDownResting.reportString>TODO</LayDownResting.reportString>
   
   <!-- EN: lovin'. -->
   <Lovin.reportString>hat Sex.</Lovin.reportString>
@@ -100,6 +163,12 @@
   <!-- EN: opening TargetA. -->
   <Open.reportString>öffnet TargetA.</Open.reportString>
   
+  <!-- EN: picking up TargetA. -->
+  <PickupToHold.reportString>TODO</PickupToHold.reportString>
+  
+  <!-- EN: reading TargetA -->
+  <Reading.reportString>TODO</Reading.reportString>
+  
   <!-- EN: rearming TargetA. -->
   <RearmTurret.reportString>reaktiviert TargetA.</RearmTurret.reportString>
   
@@ -112,6 +181,9 @@
   <!-- EN: refueling TargetA. -->
   <RefuelAtomic.reportString>füllt TargetA auf.</RefuelAtomic.reportString>
   
+  <!-- EN: reloading TargetA. -->
+  <Reload.reportString>TODO</Reload.reportString>
+  
   <!-- EN: removing TargetA. -->
   <RemoveApparel.reportString>legt TargetA ab.</RemoveApparel.reportString>
   
@@ -121,20 +193,29 @@
   <!-- EN: fighting with TargetA. -->
   <SocialFight.reportString>schlägt sich mit TargetA.</SocialFight.reportString>
   
+  <!-- EN: staring. -->
+  <StandAndStare.reportString>TODO</StandAndStare.reportString>
+  
   <!-- EN: stripping TargetA. -->
   <Strip.reportString>zieht TargetA aus.</Strip.reportString>
   
   <!-- EN: taking beer out of TargetA. -->
   <TakeBeerOutOfFermentingBarrel.reportString>holt Bier aus TargetA.</TakeBeerOutOfFermentingBarrel.reportString>
   
-  <!-- EN: taking TargetA. -->
+  <!-- EN: taking TargetA to inventory. -->
+  <TakeCountToInventory.reportString>TODO</TakeCountToInventory.reportString>
+  
+  <!-- EN: grabbing TargetA from TargetB. -->
+  <TakeFromOtherInventory.reportString>TODO</TakeFromOtherInventory.reportString>
+  
+  <!-- EN: taking TargetA to inventory. -->
   <TakeInventory.reportString>nimmt TargetA.</TakeInventory.reportString>
   
   <!-- EN: trading with TargetA. -->
   <TradeWithPawn.reportString>handelt mit TargetA.</TradeWithPawn.reportString>
   
-  <!-- EN: triggering firefoam popper. -->
-  <TriggerFirefoamPopper.reportString>löst Löschschaumwerfer aus.</TriggerFirefoamPopper.reportString>
+  <!-- EN: triggering TargetA. -->
+  <TriggerObject.reportString>löst Löschschaumwerfer aus.</TriggerObject.reportString>
   
   <!-- EN: unloading TargetA. -->
   <UnloadInventory.reportString>entlädt TargetA.</UnloadInventory.reportString>
@@ -154,11 +235,23 @@
   <!-- EN: Doing something. -->
   <UseVerbOnThing.reportString>macht etwas.</UseVerbOnThing.reportString>
   
+  <!-- EN: Doing something. -->
+  <UseVerbOnThingStatic.reportString>TODO</UseVerbOnThingStatic.reportString>
+  
+  <!-- EN: Doing something. -->
+  <UseVerbOnThingStaticReserve.reportString>TODO</UseVerbOnThingStaticReserve.reportString>
+  
   <!-- EN: vomiting. -->
   <Vomit.reportString>übergibt sich.</Vomit.reportString>
   
   <!-- EN: standing. -->
   <Wait.reportString>wartet.</Wait.reportString>
+  
+  <!-- EN: sleeping. -->
+  <Wait_Asleep.reportString>TODO</Wait_Asleep.reportString>
+  
+  <!-- EN: sleeping. -->
+  <Wait_AsleepDormancy.reportString>TODO</Wait_AsleepDormancy.reportString>
   
   <!-- EN: watching for targets. -->
   <Wait_Combat.reportString>hält Wache.</Wait_Combat.reportString>

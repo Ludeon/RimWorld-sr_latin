@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: [PAWN_nameDef] was the only survivor of a ship crash on an unhabited animal world. For many years until [PAWN_possessive] rescue [PAWN_pronoun] scrounged an existence out of whatever [PAWN_pronoun] could find.\n\n[PAWN_possessive] survival skills became razor-sharp, but spending so long alone severely dampened [PAWN_possessive] conversational abilities. -->
+  <Castaway57.description>[PAWN_nameDef] war ein Passagier einer routinemäßigen interstellaren Überfahrt. Als [PAWN_possessive] Schiff zerstört wurde, lebte [PAWN_pronoun] mehrere Jahre lang als Schiffbrüchiger auf einem unbewohnten Planeten.</Castaway57.description>
+  <!-- EN: castaway -->
+  <Castaway57.title>Schiffbrüchiger</Castaway57.title>
+  <Castaway57.titleFemale>Schiffbrüchige</Castaway57.titleFemale>
+  <!-- EN: castaway -->
+  <Castaway57.titleShort>Schiffbrüchiger</Castaway57.titleShort>
+  <Castaway57.titleShortFemale>Schiffbrüchige</Castaway57.titleShortFemale>
+  
+  <!-- EN: Among tunnel-dwellers, those with vision as strong as [PAWN_nameDef]'s are revered as sages. [PAWN_pronoun] would lead the way, marking spots to dig with bioluminescent fungus and warning others of impending danger. -->
+  <CaveworldIlluminator95.description>TODO</CaveworldIlluminator95.description>
+  <!-- EN: caveworld illuminator -->
+  <CaveworldIlluminator95.title>TODO</CaveworldIlluminator95.title>
+  <!-- EN: illuminator -->
+  <CaveworldIlluminator95.titleShort>TODO</CaveworldIlluminator95.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a settler on a new colony world.\n\nSuch a life requires a jack-of-all trades at basic hands-on tasks. -->
+  <ColonySettler53.description>[PAWN_nameDef] war einer der ersten Siedler in einer neuen Kolonie.\n\nSo ein Leben ist hart, karg und benötigt jemanden, der sich mit allen grundlegenden Tätigkeiten einigermaßen auskennt.</ColonySettler53.description>
+  <!-- EN: colony settler -->
+  <ColonySettler53.title>Koloniepionier</ColonySettler53.title>
+  <ColonySettler53.titleFemale>Koloniepionierin</ColonySettler53.titleFemale>
+  <!-- EN: settler -->
+  <ColonySettler53.titleShort>Pionier</ColonySettler53.titleShort>
+  <ColonySettler53.titleShortFemale>Pionierin</ColonySettler53.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] did the sweaty, grimy work of pulling metal out of asteroids on a deep space rig. [PAWN_pronoun] used [PAWN_possessive] hands-on industrial skills daily - and wasn't bad in a bar fight either. -->
+  <DeepSpaceMiner3.description>[PAWN_nameDef] erledigte die schweißtreibende, dreckige Arbeit, Metall aus Asteroiden nahe einer Weltraum-Plattform abzubauen. [PAWN_pronoun] benutzte [PAWN_possessive]e industriellen Fähigkeiten täglich. Auch was Kneipenschlägereien betraf, war [PAWN_pronoun] nicht schlecht.</DeepSpaceMiner3.description>
+  <!-- EN: deep space miner -->
+  <DeepSpaceMiner3.title>Weltraumbergmann</DeepSpaceMiner3.title>
+  <DeepSpaceMiner3.titleFemale>Weltraum-Bergarbeiterin</DeepSpaceMiner3.titleFemale>
+  <!-- EN: miner -->
+  <DeepSpaceMiner3.titleShort>Bergarbeiter</DeepSpaceMiner3.titleShort>
+  <DeepSpaceMiner3.titleShortFemale>Bergarbeiterin</DeepSpaceMiner3.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] did menial, unskilled work in an industrial factory. [PAWN_possessive] job also included caring for the mules and horses which transported the goods. -->
+  <FactoryWorker58.description>[PAWN_nameDef] wuchs in einer großen Fabrikstadt einer industriellen Welt auf.\n\nDa die Armut allgegenwärtig und das Essen rar war, nahm [PAWN_pronoun] jeden noch so zwielichtigen Job an, um sich über Wasser zu halten. Felix' Leben war nicht einfach, aber [PAWN_pronoun] hatte keine Scheu vor harter Arbeit.</FactoryWorker58.description>
+  <!-- EN: factory worker -->
+  <FactoryWorker58.title>Fabrikarbeiter</FactoryWorker58.title>
+  <FactoryWorker58.titleFemale>Fabrikarbeiterin</FactoryWorker58.titleFemale>
+  <!-- EN: worker -->
+  <FactoryWorker58.titleShort>Arbeiter</FactoryWorker58.titleShort>
+  <FactoryWorker58.titleShortFemale>Arbeiterin</FactoryWorker58.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] turned out to have an excellent memory and a gift for performing complex calculations in [PAWN_possessive] head. An industrial-world dictator decided to employ [PAWN_nameDef] to keep track of [PAWN_possessive] state's finances and expenditure. -->
+  <HumanComputer83.description>Es stellte sich heraus, dass [PAWN_nameDef] ein ausgezeichnetes Gedächtnis besaß und mit der Fähigkeit gesegnet war, komplexe Berechnungen durchzuführen. Ein Industriewelt-Diktator beschloss [PAWN_nameDef] einzustellen, um die Finanzen und Ausgaben seines Staates im Blick zu behalten.</HumanComputer83.description>
+  <!-- EN: human computer -->
+  <HumanComputer83.title>menschlicher Computer</HumanComputer83.title>
+  <!-- EN: computer -->
+  <HumanComputer83.titleShort>Computer</HumanComputer83.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] worked in an urbworld lab developing cutting-edge joywire software to maximize user pleasure.\n\nWhen the local government imposed harsh restrictions on joywire manufacturing, [PAWN_pronoun] began selling [PAWN_possessive] products on the black market. -->
+  <JoywireArtist8.description>[PAWN_nameDef] arbeitete in einem Fabrikweltenlabor, wo innovative Glücklichmacher-Software entwickelt wurde, um das Vergnügen der Benutzer zu maximieren.\n\nAls die lokale Regierung strenge Richtlinien für das Herstellen von Glücklichmachern verhängte, begann [PAWN_nameDef] [PAWN_possessive]e Produkte auf dem Schwarzmarkt zu verkaufen.</JoywireArtist8.description>
+  <!-- EN: joywire artist -->
+  <JoywireArtist8.title>Glücklichmacherkünstler</JoywireArtist8.title>
+  <!-- EN: joywirer -->
+  <JoywireArtist8.titleShort>Glücklichmacher</JoywireArtist8.titleShort>
+  <JoywireArtist8.titleShortFemale>Glücklichmacherin</JoywireArtist8.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was a high-ranking member of an urbworld crime syndicate.\n\n[PAWN_pronoun] bribed officials, maintained the loyalty of [PAWN_possessive] subordinates, and extracted overdue payments - by any means necessary. -->
+  <MafiaBoss17.description>[PAWN_nameDef] war ein hochrangiges Mitglied eines Verbrechersyndikats auf einer Fabrikwelt.\n\n[PAWN_pronoun] bestach Gesetzeshüter, hielt die Treue [PAWN_possessive]er Untergebenen aufrecht und extrahierte überfällige Zahlungen - mit allen notwendigen Mitteln.</MafiaBoss17.description>
+  <!-- EN: mafia boss -->
+  <MafiaBoss17.title>Mafiaboss</MafiaBoss17.title>
+  <!-- EN: boss -->
+  <MafiaBoss17.titleShort>Boss</MafiaBoss17.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] spent most of [PAWN_possessive] adult life in an insane asylum. [PAWN_possessive] industrial homeworld had a poor understanding of mental illness, and [PAWN_pronoun] was treated more like an animal than a person.\n\nThough [PAWN_pronoun] eventually recovered and was released, [PAWN_possessive] experience dampened many of [PAWN_possessive] basic life skills. -->
+  <PsychiatricPatient94.description>[PAWN_nameDef] verbrachte die meiste Zeit [PAWN_possessive]es erwachsenen Lebens in einem Irrenhaus. [PAWN_possessive]e industrielle Heimatwelt wusste nur wenig über Geisteskrankheiten, dementsprechend wurde [PAWN_pronoun] nicht wie eine Person, sondern wie ein Tier behandelt.\n\nObwohl [PAWN_pronoun] sich schließlich erholte und freigegeben wurde, sind [PAWN_possessive]e grundlegenden Lebensfähigkeiten wegen dieser schlechten Erfahrung eingeschränkt.</PsychiatricPatient94.description>
+  <!-- EN: psychiatric patient -->
+  <PsychiatricPatient94.title>Psychiatriepatient</PsychiatricPatient94.title>
+  <!-- EN: patient -->
+  <PsychiatricPatient94.titleShort>Patient</PsychiatricPatient94.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was the law enforcer in an isolated industrial town. [PAWN_pronoun] dealt with petty crime, dispute resolution, and the occasional drunken saloon shootout. -->
+  <Sheriff52.description>[PAWN_nameDef] war {PAWN_gender ? der Gesetzeshüter : die Gesetzeshüterin} in einer isolierten Industriestadt. [PAWN_pronoun] war bekannt dafür, arrogant und sadistisch zu sein. In der Regel machte [PAWN_pronoun] keinen Finger krumm, es sei denn, es war für Geld, Alkohol oder Rache.</Sheriff52.description>
+  <!-- EN: sheriff -->
+  <Sheriff52.title>Sheriff</Sheriff52.title>
+  <!-- EN: sheriff -->
+  <Sheriff52.titleShort>Sheriff</Sheriff52.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] joined the space navy in an unstable system, fraught with large-scale interplanetary wars. [PAWN_pronoun] turned out to have a sharp mind for battle, and became adept at commanding combat units to great effect. -->
+  <SpaceTactician28.description>[PAWN_nameDef] trat der Weltraumflotte in einem instabilen System bei, das von großen interplanetaren Kriegen geprägt war. Es stellte sich heraus, dass [PAWN_pronoun] einen scharfen Verstand für die Schlacht hatte, und [PAWN_pronoun] wurde geschickt darin, Kampfeinheiten mit hoher Effizienz zu befehligen.</SpaceTactician28.description>
+  <!-- EN: space tactician -->
+  <SpaceTactician28.title>Weltraumtaktiker</SpaceTactician28.title>
+  <SpaceTactician28.titleFemale>Weltraumtaktikerin</SpaceTactician28.titleFemale>
+  <!-- EN: tactician -->
+  <SpaceTactician28.titleShort>Taktiker</SpaceTactician28.titleShort>
+  <SpaceTactician28.titleShortFemale>Taktikerin</SpaceTactician28.titleShortFemale>
+  
+  <!-- EN: While other passengers pass the years between star systems in cryptosleep sarcophagi, [PAWN_nameDef] had to wake up at periodic intervals to perform inspections, check the navigation systems, and to oil the mechanoids. -->
+  <StarshipJanitor33.description>Während andere Passagiere die Jahre zwischen den Sternensystemen in Kryptoschlafkapseln verbrachten, musste [PAWN_nameDef] in regelmäßigen Abständen aufwachen, um Kontrollen durchzuführen, Navigationssysteme zu überprüfen und Mechanoiden zu ölen.</StarshipJanitor33.description>
+  <!-- EN: starship janitor -->
+  <StarshipJanitor33.title>Raumschiffhausmeister</StarshipJanitor33.title>
+  <!-- EN: janitor -->
+  <StarshipJanitor33.titleShort>Hausmeister</StarshipJanitor33.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] traveled between star systems, studying and classifying the plant and animal life [PAWN_pronoun] found in the hopes of creating a complete catalogue. -->
+  <Taxonomist0.description>[PAWN_nameDef] reiste von Sternensystem zu Sternensystem, um die Pflanzen- und Tiervielfalt auf verschiedenen Planeten zu studieren und klassifizieren - immer in der Hoffnung einen Katalog zu komplettieren.</Taxonomist0.description>
+  <!-- EN: taxonomist -->
+  <Taxonomist0.title>Systematiker</Taxonomist0.title>
+  <!-- EN: taxonomist -->
+  <Taxonomist0.titleShort>Systematiker</Taxonomist0.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] worked as a mindless construction drone on a massive urbworld. Though [PAWN_pronoun] is now freed from the brutal social experiments to which [PAWN_pronoun] was subjected, [PAWN_pronoun] remains incapable of creative thought and leadership. -->
+  <UrbworldDrone32.description>[PAWN_nameDef] arbeitete als hirnlose Baudrohne in einer riesigen Fabrikwelt. Obwohl [PAWN_pronoun] nun von den brutalen sozialen Experimenten, denen [PAWN_pronoun] ausgesetzt war, befreit ist, ist [PAWN_pronoun] unfähig zu kreativem Denken und Führung.</UrbworldDrone32.description>
+  <!-- EN: urbworld drone -->
+  <UrbworldDrone32.title>Fabrikwelt-Drohne</UrbworldDrone32.title>
+  <!-- EN: drone -->
+  <UrbworldDrone32.titleShort>Drohne</UrbworldDrone32.titleShort>
+  
+  <!-- EN: In the urbworlds, most suffer. But someone has to run the corporations.\n\n[PAWN_nameDef] learned the skills of the trade - greasing palms and technical analysis. [PAWN_pronoun] is a sociointellectual machine. -->
+  <UrbworldEntrepreneur14.description>Auf den Fabrikwelten leiden fast alle. Aber irgendwer muss die Gesellschaft ja leiten.\n\n[PAWN_nameDef] lernte die Fähigkeiten des Handelns - menschlich und technisch. [PAWN_pronoun] ist eine sozial hochintelligente Maschine.</UrbworldEntrepreneur14.description>
+  <!-- EN: urbworld entrepreneur -->
+  <UrbworldEntrepreneur14.title>Fabrikweltunternehmer</UrbworldEntrepreneur14.title>
+  <!-- EN: entrepreneur -->
+  <UrbworldEntrepreneur14.titleShort>Unternehmer</UrbworldEntrepreneur14.titleShort>
+  
+  <!-- EN: Most of the people on [PAWN_nameDef]'s world gave up their individuality to join together in an online hivemind. [PAWN_nameDef] joined a rebel faction that rejected technology entirely. -->
+  <UrbworldRebel56.description>Die meisten Menschen in [PAWN_nameDef]'s Welt gaben ihre Persönlichkeit auf, um sich in einem Online-Schwarmbewusstsein zusammenzuschließen. [PAWN_nameDef] schloss sich einer Rebellenfraktion an, die die Technologie völlig ablehnte.</UrbworldRebel56.description>
+  <!-- EN: urbworld rebel -->
+  <UrbworldRebel56.title>Fabrikwelt-Rebell</UrbworldRebel56.title>
+  <UrbworldRebel56.titleFemale>Fabrikwelt-Rebellin</UrbworldRebel56.titleFemale>
+  <!-- EN: rebel -->
+  <UrbworldRebel56.titleShort>Rebell</UrbworldRebel56.titleShort>
+  <UrbworldRebel56.titleShortFemale>Rebellin</UrbworldRebel56.titleShortFemale>
+  
+</LanguageData>

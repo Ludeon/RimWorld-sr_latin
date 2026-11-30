@@ -13,8 +13,14 @@
   <!-- EN: food consumption -->
   <Gluttonous.label>Lebensmittelkonsum</Gluttonous.label>
   
+  <!-- EN: music -->
+  <HighCulture.label>Hochkultur</HighCulture.label>
+  
   <!-- EN: solitary relaxation -->
   <Meditative.label>Einzelentspannung</Meditative.label>
+  
+  <!-- EN: reading -->
+  <Reading.label>TODO</Reading.label>
   
   <!-- EN: social interaction -->
   <Social.label>soziale Interaktion</Social.label>

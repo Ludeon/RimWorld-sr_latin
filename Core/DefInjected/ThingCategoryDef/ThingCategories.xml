@@ -4,14 +4,23 @@
   <!-- EN: animal products -->
   <AnimalProductRaw.label>tierische Produkte</AnimalProductRaw.label>
   
+  <!-- EN: animals -->
+  <Animals.label>TODO</Animals.label>
+  
   <!-- EN: apparel -->
   <Apparel.label>Kleidung</Apparel.label>
   
   <!-- EN: armor -->
   <ApparelArmor.label>Rüstung</ApparelArmor.label>
   
+  <!-- EN: misc -->
+  <ApparelMisc.label>TODO</ApparelMisc.label>
+  
   <!-- EN: noble apparel -->
   <ApparelNoble.label>edle Kleidung</ApparelNoble.label>
+  
+  <!-- EN: utility -->
+  <ApparelUtility.label>TODO</ApparelUtility.label>
   
   <!-- EN: headgear -->
   <ArmorHeadgear.label>Kopfbedeckung</ArmorHeadgear.label>
@@ -28,6 +37,9 @@
   <!-- EN: bionic -->
   <BodyPartsBionic.label>Bionisch</BodyPartsBionic.label>
   
+  <!-- EN: mechtech -->
+  <BodyPartsMechtech.label>TODO</BodyPartsMechtech.label>
+  
   <!-- EN: natural -->
   <BodyPartsNatural.label>Natürlich</BodyPartsNatural.label>
   
@@ -39,6 +51,12 @@
   
   <!-- EN: ultratech -->
   <BodyPartsUltra.label>Ultratech</BodyPartsUltra.label>
+  
+  <!-- EN: bookEffects -->
+  <BookEffects.label>TODO</BookEffects.label>
+  
+  <!-- EN: books -->
+  <Books.label>TODO</Books.label>
   
   <!-- EN: buildings -->
   <Buildings.label>Konstruktionen</Buildings.label>
@@ -115,8 +133,14 @@
   <!-- EN: headgear -->
   <HeadgearNoble.label>Kopfbedeckung</HeadgearNoble.label>
   
+  <!-- EN: inert relics -->
+  <InertRelics.label>TODO</InertRelics.label>
+  
   <!-- EN: items -->
   <Items.label>Gegenstände</Items.label>
+  
+  <!-- EN: misc -->
+  <ItemsMisc.label>TODO</ItemsMisc.label>
   
   <!-- EN: leathers -->
   <Leathers.label>Leder</Leathers.label>
@@ -139,11 +163,20 @@
   <!-- EN: psytrainers -->
   <NeurotrainersPsycast.label>Psytrainer</NeurotrainersPsycast.label>
   
+  <!-- EN: skilltrainers -->
+  <NeurotrainersSkill.label>TODO</NeurotrainersSkill.label>
+  
   <!-- EN: vegetarian -->
   <PlantFoodRaw.label>Vegetarisch</PlantFoodRaw.label>
   
   <!-- EN: plant matter -->
   <PlantMatter.label>Pflanzenmasse</PlantMatter.label>
+  
+  <!-- EN: plants -->
+  <Plants.label>TODO</Plants.label>
+  
+  <!-- EN: research -->
+  <ResearchGain.label>TODO</ResearchGain.label>
   
   <!-- EN: raw resources -->
   <ResourcesRaw.label>Rohstoffe</ResourcesRaw.label>
@@ -151,11 +184,17 @@
   <!-- EN: root -->
   <Root.label>Basis</Root.label>
   
+  <!-- EN: skill gain -->
+  <SkillGain.label>TODO</SkillGain.label>
+  
   <!-- EN: stone blocks -->
   <StoneBlocks.label>Steinblöcke</StoneBlocks.label>
   
   <!-- EN: stone chunks -->
   <StoneChunks.label>Steinbrocken</StoneChunks.label>
+  
+  <!-- EN: stumps -->
+  <Stumps.label>TODO</Stumps.label>
   
   <!-- EN: techprints -->
   <Techprints.label>Techprints</Techprints.label>
@@ -172,10 +211,16 @@
   <!-- EN: melee weapons -->
   <WeaponsMelee.label>Nahkampfwaffen</WeaponsMelee.label>
   
-  <!-- EN: bladelink weapons -->
+  <!-- EN: persona weapons -->
   <WeaponsMeleeBladelink.label>Bladelink-Waffen</WeaponsMeleeBladelink.label>
   
   <!-- EN: ranged weapons -->
   <WeaponsRanged.label>Fernkampfwaffen</WeaponsRanged.label>
+  
+  <!-- EN: unique weapons -->
+  <WeaponsUnique.label>TODO</WeaponsUnique.label>
+  
+  <!-- EN: wools -->
+  <Wools.label>TODO</Wools.label>
   
 </LanguageData>

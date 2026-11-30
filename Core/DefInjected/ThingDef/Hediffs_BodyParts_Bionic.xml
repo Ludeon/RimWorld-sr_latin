@@ -13,13 +13,18 @@
   
   <!-- EN: bionic eye -->
   <BionicEye.label>bionisches Auge</BionicEye.label>
-  <!-- EN: An advanced artifical eye. With its biogel nerve-link, internal signal pre-processor, and wide-spectrum sensors, it is better than a biological eye in almost every way. A lattice-dust healing system allows it to recover from damage. -->
+  <!-- EN: An advanced artificial eye. With its biogel nerve-link, internal signal pre-processor, and wide-spectrum sensors, it is better than a biological eye in almost every way. A lattice-dust healing system allows it to recover from damage. -->
   <BionicEye.description>Ein fortschrittliches künstliches Auge. Mit der Biogel-Nervenverbindung, dem internen Signalprozessor und Breitband-Sensoren ist es einem biologischen Auge in jeder Hinsicht überlegen. Ein Kristallstaubgitter-Heilungssystem ermöglicht es ihm, Schäden zu reparieren.</BionicEye.description>
   
   <!-- EN: bionic heart -->
   <BionicHeart.label>bionisches Herz</BionicHeart.label>
   <!-- EN: An advanced artificial heart. It has synthetic muscle fibers for a realistic heartbeat, plus a high-flow pump for rapid circulation during high stress. It is better than a biological heart in almost every way. -->
   <BionicHeart.description>Ein fortschrittliches künstliches Herz. Es hat synthetische Muskelstränge für einen realistischen Herzschlag sowie eine Hochleistungspumpe für einen schnellen Durchfluss bei hohem Stress. Es ist einem biologischen Herz in jeder Hinsicht überlegen.</BionicHeart.description>
+  
+  <!-- EN: bionic jaw -->
+  <BionicJaw.label>TODO</BionicJaw.label>
+  <!-- EN: An artificial jaw replacement. Made out of biosynthetic bone, with plasteel tooth replacements and a set of micro servomotors for the full range of motion. -->
+  <BionicJaw.description>TODO</BionicJaw.description>
   
   <!-- EN: bionic leg -->
   <BionicLeg.label>bionisches Bein</BionicLeg.label>
@@ -33,15 +38,20 @@
   
   <!-- EN: bionic stomach -->
   <BionicStomach.label>bionischer Magen</BionicStomach.label>
-  <!-- EN: An advanced artificial stomach. A set of sensors and chemical synthesizers efficiently digest nearly any energy-bearing foodstuff. An integrated lattice-dust healing system automatically repairs any damage caused by the powerful acids. It is better than a biological stomach in almost every way. -->
+  <!-- EN: An advanced artificial stomach with sensors and chemical synthesizers that efficiently digest nearly any energy-bearing foodstuff. A person with this has a much lower chance of getting food poisoning, and is immune to some stomach diseases. An integrated lattice-dust healing system automatically repairs any damage to the artificial organ. It is better than a biological stomach in almost every way. -->
   <BionicStomach.description>Ein fortschrittlicher künstlicher Magen. Ausgestattet mit verschiedenen Sensoren und chemischen Synthetisierern kann nahezu jede energieliefernde Nahrung verarbeitet werden. Weiterhin repariert ein Kristallstaubgitter-Heilungssystem automatisch Schäden, die durch starke Säuren aufgetreten sind. Es ist einem biologischen Magen in jeder Hinsicht überlegen.</BionicStomach.description>
+  
+  <!-- EN: bionic tongue -->
+  <BionicTongue.label>TODO</BionicTongue.label>
+  <!-- EN: An artificial tongue replacement. Made of synthetic smooth-fibers and connected through a neurogel interface, it can match the performance of a natural tongue in speaking, eating, and tasting. -->
+  <BionicTongue.description>TODO</BionicTongue.description>
   
   <!-- EN: death acidifier -->
   <DeathAcidifier.label>Ausrüstungszersetzer</DeathAcidifier.label>
   <!-- EN: A chest implant for preventing enemy use of captured equipment. Upon the user's death, it releases powerful chemicals that dissolve gear in contact with the user's body. It doesn't damage others. -->
   <DeathAcidifier.description>Ein Brustimplantat, das verhindert, dass die eigene Ausrüstung in feindliche Hände gelangen kann. Wird der Tod des Trägers registriert, werden starke Chemikalien freigesetzt, die sämtliche Ausrüstung, die im Kontakt mit dem Körper ist, auflösen. Es beschädigt nichts anderes.</DeathAcidifier.description>
   
-  <!-- EN: Mote -->
+  <!-- UNUSED -->
   <Mote_AcidCloud.label>Mote</Mote_AcidCloud.label>
   
 </LanguageData>

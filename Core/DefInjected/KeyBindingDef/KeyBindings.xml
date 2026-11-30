@@ -22,11 +22,23 @@
   <!-- EN: deconstruct -->
   <Designator_Deconstruct.label>Abreißen</Designator_Deconstruct.label>
   
+  <!-- EN: next draw style -->
+  <Designator_NextDrawStyle.label>TODO</Designator_NextDrawStyle.label>
+  
+  <!-- EN: previous draw style -->
+  <Designator_PreviousDrawStyle.label>TODO</Designator_PreviousDrawStyle.label>
+  
   <!-- EN: rotate left -->
   <Designator_RotateLeft.label>links drehen</Designator_RotateLeft.label>
   
   <!-- EN: rotate right -->
   <Designator_RotateRight.label>rechts drehen</Designator_RotateRight.label>
+  
+  <!-- EN: force square dimensions -->
+  <Designator_ShapeSnap.label>TODO</Designator_ShapeSnap.label>
+  
+  <!-- EN: change selected debug action -->
+  <Dev_ChangeSelectedDebugAction.label>TODO</Dev_ChangeSelectedDebugAction.label>
   
   <!-- EN: tick once -->
   <Dev_TickOnce.label>Debug: Ein Tick weiter</Dev_TickOnce.label>
@@ -45,6 +57,9 @@
   
   <!-- EN: toggle debug settings menu -->
   <Dev_ToggleDebugSettingsMenu.label>Debug: Einstellungen ein/aus</Dev_ToggleDebugSettingsMenu.label>
+  
+  <!-- EN: toggle dev palette -->
+  <Dev_ToggleDevPalette.label>TODO</Dev_ToggleDevPalette.label>
   
   <!-- EN: toggle god mode -->
   <Dev_ToggleGodMode.label>Debug: Gottmodus ein/aus</Dev_ToggleGodMode.label>
@@ -112,6 +127,9 @@
   <!-- EN: next colonist -->
   <NextColonist.label>nächster Kolonist</NextColonist.label>
   
+  <!-- EN: open search window -->
+  <OpenMapSearch.label>TODO</OpenMapSearch.label>
+  
   <!-- EN: previous colonist -->
   <PreviousColonist.label>letzter Kolonist</PreviousColonist.label>
   
@@ -121,14 +139,26 @@
   <!-- EN: select next in cell -->
   <SelectNextInCell.label>nächstes Objekt in Zelle auswählen</SelectNextInCell.label>
   
+  <!-- EN: show cell inspector -->
+  <ShowCellInspector.label>TODO</ShowCellInspector.label>
+  
+  <!-- EN: show eyedropper -->
+  <ShowEyedropper.label>TODO</ShowEyedropper.label>
+  
   <!-- EN: take screenshot -->
   <TakeScreenshot.label>Screenshot erstellen</TakeScreenshot.label>
   
   <!-- EN: game speed: Fast -->
   <TimeSpeed_Fast.label>Geschwindigkeit: Schnell</TimeSpeed_Fast.label>
   
+  <!-- EN: game speed: Faster -->
+  <TimeSpeed_Faster.label>TODO</TimeSpeed_Faster.label>
+  
   <!-- EN: game speed: Normal -->
   <TimeSpeed_Normal.label>Geschwindigkeit: Normal</TimeSpeed_Normal.label>
+  
+  <!-- EN: game speed: Slower -->
+  <TimeSpeed_Slower.label>TODO</TimeSpeed_Slower.label>
   
   <!-- EN: game speed: Super fast -->
   <TimeSpeed_Superfast.label>Geschwindigkeit: Sehr Schnell</TimeSpeed_Superfast.label>

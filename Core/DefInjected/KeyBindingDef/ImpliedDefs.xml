@@ -16,7 +16,7 @@
   <!-- EN: Toggle Forschung tab -->
   <MainTab_Research.label>FORSCHUNG öffnen/schließen</MainTab_Research.label>
   
-  <!-- EN: Toggle Beschränkung tab -->
+  <!-- UNUSED -->
   <MainTab_Restrict.label>BESCHRÄNKUNG öffnen/schließen</MainTab_Restrict.label>
   
   <!-- EN: Toggle Arbeit tab -->

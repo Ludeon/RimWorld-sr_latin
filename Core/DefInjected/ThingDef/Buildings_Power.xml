@@ -16,6 +16,11 @@
   <!-- EN: Produces electricity from geothermal steam geysers. Must be placed on a steam geyser. -->
   <GeothermalGenerator.description>Produziert Strom mithilfe eines Dampfgeysirs. Muss auf einem Geysir platziert werden.</GeothermalGenerator.description>
   
+  <!-- EN: hidden conduit -->
+  <HiddenConduit.label>TODO</HiddenConduit.label>
+  <!-- EN: Hidden electrical cables for moving power around. They're tougher than regular conduits, but also slower to build and more expensive. -->
+  <HiddenConduit.description>TODO</HiddenConduit.description>
+  
   <!-- EN: power conduit -->
   <PowerConduit.label>Stromkabel</PowerConduit.label>
   <!-- EN: A bundle of electrical cables for moving power around. Can be placed under walls and other buildings. -->
@@ -38,7 +43,7 @@
   
   <!-- EN: waterproof conduit -->
   <WaterproofConduit.label>wasserfestes Stromkabel</WaterproofConduit.label>
-  <!-- EN: Insulated electrical cables for transmitting power under shallow water. -->
+  <!-- EN: Insulated electrical cables for transmitting power through shallow water or mud. -->
   <WaterproofConduit.description>Isoliertes Kabel, das Strom durch seichtes Wasser leiten kann.</WaterproofConduit.description>
   
   <!-- EN: wind turbine -->

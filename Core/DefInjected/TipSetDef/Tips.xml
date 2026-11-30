@@ -1,129 +1,185 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
-  <!-- EN: You can dismiss letters by right-clicking on them. -->
-  <GameplayTips.tips.0>Du kannst die Nachrichten am rechten Bildschirmrand mit einem Rechtsklick schließen.</GameplayTips.tips.0>
+  <!-- EN: You can dismiss letters and messages by right-clicking on them. -->
+  <GameplayTips.DismissLetters>Du kannst die Nachrichten am rechten Bildschirmrand mit einem Rechtsklick schließen.</GameplayTips.DismissLetters>
   <!-- EN: You can hold the shift key to queue orders on your colonists. -->
-  <GameplayTips.tips.1>Du kannst die Umschalt-Taste gedrückt halten, um deinen Kolonisten mehrere Befehle zu erteilen, die sie nacheinander abarbeiten werden.</GameplayTips.tips.1>
+  <GameplayTips.QueueOrders>Du kannst die Umschalt-Taste gedrückt halten, um deinen Kolonisten mehrere Befehle zu erteilen, die sie nacheinander abarbeiten werden.</GameplayTips.QueueOrders>
   <!-- EN: You can right-click and drag to reorder colonists on the colonist bar. -->
-  <GameplayTips.tips.2>Du kannst in der Kolonistenleiste am oberen Bildschirmrand die rechte Maustaste gedrückt halten, um die Kolonisten neu anzuordnen.</GameplayTips.tips.2>
-  <!-- EN: You can select previous/next colonist with the , and . keys. -->
-  <GameplayTips.tips.3>Du kannst den vorherigen/nächsten Kolonisten mit den Tasten , und . auswählen.</GameplayTips.tips.3>
+  <GameplayTips.ReorderColonistbar>Du kannst in der Kolonistenleiste am oberen Bildschirmrand die rechte Maustaste gedrückt halten, um die Kolonisten neu anzuordnen.</GameplayTips.ReorderColonistbar>
+  <!-- EN: You can select the previous or next colonist with the , and . keys. -->
+  <GameplayTips.SelectPrevNextColonist>Du kannst den vorherigen/nächsten Kolonisten mit den Tasten , und . auswählen.</GameplayTips.SelectPrevNextColonist>
   <!-- EN: Many menus allow you to click and drag a setting to 'paint' it over many entries. This even works for things like outfits or food restrictions. -->
-  <GameplayTips.tips.4>In vielen Menüs kannst du die linke Maustaste gedrückt halten und eine Einstellung auf andere Einträge ziehen. Dies klappt auch für Dinge wie Outfits oder Ernährungspläne.</GameplayTips.tips.4>
+  <GameplayTips.SettingPainting>In vielen Menüs kannst du die linke Maustaste gedrückt halten und eine Einstellung auf andere Einträge ziehen. Dies klappt auch für Dinge wie Outfits oder Ernährungspläne.</GameplayTips.SettingPainting>
   <!-- EN: In the work tab's manual priorities mode, 1 is first priority, while 4 is last priority. -->
-  <GameplayTips.tips.5>Wenn du im Tab 'Arbeit' den manuellen Prioritätsmodus aktiviert hast, repräsentiert 1 die höchste Priorität und 4 die niedrigste Priorität.</GameplayTips.tips.5>
+  <GameplayTips.ManualPriorities>Wenn du im Tab 'Arbeit' den manuellen Prioritätsmodus aktiviert hast, repräsentiert 1 die höchste Priorität und 4 die niedrigste Priorität.</GameplayTips.ManualPriorities>
   <!-- EN: Each colonists' mood is displayed in the background of their icon in the colonist bar at the top of the screen. -->
-  <GameplayTips.tips.6>Die Stimmung der einzelnen Kolonisten wird im Hintergrund ihres Symbols in der Kolonistenleiste am oberen Bildschirmrand angezeigt.</GameplayTips.tips.6>
+  <GameplayTips.ColonistMood>Die Stimmung der einzelnen Kolonisten wird im Hintergrund ihres Symbols in der Kolonistenleiste am oberen Bildschirmrand angezeigt.</GameplayTips.ColonistMood>
   <!-- EN: Shift-clicking the name of a work type in the Work tab changes settings for all colonists at once. -->
-  <GameplayTips.tips.7>Wenn du im Tab 'Arbeit' die Umschalt-Taste gedrückt hältst und auf den Namen eines Arbeitstyps klickst, werden die Einstellungen für alle Kolonisten gleichzeitig geändert.</GameplayTips.tips.7>
+  <GameplayTips.WorkTabChangeAllColonists>Wenn du im Tab 'Arbeit' die Umschalt-Taste gedrückt hältst und auf den Namen eines Arbeitstyps klickst, werden die Einstellungen für alle Kolonisten gleichzeitig geändert.</GameplayTips.WorkTabChangeAllColonists>
   <!-- EN: Right-clicking a number in the Work tab using manual priorities will reduce the priority instead of increasing it. -->
-  <GameplayTips.tips.8>Wenn du im Tab 'Arbeit' den manuellen Prioritätsmodus aktiviert hast, kannst du durch das Drücken der rechten Maustaste auf eine Nummer die Priorität verringern.</GameplayTips.tips.8>
-  <!-- EN: In a gunfight, always be behind cover! -->
-  <GameplayTips.tips.9>Geh bei einer Schießerei immer in Deckung!</GameplayTips.tips.9>
-  <!-- EN: In a gunfight, spread your colonists out! Bunched-up targets are easy to hit. -->
-  <GameplayTips.tips.10>Verteile deine Kolonisten bei einer Schießerei! Zusammengepferchte Ziele sind leichter zu treffen.</GameplayTips.tips.10>
+  <GameplayTips.WorkTabDecreasePriority>Wenn du im Tab 'Arbeit' den manuellen Prioritätsmodus aktiviert hast, kannst du durch das Drücken der rechten Maustaste auf eine Nummer die Priorität verringern.</GameplayTips.WorkTabDecreasePriority>
+  <!-- EN: You can hold the alt key to show detailed information about a specific tile. -->
+  <GameplayTips.CellInspector>Geh bei einer Schießerei immer in Deckung!</GameplayTips.CellInspector>
+  <!-- EN: In a gunfight, always be behind cover! Right-click and drag to have your drafted fighters form a line. -->
+  <GameplayTips.GunfightCover>Verteile deine Kolonisten bei einer Schießerei! Zusammengepferchte Ziele sind leichter zu treffen.</GameplayTips.GunfightCover>
+  <!-- EN: Right-click and drag to have your drafted fighters form a line. Bunched-up targets are easy to hit! -->
+  <GameplayTips.GunfightSpread>Rauch hindert Geschütztürme daran, Ziele zu erfassen. Personen hingegen können noch schießen, allerdings mit reduzierter Genauigkeit.</GameplayTips.GunfightSpread>
   <!-- EN: Smoke totally prevents turrets from detecting targets, but people can still shoot with reduced accuracy. -->
-  <GameplayTips.tips.11>Rauch hindert Geschütztürme daran, Ziele zu erfassen. Personen hingegen können noch schießen, allerdings mit reduzierter Genauigkeit.</GameplayTips.tips.11>
+  <GameplayTips.ShootingAccuracySmoke>Bei der Planung von Verteidigungsanlagen solltest du damit rechnen, dass Feinde mit Hilfe von Transportkapseln oder Tunneln ins Innere gelangen können. Errichte interne Defensivstellungen.</GameplayTips.ShootingAccuracySmoke>
   <!-- EN: When designing defences, assume enemies will get inside using drop pods or tunnels. Build internal defensive positions. -->
-  <GameplayTips.tips.12>Bei der Planung von Verteidigungsanlagen solltest du damit rechnen, dass Feinde mit Hilfe von Transportkapseln oder Tunneln ins Innere gelangen können. Errichte interne Defensivstellungen.</GameplayTips.tips.12>
+  <GameplayTips.DesignDefenses>Nebliges oder regnerisches Wetter reduziert die Genauigkeit von Fernkampfwaffen.</GameplayTips.DesignDefenses>
   <!-- EN: Foggy or rainy weather reduces the accuracy of ranged weapons. -->
-  <GameplayTips.tips.13>Nebliges oder regnerisches Wetter reduziert die Genauigkeit von Fernkampfwaffen.</GameplayTips.tips.13>
+  <GameplayTips.ShootingAccuracyFogRain>Du kannst die Trefferchance eines Schusses ansehen, indem du den Schützen auswählst und anschließend mit der Maus über das Ziel fährst.</GameplayTips.ShootingAccuracyFogRain>
   <!-- EN: You can analyze the chance a shot will hit by selecting the shooter and placing the mouse over the target. -->
-  <GameplayTips.tips.14>Du kannst die Trefferchance eines Schusses ansehen, indem du den Schützen auswählst und anschließend mit der Maus über das Ziel fährst.</GameplayTips.tips.14>
+  <GameplayTips.ShootingTooltip>Geschütztürme explodieren, wenn sie stark beschädigt werden. Vermeide es, die Türme dicht aneinander zu stellen oder deine Leute direkt daneben zu positionieren.</GameplayTips.ShootingTooltip>
   <!-- EN: Turrets explode when they take a lot of damage. Don't put them too close together, and don't put your people too close to them. -->
-  <GameplayTips.tips.15>Geschütztürme explodieren, wenn sie stark beschädigt werden. Vermeide es, die Türme dicht aneinander zu stellen oder deine Leute direkt daneben zu positionieren.</GameplayTips.tips.15>
+  <GameplayTips.TurretsExplode>Manche Tiere explodieren, wenn sie sterben. Du kannst Transportkapseln nutzen, um Tiere auf Feinden landen zu lassen. Denk darüber nach...</GameplayTips.TurretsExplode>
   <!-- EN: Some animals explode upon death. You can use transport pods to drop animals on enemies. Think about it. -->
-  <GameplayTips.tips.16>Manche Tiere explodieren, wenn sie sterben. Du kannst Transportkapseln nutzen, um Tiere auf Feinden landen zu lassen. Denk darüber nach...</GameplayTips.tips.16>
+  <GameplayTips.AnimalDeathExplosion>Wenn du Hilfe bei einem Kampf brauchst, kontaktiere deine Verbündeten über die Funkanlage.</GameplayTips.AnimalDeathExplosion>
   <!-- EN: If you need help in a fight, call your allies using the comms console. -->
-  <GameplayTips.tips.17>Wenn du Hilfe bei einem Kampf brauchst, kontaktiere deine Verbündeten über die Funkanlage.</GameplayTips.tips.17>
+  <GameplayTips.CallAllies>Verrückt gewordene Tiere werden jeden Menschen angreifen – auch deine Feinde. Nutze dies zu deinem Vorteil.</GameplayTips.CallAllies>
   <!-- EN: Maddened animals will attack any human, including your enemies. You can use this. -->
-  <GameplayTips.tips.18>Verrückt gewordene Tiere werden jeden Menschen angreifen – auch deine Feinde. Nutze dies zu deinem Vorteil.</GameplayTips.tips.18>
-  <!-- EN: EMP bursts will temporarily disable turrets, mortar shields, and bullet shields. -->
-  <GameplayTips.tips.19>EMP-Stöße legen Geschütztürme und großflächige Schutzschilde vorübergehend lahm.</GameplayTips.tips.19>
+  <GameplayTips.MaddenedAnimals>EMP-Stöße legen Geschütztürme und großflächige Schutzschilde vorübergehend lahm.</GameplayTips.MaddenedAnimals>
+  <!-- EN: EMP bursts will temporarily disable turrets and shields. -->
+  <GameplayTips.EMPDisablesTurretsShields>EMP-Stöße zerstören umgehend persönliche Schutzschilde.</GameplayTips.EMPDisablesTurretsShields>
   <!-- EN: EMP bursts instantly break personal shields. -->
-  <GameplayTips.tips.20>EMP-Stöße zerstören umgehend persönliche Schutzschilde.</GameplayTips.tips.20>
+  <GameplayTips.EMPDisablesPersonalShields>Der Tarnungswert des Jägers reduziert die Wahrscheinlichkeit von Tierangriffen. Dieser Wert variiert je nach Tier und Fernkampffähigkeit des Jägers.</GameplayTips.EMPDisablesPersonalShields>
   <!-- EN: The hunter stealth stat reduces the chance of animal attacks. It is affected by the hunter's animals and shooting skills. -->
-  <GameplayTips.tips.21>Der Tarnungswert des Jägers reduziert die Wahrscheinlichkeit von Tierangriffen. Dieser Wert variiert je nach Tier und Fernkampffähigkeit des Jägers.</GameplayTips.tips.21>
+  <GameplayTips.HunterStealth>Die Wahrscheinlichkeit, dass Tiere sich wehren, ist relativ hoch, wenn sie aus nächster Nähe angegriffen werden. Langsam schießende Waffen mit hoher Reichweite sind für die Jagd am besten geeignet.</GameplayTips.HunterStealth>
   <!-- EN: Animals are more likely to attack when harmed from close range. Long-range, slow-firing weapons are safest for hunting. -->
-  <GameplayTips.tips.22>Die Wahrscheinlichkeit, dass Tiere sich wehren, ist relativ hoch, wenn sie aus nächster Nähe angegriffen werden. Langsam schießende Waffen mit hoher Reichweite sind für die Jagd am besten geeignet.</GameplayTips.tips.22>
+  <GameplayTips.AnimalsAttackCloseRange>Es kann passieren, dass ganze Tierherden dich angreifen, wenn du versuchst, sie zu jagen. Nimm das Risiko in Kauf oder suche dir schwächere Beute.</GameplayTips.AnimalsAttackCloseRange>
   <!-- EN: Entire herds of animals may attack you when you try to hunt them. Accept the risk before hunting, or choose weaker prey. -->
-  <GameplayTips.tips.23>Es kann passieren, dass ganze Tierherden dich angreifen, wenn du versuchst, sie zu jagen. Nimm das Risiko in Kauf oder suche dir schwächere Beute.</GameplayTips.tips.23>
+  <GameplayTips.AnimalsMayAttack>Wenn du Boomratten und Boomalopen jagst, während es regnet, wird ihr Tod keine Waldbrände auslösen.</GameplayTips.AnimalsMayAttack>
   <!-- EN: If you hunt boomrats and boomalopes when it's raining, their deaths won't cause forest fires. -->
-  <GameplayTips.tips.24>Wenn du Boomratten und Boomalopen jagst, während es regnet, wird ihr Tod keine Waldbrände auslösen.</GameplayTips.tips.24>
-  <!-- EN: Place a caravan packing spot to designate where you want your caravans to form up. -->
-  <GameplayTips.tips.25>Platziere eine Sammelstelle für Karawanen, um zu bestimmen, wo sich deine Karawanen formieren sollen.</GameplayTips.tips.25>
-  <!-- EN: Single-person caravans can be very useful in certain situations. -->
-  <GameplayTips.tips.26>Alleinreisende Karawanenführer können in bestimmten Situationen sehr nützlich sein.</GameplayTips.tips.26>
-  <!-- EN: Faster animals make faster caravans. -->
-  <GameplayTips.tips.27>Schnellere Tiere ermöglichen schnellere Karawanen.</GameplayTips.tips.27>
-  <!-- EN: Smaller caravans will be attacked less often because they're less visible. -->
-  <GameplayTips.tips.28>Kleinere Karawanen sind unauffälliger und werden seltener angegriffen.</GameplayTips.tips.28>
-  <!-- EN: Before forming a caravan, collect them items you want to send in a stockpile near your caravan packing spot. This will make packing much faster. -->
-  <GameplayTips.tips.29>Bevor du eine Karawane zusammenstellst, ist es ratsam, die zu verschickenden Gegenstände in einem Lagerplatz in der Nähe der Karawanen-Sammelstelle zu deponieren. So kann die Karawane viel schneller beladen werden.</GameplayTips.tips.29>
+  <GameplayTips.AnimalDeathExplosionRain>Platziere eine Sammelstelle für Karawanen, um zu bestimmen, wo sich deine Karawanen formieren sollen.</GameplayTips.AnimalDeathExplosionRain>
+  <!-- EN: Carefully-slaughtered animals yield more meat and leather than those who were killed violently. -->
+  <GameplayTips.GreaterSlaughterYield>Alleinreisende Karawanenführer können in bestimmten Situationen sehr nützlich sein.</GameplayTips.GreaterSlaughterYield>
+  <!-- EN: Place the caravan hitching spot where you want your caravans to form up. It's usually best to place it near your storage areas. -->
+  <GameplayTips.CaravanHitchingSpot>Schnellere Tiere ermöglichen schnellere Karawanen.</GameplayTips.CaravanHitchingSpot>
+  <!-- EN: During encounters away from home, you can place a caravan hitching spot to keep your animals from wandering. -->
+  <GameplayTips.CaravanHitchingSpotRoamers>Kleinere Karawanen sind unauffälliger und werden seltener angegriffen.</GameplayTips.CaravanHitchingSpotRoamers>
+  <!-- EN: Caravans move faster if they include rideable animals like horses, donkeys and dromedaries. -->
+  <GameplayTips.CaravanRideableAnimals>Bevor du eine Karawane zusammenstellst, ist es ratsam, die zu verschickenden Gegenstände in einem Lagerplatz in der Nähe der Karawanen-Sammelstelle zu deponieren. So kann die Karawane viel schneller beladen werden.</GameplayTips.CaravanRideableAnimals>
+  <!-- EN: Smaller caravans get attacked less often because they're less visible. -->
+  <GameplayTips.CaravanSmallerLessVisible>Wenn du untrainierte Tiere in deiner Karawane hast, kannst du sie in eine separate Karawane aufteilen, bevor du einen Gegner attackierst, um sie vom Kampfgeschehen fernzuhalten.</GameplayTips.CaravanSmallerLessVisible>
+  <!-- EN: Before forming a caravan, collect the items you want to send in a stockpile near your caravan hitching spot. This will make packing much faster. -->
+  <GameplayTips.CaravanStockpileNearPackingSpot>RimWorld ist ein Geschichtengenerator, keine Prüfung deines Könnens. Eine zerstörte Kolonie ist zweifelsohne eine Tragödie, aber kein Fehlschlag.</GameplayTips.CaravanStockpileNearPackingSpot>
   <!-- EN: If you have untrained animals in your caravan, you can split them into a separate caravan before attacking an enemy, to keep them out of the fight. -->
-  <GameplayTips.tips.30>Wenn du untrainierte Tiere in deiner Karawane hast, kannst du sie in eine separate Karawane aufteilen, bevor du einen Gegner attackierst, um sie vom Kampfgeschehen fernzuhalten.</GameplayTips.tips.30>
+  <GameplayTips.CaravanUntrainedAnimals>Einige Kolonisten sind völlig nutzlos. Schlechte Verbündete sind Teil der Herausforderung.</GameplayTips.CaravanUntrainedAnimals>
+  <!-- EN: Don't forget to pack medicine on your caravans. -->
+  <GameplayTips.CaravanDontForgetMedicine>Wenn du nicht gegen eine Bedrohung ankommst, stelle eine Karawane zusammen und flüchte. Du magst deine Heimat verlieren, aber wenigstens kann deine Geschichte weitergehen.</GameplayTips.CaravanDontForgetMedicine>
   <!-- EN: RimWorld is a story generator, not a skill test. A ruined colony is a dramatic tragedy, not a failure. -->
-  <GameplayTips.tips.31>RimWorld ist ein Geschichtengenerator, keine Prüfung deines Könnens. Eine zerstörte Kolonie ist zweifelsohne eine Tragödie, aber kein Fehlschlag.</GameplayTips.tips.31>
+  <GameplayTips.StoryGenerator>Vermeide es, Türen aus Stein zu errichten. Sie öffnen sich sehr langsam, was deinen Kolonisten unnötig viel Zeit kostet.</GameplayTips.StoryGenerator>
   <!-- EN: Some colonists are worse than useless. Bad allies are part of the challenge. -->
-  <GameplayTips.tips.32>Einige Kolonisten sind völlig nutzlos. Schlechte Verbündete sind Teil der Herausforderung.</GameplayTips.tips.32>
+  <GameplayTips.BadAllies>Stelle Stühle vor die Arbeitstische, damit deine Leute während der Arbeit bequem sitzen können.</GameplayTips.BadAllies>
   <!-- EN: If you can't defend against a threat, make a caravan and run. You may lose your home, but your story can continue. -->
-  <GameplayTips.tips.33>Wenn du nicht gegen eine Bedrohung ankommst, stelle eine Karawane zusammen und flüchte. Du magst deine Heimat verlieren, aber wenigstens kann deine Geschichte weitergehen.</GameplayTips.tips.33>
+  <GameplayTips.MakeCaravanRunBeforeDefeat>Mechanische Strukturen gehen kaputt und erfordern Ersatzteile. Errichte nur Dinge, die du auch wirklich brauchst.</GameplayTips.MakeCaravanRunBeforeDefeat>
+  <!-- EN: When you have more wealth, more powerful enemies attack. If you want the challenge to scale with time instead, select 'Wealth-independent progress mode' in the storyteller settings. -->
+  <GameplayTips.FixedWealthMode>Sei vorsichtig, was du auf Brücken baust. Brücken sind anfällig für Explosionen - wenn eine Brücke einstürzt, werden die darauf befindlichen Konstruktionen ebenfalls zerstört.</GameplayTips.FixedWealthMode>
   <!-- EN: Avoid using stone for doors. They open very slowly, which wastes your colonists' time. -->
-  <GameplayTips.tips.34>Vermeide es, Türen aus Stein zu errichten. Sie öffnen sich sehr langsam, was deinen Kolonisten unnötig viel Zeit kostet.</GameplayTips.tips.34>
+  <GameplayTips.StoneDoors>Saubere Räume erhöhen die Forschungsgeschwindigkeit, verbessern medizinische Behandlungsergebnisse und reduzieren Lebensmittelvergiftungen. Sterile Fliesen machen Räume besonders sauber.</GameplayTips.StoneDoors>
   <!-- EN: Put chairs in front of workbenches so workers can sit comfortably while working. -->
-  <GameplayTips.tips.35>Stelle Stühle vor die Arbeitstische, damit deine Leute während der Arbeit bequem sitzen können.</GameplayTips.tips.35>
+  <GameplayTips.ChairsWorkbench>Du kannst zum Errichten deiner Kolonie eine einzige Ressource verwenden, um Ressourcen zu sparen, allerdings hat dies den Nachteil, dass Brände schwieriger zu kontrollieren sind.</GameplayTips.ChairsWorkbench>
   <!-- EN: Mechanical structures break down and require replacement components. Don't build things you don't need. -->
-  <GameplayTips.tips.36>Mechanische Strukturen gehen kaputt und erfordern Ersatzteile. Errichte nur Dinge, die du auch wirklich brauchst.</GameplayTips.tips.36>
+  <GameplayTips.MechanicalBreakdown>Die Bodenbeschaffenheit beeinflusst die Bewegungsgeschwindigkeit. Errichte Fußböden, damit deine Kolonisten schneller vorankommen.</GameplayTips.MechanicalBreakdown>
   <!-- EN: Be careful what you construct on bridges. Bridges collapse easily under explosions, and your buildings will go with them. -->
-  <GameplayTips.tips.37>Sei vorsichtig, was du auf Brücken baust. Brücken sind anfällig für Explosionen - wenn eine Brücke einstürzt, werden die darauf befindlichen Konstruktionen ebenfalls zerstört.</GameplayTips.tips.37>
+  <GameplayTips.CarefulConstructionOnBridges>Je nach Bodenbeschaffenheit gibt es unterschiedliche Reinheitsgrade. Fliesen sind von Natur aus sauber; Schmutz ist von Natur aus schmutzig.</GameplayTips.CarefulConstructionOnBridges>
   <!-- EN: Clean rooms increase research speed, improve medical outcomes, and reduce food poisoning. Sterile tiles make rooms extra-clean. -->
-  <GameplayTips.tips.38>Saubere Räume erhöhen die Forschungsgeschwindigkeit, verbessern medizinische Behandlungsergebnisse und reduzieren Lebensmittelvergiftungen. Sterile Fliesen machen Räume besonders sauber.</GameplayTips.tips.38>
+  <GameplayTips.CleanRooms>Du kannst Gefangene verschenken. Die Rückgabe eines Gefangenen an seine eigene Fraktion findet großen Zuspruch.</GameplayTips.CleanRooms>
   <!-- EN: Building your whole colony in one structure saves resources, but also makes it difficult to contain fires. -->
-  <GameplayTips.tips.39>Du kannst zum Errichten deiner Kolonie eine einzige Ressource verwenden, um Ressourcen zu sparen, allerdings hat dies den Nachteil, dass Brände schwieriger zu kontrollieren sind.</GameplayTips.tips.39>
+  <GameplayTips.ColonyOneStructure>Du kannst mit Hilfe der Funkanlage spezielle Handelskarawanen anfordern.</GameplayTips.ColonyOneStructure>
   <!-- EN: Terrain affects movement speed. Build floors to help your colonists get around quicker. -->
-  <GameplayTips.tips.40>Die Bodenbeschaffenheit beeinflusst die Bewegungsgeschwindigkeit. Errichte Fußböden, damit deine Kolonisten schneller vorankommen.</GameplayTips.tips.40>
+  <GameplayTips.TerrainMovementSpeed>Du kannst Transportkapseln nutzen, um Geschenke direkt an die Basen anderer Fraktionen zu schicken - sogar an die deiner Feinde. Dies verbessert die Beziehungen zwischen den Fraktionen.</GameplayTips.TerrainMovementSpeed>
   <!-- EN: Different terrain has different inherent cleanliness levels. Tiles are inherently clean; dirt is inherently dirty. -->
-  <GameplayTips.tips.41>Je nach Bodenbeschaffenheit gibt es unterschiedliche Reinheitsgrade. Fliesen sind von Natur aus sauber; Schmutz ist von Natur aus schmutzig.</GameplayTips.tips.41>
-  <!-- EN: You can give prisoners as gifts. Giving a prisoner back to his own faction will be highly appreciated. -->
-  <GameplayTips.tips.42>Du kannst Gefangene verschenken. Die Rückgabe eines Gefangenen an seine eigene Fraktion findet großen Zuspruch.</GameplayTips.tips.42>
+  <GameplayTips.TerrainCleanliness>Wenn man Gefangene zusammen in eine Zelle steckt, spart das Platz. Allerdings besteht dann das Risiko, dass diese gemeinsam ausbrechen.</GameplayTips.TerrainCleanliness>
+  <!-- EN: Some floor types are faster to clean than others. It takes much longer to clean carpet compared to metal tile. -->
+  <GameplayTips.TerrainCleanSpeed>Feindliche Fraktionsbasen sind sehr gut verteidigt. Du musst sie nicht angreifen – aber sei gut vorbereitet, wenn du es versuchen willst.</GameplayTips.TerrainCleanSpeed>
+  <!-- EN: You can give prisoners as gifts. Giving a prisoner back to their own faction will be highly appreciated. -->
+  <GameplayTips.PrisonersAsGifts>Niedliche, zahme Tiere werden von deinen Kolonisten gestreichelt, was ihre Stimmung verbessert.</GameplayTips.PrisonersAsGifts>
   <!-- EN: You can request specific types of trade caravans using the comms console. -->
-  <GameplayTips.tips.43>Du kannst mit Hilfe der Funkanlage spezielle Handelskarawanen anfordern.</GameplayTips.tips.43>
+  <GameplayTips.RequestTradeCaravans>Weise deine pflanzenfressenden Tiere Gebieten mit viel Gras zu. Sie werden das Gras fressen und dir die Mühe ersparen, sie füttern zu müssen.</GameplayTips.RequestTradeCaravans>
   <!-- EN: You can use transport pods to send gifts directly to other factions' bases - even your enemies. This improves faction relations. -->
-  <GameplayTips.tips.44>Du kannst Transportkapseln nutzen, um Geschenke direkt an die Basen anderer Fraktionen zu schicken - sogar an die deiner Feinde. Dies verbessert die Beziehungen zwischen den Fraktionen.</GameplayTips.tips.44>
+  <GameplayTips.TransportPodsSendGift>Wenn jemand eine schwere Infektion an einem unkritischen Körperteil aufweist, kannst du es amputieren, um sein Leben zu retten.</GameplayTips.TransportPodsSendGift>
   <!-- EN: Keeping prisoners together saves space. However, prisoners kept together will try to break out together. -->
-  <GameplayTips.tips.45>Wenn man Gefangene zusammen in eine Zelle steckt, spart das Platz. Allerdings besteht dann das Risiko, dass diese gemeinsam ausbrechen.</GameplayTips.tips.45>
+  <GameplayTips.KeepingPrisonersTogether>Durch Wasser zu waten macht deine Leute unglücklich. Errichte eine Brücke, wenn möglich.</GameplayTips.KeepingPrisonersTogether>
   <!-- EN: Enemy faction bases are very well-defended. You don't need to attack them - but be well-prepared if you choose to try. -->
-  <GameplayTips.tips.46>Feindliche Fraktionsbasen sind sehr gut verteidigt. Du musst sie nicht angreifen – aber sei gut vorbereitet, wenn du es versuchen willst.</GameplayTips.tips.46>
+  <GameplayTips.EnemyFactionBaseDefenses>Luziferium kann Narben heilen – auch die am Auge oder Gehirn. Diese gefährliche Droge zu verwenden, bringt jedoch eine permanente Verantwortung mit sich.</GameplayTips.EnemyFactionBaseDefenses>
   <!-- EN: Cute tame animals will nuzzle your colonists, improving their mood. -->
-  <GameplayTips.tips.47>Niedliche, zahme Tiere werden von deinen Kolonisten gestreichelt, was ihre Stimmung verbessert.</GameplayTips.tips.47>
+  <GameplayTips.AnimalNuzzle>Arbeits- und Bewegungsgeschwindigkeit werden durch die Beleuchtung beeinflusst. Im Dunkeln ist alles langsamer.</GameplayTips.AnimalNuzzle>
   <!-- EN: Assign your herbivorous animals to areas with lots of grass. They'll eat the grass and spare you the need to feed them. -->
-  <GameplayTips.tips.48>Weise deine pflanzenfressenden Tiere Gebieten mit viel Gras zu. Sie werden das Gras fressen und dir die Mühe ersparen, sie füttern zu müssen.</GameplayTips.tips.48>
+  <GameplayTips.AnimalHerbivorousGrassArea>Tiefe unterirdische Höhlen haben von Natur aus eine stabile Temperatur, selbst wenn es draußen sehr heiß oder kalt ist.</GameplayTips.AnimalHerbivorousGrassArea>
   <!-- EN: If someone has a serious infection in a limb, you can remove the limb to save their life. -->
-  <GameplayTips.tips.49>Wenn jemand eine schwere Infektion an einem unkritischen Körperteil aufweist, kannst du es amputieren, um sein Leben zu retten.</GameplayTips.tips.49>
+  <GameplayTips.RemoveLimbInfection>Bergbasen können leicht verteidigt werden. Der Nachteil ist, dass deine Leute verrückt werden, wenn sie zu lange unter der Erde verbringen. Und Rieseninsekten.</GameplayTips.RemoveLimbInfection>
   <!-- EN: Sloshing through water makes people unhappy. Build a bridge when you can. -->
-  <GameplayTips.tips.50>Durch Wasser zu waten macht deine Leute unglücklich. Errichte eine Brücke, wenn möglich.</GameplayTips.tips.50>
+  <GameplayTips.SloshingWater>Gefangene treten dir viel eher bei und versuchen viel seltener auszubrechen, wenn sie gut gelaunt sind.</GameplayTips.SloshingWater>
   <!-- EN: Luciferium can heal scars - even those on the eye or brain. It is, however, a permanent commitment. -->
-  <GameplayTips.tips.51>Luziferium kann Narben heilen – auch die am Auge oder Gehirn. Diese gefährliche Droge zu verwenden, bringt jedoch eine permanente Verantwortung mit sich.</GameplayTips.tips.51>
+  <GameplayTips.Luciferium>Du kannst mehrere Forscher an mehreren Labortischen arbeiten lassen.</GameplayTips.Luciferium>
   <!-- EN: Work and movement speed are affected by lighting. Everything is slower in the dark. -->
-  <GameplayTips.tips.52>Arbeits- und Bewegungsgeschwindigkeit werden durch die Beleuchtung beeinflusst. Im Dunkeln ist alles langsamer.</GameplayTips.tips.52>
+  <GameplayTips.WorkMovementSpeedLighting>Geysire, die sich in Räumen befinden, heizen diese Räume auf. Dies kann gefährlich oder nützlich sein.</GameplayTips.WorkMovementSpeedLighting>
   <!-- EN: Deep underground caverns have a naturally stable temperature, even if it's very hot or cold outside. -->
-  <GameplayTips.tips.53>Tiefe unterirdische Höhlen haben von Natur aus eine stabile Temperatur, selbst wenn es draußen sehr heiß oder kalt ist.</GameplayTips.tips.53>
+  <GameplayTips.DeepCavesTemperature>Explosionen löschen Brände in ihrem Explosionsradius. Dies macht Artilleriegeschosse nützlich, um Brände zu stoppen, wenn es keine andere Möglichkeit gibt.</GameplayTips.DeepCavesTemperature>
   <!-- EN: Mountain bases are easy to defend. The downside is that people go crazy spending too long underground. And giant insects. -->
-  <GameplayTips.tips.54>Bergbasen können leicht verteidigt werden. Der Nachteil ist, dass deine Leute verrückt werden, wenn sie zu lange unter der Erde verbringen. Und Rieseninsekten.</GameplayTips.tips.54>
+  <GameplayTips.MountainBases>Selbst schwere Rückschläge bedeuten nicht, dass das Spiel zu Ende ist. Versuche, eine verlorene Schlacht fertig zu spielen - oft entstehen die besten Geschichten aus den schwierigsten Situationen.</GameplayTips.MountainBases>
   <!-- EN: Prisoners will join much quicker and attempt fewer breakouts when they're in a good mood. -->
-  <GameplayTips.tips.55>Gefangene treten dir viel eher bei und versuchen viel seltener auszubrechen, wenn sie gut gelaunt sind.</GameplayTips.tips.55>
+  <GameplayTips.PrisonersGoodMood>Saubere Labore mit sterilen Fliesen erhöhen die Forschungsgeschwindigkeit.</GameplayTips.PrisonersGoodMood>
   <!-- EN: You can have multiple researchers working simultaneously at multiple research tables. -->
-  <GameplayTips.tips.56>Du kannst mehrere Forscher an mehreren Labortischen arbeiten lassen.</GameplayTips.tips.56>
+  <GameplayTips.MultipleResearchers>Du kannst den Erzähler und den Schwierigkeitsgrad jederzeit über das Optionsmenü ändern.</GameplayTips.MultipleResearchers>
   <!-- EN: Geysers heat up rooms if enclosed. This can be dangerous, or useful. -->
-  <GameplayTips.tips.57>Geysire, die sich in Räumen befinden, heizen diese Räume auf. Dies kann gefährlich oder nützlich sein.</GameplayTips.tips.57>
+  <GameplayTips.GeysersHeatRooms>TODO</GameplayTips.GeysersHeatRooms>
   <!-- EN: Explosions extinguish fires in their blast radius. This makes artillery shells useful for stopping fires when there is no other choice. -->
-  <GameplayTips.tips.58>Explosionen löschen Brände in ihrem Explosionsradius. Dies macht Artilleriegeschosse nützlich, um Brände zu stoppen, wenn es keine andere Möglichkeit gibt.</GameplayTips.tips.58>
+  <GameplayTips.ExtinguishFireArtillery>TODO</GameplayTips.ExtinguishFireArtillery>
   <!-- EN: Even serious setbacks don't mean the game has to end. Try playing out a lost battle - often the best stories come from the darkest situations. -->
-  <GameplayTips.tips.59>Selbst schwere Rückschläge bedeuten nicht, dass das Spiel zu Ende ist. Versuche, eine verlorene Schlacht fertig zu spielen - oft entstehen die besten Geschichten aus den schwierigsten Situationen.</GameplayTips.tips.59>
+  <GameplayTips.BestStoriesFromDarkestSituations>TODO</GameplayTips.BestStoriesFromDarkestSituations>
+  <!-- EN: Keep weapon stockpiles away from your prisons. Prison breaks are much more dangerous with guns and explosives. -->
+  <GameplayTips.KeepWeaponsAwayFromPrisoners>TODO</GameplayTips.KeepWeaponsAwayFromPrisoners>
+  <!-- EN: When taming animals, make sure you have enough food of the correct type to feed them. -->
+  <GameplayTips.MakeSureYouHaveFoodForTamedAnimals>TODO</GameplayTips.MakeSureYouHaveFoodForTamedAnimals>
+  <!-- EN: Dropping a stone or slag chunk in a doorway will force it open, leaving you vulnerable to hostile wildlife and raiders. -->
+  <GameplayTips.DroppingChunksWillForceDoorsOpen>TODO</GameplayTips.DroppingChunksWillForceDoorsOpen>
   <!-- EN: Clean labs with sterile tile give research speed bonuses. -->
-  <GameplayTips.tips.60>Saubere Labore mit sterilen Fliesen erhöhen die Forschungsgeschwindigkeit.</GameplayTips.tips.60>
-  <!-- EN: You can change storyteller and difficulty at any time through the options menu. -->
-  <GameplayTips.tips.61>Du kannst den Erzähler und den Schwierigkeitsgrad jederzeit über das Optionsmenü ändern.</GameplayTips.tips.61>
+  <GameplayTips.CleanLabs>TODO</GameplayTips.CleanLabs>
+  <!-- EN: You can change storyteller and playstyle at any time through the options menu. -->
+  <GameplayTips.ChangeStoryteller>TODO</GameplayTips.ChangeStoryteller>
+  <!-- EN: The more factions you are allied with, the more random traders and military aid you will receive. -->
+  <GameplayTips.MoreAlliesMoreTraders>TODO</GameplayTips.MoreAlliesMoreTraders>
+  <!-- EN: You can use drug policies to have your fighters carry combat drugs like go-juice. A quick dose at the start of combat can win the battle. -->
+  <GameplayTips.CombatDrugsFromInventory>TODO</GameplayTips.CombatDrugsFromInventory>
+  <!-- EN: Set schedules with long stretches of one activity to minimize travel time. -->
+  <GameplayTips.SchedulesSetLong>TODO</GameplayTips.SchedulesSetLong>
+  <!-- EN: Straw matting ignores filth. Use it as the floor for your barn. -->
+  <GameplayTips.StrawMatting>TODO</GameplayTips.StrawMatting>
+  <!-- EN: Some animals produce a lot of filth. Keep your elephants and cattle outside. -->
+  <GameplayTips.AnimalFilth>TODO</GameplayTips.AnimalFilth>
+  <!-- EN: Predators won't hunt animals which are on the other side of fences or barricades. -->
+  <GameplayTips.PredatorsAndFences>TODO</GameplayTips.PredatorsAndFences>
+  <!-- EN: It's never game over. If everyone is dead or gone, you can create new wanderers to take over the remains of your colony. -->
+  <GameplayTips.NeverGameOver>TODO</GameplayTips.NeverGameOver>
+  <!-- EN: Store books in bookcases. This increases the beauty of a room, makes nearby research benches faster, and increases the XP and recreation gained from reading. -->
+  <GameplayTips.StoreBooksInBookcases>TODO</GameplayTips.StoreBooksInBookcases>
+  <!-- EN: Want a newly crafted item to be taken to a specific shelf? Once a shelf is named or linked with other shelves, it will appear as a hauling destination in the bill's “Details...” window. -->
+  <GameplayTips.TakeToShelves>TODO</GameplayTips.TakeToShelves>
+  <!-- EN: You can change to a 12 hour clock, or change Celsius temperatures to Fahrenheit, in the options menu. -->
+  <GameplayTips.ChangeUnits>TODO</GameplayTips.ChangeUnits>
+  <!-- EN: When targeting a colonist with an ability or item, you can also target their portrait in the top colonist bar. -->
+  <GameplayTips.TargetColonistBar>TODO</GameplayTips.TargetColonistBar>
+  <!-- EN: Some buildings are more efficient if they're in a dedicated room. Workbenches in their own room make a workshop. Research benches in their own room make a laboratory. -->
+  <GameplayTips.WorkTableRoomRole>TODO</GameplayTips.WorkTableRoomRole>
+  <!-- EN: You can rename bills in the bill details dialog. -->
+  <GameplayTips.RenamingBills>TODO</GameplayTips.RenamingBills>
+  <!-- EN: Friendly fire can't happen if the shooter is close to their ally. You can safely put melee colonists in front of gun-wielding colonists. -->
+  <GameplayTips.FriendlyFire>TODO</GameplayTips.FriendlyFire>
+  <!-- EN: Right-click on certain buttons in the orders menu for additional options. For example, you can forbid all items on a map or cancel all hunting jobs. -->
+  <GameplayTips.RightClickGizmos>TODO</GameplayTips.RightClickGizmos>
+  <!-- EN: Hold the shift key while scrolling the map to scroll faster. -->
+  <GameplayTips.FastScroll>TODO</GameplayTips.FastScroll>
+  <!-- EN: Shelves aren't just for show. They increase your storage capacity by holding multiple items on the same spot. -->
+  <GameplayTips.Shelves>TODO</GameplayTips.Shelves>
+  <!-- EN: Mechanoids have some psychic sensitivity. Use a psychic lance on one to turn a fight. -->
+  <GameplayTips.MechanoidPsychicSensitivity>TODO</GameplayTips.MechanoidPsychicSensitivity>
+  <!-- EN: Most colonists hate eating insect meat. Turn it into chemfuel using a biofuel refinery. -->
+  <GameplayTips.InsectMeat>TODO</GameplayTips.InsectMeat>
+  <!-- EN: Pressing Z will let you search the map for items, creatures, buildings, and more. You can search the world map too. -->
+  <GameplayTips.MapSearch>TODO</GameplayTips.MapSearch>
   
 </LanguageData>

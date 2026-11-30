@@ -43,11 +43,11 @@
   <!-- EN: Installing coagulator. -->
   <InstallCoagulator.jobString>Implantiert Gerinnungsmittel.</InstallCoagulator.jobString>
   
-  <!-- EN: install detoxifier stomach -->
+  <!-- EN: install sterilizing stomach -->
   <InstallDetoxifierStomach.label>implantiere Entgiftungsmagen</InstallDetoxifierStomach.label>
-  <!-- EN: Install a detoxifier stomach. -->
+  <!-- EN: Install a sterilizing stomach. -->
   <InstallDetoxifierStomach.description>Implantiere einen Entgiftungsmagen.</InstallDetoxifierStomach.description>
-  <!-- EN: Installing detoxifier stomach. -->
+  <!-- EN: Installing sterilizing stomach. -->
   <InstallDetoxifierStomach.jobString>Implantiert Entgiftungsmagen.</InstallDetoxifierStomach.jobString>
   
   <!-- EN: install gastro-analyzer -->

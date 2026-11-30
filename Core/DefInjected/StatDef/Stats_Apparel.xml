@@ -24,7 +24,7 @@
   
   <!-- EN: Shield max energy -->
   <EnergyShieldEnergyMax.label>Maximale Schildenergie</EnergyShieldEnergyMax.label>
-  <!-- EN: The maximum energy a shield belt can have at one time.\n\nMore energy absorbs more damage. -->
+  <!-- EN: The maximum energy a shield can have at one time.\n\nMore energy absorbs more damage. -->
   <EnergyShieldEnergyMax.description>Die maximale Energie, die ein Energieschildgürtel haben kann.\n\nHöhere Energie absorbiert mehr Schaden.</EnergyShieldEnergyMax.description>
   
   <!-- EN: Shield recharge rate -->
@@ -55,11 +55,16 @@
   <!-- EN: Insulation - Heat (armor stat) -->
   <Insulation_Heat.labelForFullStatList>Isolierung - Hitze (Rüstungseigenschaft)</Insulation_Heat.labelForFullStatList>
   
-  <!-- EN: Smokepop belt radius -->
-  <SmokepopBeltRadius.label>Rauchwandgürtelradius</SmokepopBeltRadius.label>
-  <!-- EN: The area obscured when a smokepop belt detonates. -->
-  <SmokepopBeltRadius.description>Das verdeckte Gebiet, wenn ein Rauchwandgürtel aktiviert wird.</SmokepopBeltRadius.description>
+  <!-- EN: Effect radius -->
+  <PackRadius.label>TODO</PackRadius.label>
+  <!-- EN: The area affected when this pack detonates. -->
+  <PackRadius.description>TODO</PackRadius.description>
   <!-- EN: {0} c -->
+  <PackRadius.formatString>TODO</PackRadius.formatString>
+  
+  <!-- UNUSED -->
+  <SmokepopBeltRadius.label>Rauchwandgürtelradius</SmokepopBeltRadius.label>
+  <SmokepopBeltRadius.description>Das verdeckte Gebiet, wenn ein Rauchwandgürtel aktiviert wird.</SmokepopBeltRadius.description>
   <SmokepopBeltRadius.formatString>{0} c</SmokepopBeltRadius.formatString>
   
   <!-- EN: Armor - Material effect multiplier -->

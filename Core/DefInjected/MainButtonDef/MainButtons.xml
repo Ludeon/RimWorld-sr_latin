@@ -44,10 +44,14 @@
   <!-- EN: Examine and decide on research projects. -->
   <Research.description>Überprüfe die Forschungsmöglichkeiten und lege die aktuelle Forschung fest.</Research.description>
   
-  <!-- EN: restrict -->
+  <!-- UNUSED -->
   <Restrict.label>Beschränkung</Restrict.label>
-  <!-- EN: Restrict colonists to certain activities at certain times of day, or to specific allowed areas. -->
   <Restrict.description>Beschränke, welche Art von Betätigung ein Kolonist über den Tag verteilt machen soll, und definiere, wo er sich aufhalten darf.</Restrict.description>
+  
+  <!-- EN: schedule -->
+  <Schedule.label>TODO</Schedule.label>
+  <!-- EN: Schedule colonists' activities to certain times of day, and set their allowed areas. -->
+  <Schedule.description>TODO</Schedule.description>
   
   <!-- EN: wildlife -->
   <Wildlife.label>Wildtiere</Wildlife.label>

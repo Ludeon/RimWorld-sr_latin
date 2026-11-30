@@ -1,6 +1,16 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
+  <!-- EN: aggression judgement scramble -->
+  <BerserkMechanoid.label>TODO</BerserkMechanoid.label>
+  <!-- EN: Aggression judgment scrambled -->
+  <BerserkMechanoid.baseInspectLine>TODO</BerserkMechanoid.baseInspectLine>
+  
+  <!-- EN: cocoon disturbed -->
+  <CocoonDisturbed.label>TODO</CocoonDisturbed.label>
+  <!-- EN: Enraged: Cocoon disturbed -->
+  <CocoonDisturbed.baseInspectLine>TODO</CocoonDisturbed.baseInspectLine>
+  
   <!-- EN: manhunter -->
   <Manhunter.label>Menschenjagd</Manhunter.label>
   <!-- EN: Maddened: Manhunter -->
@@ -31,6 +41,11 @@
   <PanicFlee.beginLetterLabel>Flucht</PanicFlee.beginLetterLabel>
   <!-- EN: {0} is no longer fleeing in panic. -->
   <PanicFlee.recoveryMessage>{0} flieht nicht länger.</PanicFlee.recoveryMessage>
+  
+  <!-- EN: roaming -->
+  <Roaming.label>TODO</Roaming.label>
+  <!-- EN: Mental state: Roaming -->
+  <Roaming.baseInspectLine>TODO</Roaming.baseInspectLine>
   
   <!-- EN: social fighting -->
   <SocialFighting.label>Schlägerei</SocialFighting.label>

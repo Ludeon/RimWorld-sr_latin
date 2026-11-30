@@ -6,26 +6,56 @@
   <!-- EN: This cryptosleep casket looks like it has been here for a very long time. Who knows what it might contain? -->
   <AncientCryptosleepCasket.description>Eine antike Kryptoschlaf-Kapsel. Wer weiß, was sie enthält?</AncientCryptosleepCasket.description>
   
-  <!-- EN: caravan packing spot -->
+  <!-- EN: caravan hitching spot -->
   <CaravanPackingSpot.label>Sammelstelle für Karawanen</CaravanPackingSpot.label>
-  <!-- EN: Designates a spot for forming caravans. Put this near your stockpiles to speed up the caravan loading process. -->
+  <!-- EN: Designates a spot for hitching animals and forming caravans. Colonists will hitch animals here while loading a caravan. You can also use these during encounters away from home to keep animals from wandering. -->
   <CaravanPackingSpot.description>Kennzeichnet einen Ort, an dem Karawanen zusammengestellt werden. Setze diesen in die Nähe deines Lagers, um die Zeit zum Beladen zu reduzieren.</CaravanPackingSpot.description>
+  
+  <!-- EN: cave exit -->
+  <CaveExit.label>TODO</CaveExit.label>
+  <!-- EN: A rope line which links to the surface above. -->
+  <CaveExit.description>TODO</CaveExit.description>
   
   <!-- EN: comms console -->
   <CommsConsole.label>Funkanlage</CommsConsole.label>
   <!-- EN: Allows radio contact with other factions and orbital traders. -->
   <CommsConsole.description>Erlaubt den Funkkontakt mit anderen Fraktionen und orbitalen Händlern.</CommsConsole.description>
+  <!-- EN: Summon diabolus threat -->
+  <CommsConsole.comps.CompUsable.useLabel>TODO</CommsConsole.comps.CompUsable.useLabel>
+  
+  <!-- EN: crater -->
+  <CraterLarge.label>TODO</CraterLarge.label>
+  <!-- EN: A small pit formed by a powerful impact or explosion. -->
+  <CraterLarge.description>TODO</CraterLarge.description>
+  
+  <!-- EN: crater -->
+  <CraterMedium.label>TODO</CraterMedium.label>
+  <!-- EN: A small pit formed by a powerful impact or explosion. -->
+  <CraterMedium.description>TODO</CraterMedium.description>
+  
+  <!-- EN: crater -->
+  <CraterSmall.label>TODO</CraterSmall.label>
+  <!-- EN: A small pit formed by a powerful impact or explosion. -->
+  <CraterSmall.description>TODO</CraterSmall.description>
   
   <!-- EN: cryptosleep casket -->
   <CryptosleepCasket.label>Kryptoschlafkapsel</CryptosleepCasket.label>
   <!-- EN: A self-powered sarcophagus designed to keep a person in a state of suspended animation for many years. -->
   <CryptosleepCasket.description>Eine selbstversorgende Kapsel, die darauf ausgelegt ist, die Insassen jahrzehntelang in einen künstlichen Winterschlaf zu versetzen.</CryptosleepCasket.description>
   
+  <!-- EN: delayed effecter spawner -->
+  <DelayedEffecterSpawner.label>TODO</DelayedEffecterSpawner.label>
+  
+  <!-- EN: egg box -->
+  <EggBox.label>TODO</EggBox.label>
+  <!-- EN: A box with soft material made to hold eggs. Egg-laying animals will lay eggs in egg boxes if they can. Your haulers will take all the eggs out only when the box is full, to save time. The box also protects eggs from deteriorating outdoors, though it does not protect from temperature damage. -->
+  <EggBox.description>TODO</EggBox.description>
+  
   <!-- EN: firefoam popper -->
   <FirefoamPopper.label>Löschschaumwerfer</FirefoamPopper.label>
   <!-- EN: When it detects fire, this safety device pops and sprays a fire-retardant foam in a circular field around itself. Can also be triggered manually. -->
   <FirefoamPopper.description>Wenn der Werfer Feuer registriert, versprüht er einen feuerlöschenden Schaum in einem kreisförmigen Bereich um sich selbst herum. Kann auch manuell ausgelöst werden.</FirefoamPopper.description>
-  <!-- EN: Trigger firefoam popper -->
+  <!-- EN: Trigger {0_label} -->
   <FirefoamPopper.comps.CompUsable.useLabel>Aktiviere Löschschaumwerfer</FirefoamPopper.comps.CompUsable.useLabel>
   
   <!-- EN: grave -->
@@ -68,6 +98,11 @@
   <!-- EN: Designates a spot for throwing parties. -->
   <PartySpot.description>Kennzeichnet einen Ort, an dem Partys abgehalten werden können.</PartySpot.description>
   
+  <!-- EN: pen marker -->
+  <PenMarker.label>TODO</PenMarker.label>
+  <!-- EN: A post with a sign designating an animal pen. It must be placed in an area enclosed by fences, barricades, walls, and doors. You can assign each pen marker a set of animals to accept, and handlers will bring animals to an appropriate pen. -->
+  <PenMarker.description>TODO</PenMarker.description>
+  
   <!-- EN: pod launcher -->
   <PodLauncher.label>Startrampe</PodLauncher.label>
   <!-- EN: A fueling port for launching one transport pod. Pod launchers can launch as a group - but the launchers must be placed adjacent to each other. -->
@@ -90,12 +125,12 @@
   
   <!-- EN: tool cabinet -->
   <ToolCabinet.label>Werkzeugschrank</ToolCabinet.label>
-  <!-- EN: Increases work speed when placed near a workbench. One workbench use to up to two tool cabinets. -->
+  <!-- EN: Increases work speed when placed near a workbench. One workbench can use up to two tool cabinets. -->
   <ToolCabinet.description>Erhöht die Arbeitsgeschwindigkeit, wenn er neben einem Arbeitstisch platziert wird. Einem Arbeitstisch können bis zu zwei Werkzeugschränke zugeordnet werden.</ToolCabinet.description>
   
   <!-- EN: transport pod -->
   <TransportPod.label>Transportkapsel</TransportPod.label>
-  <!-- EN: A launchable sub-orbital cargo pod capable of carrying people, items, or animals. Can be used for sending gifts, transporting people or supplies, surprise attacks, or reinforcing battles. -->
+  <!-- EN: A launchable cargo pod capable of carrying people, items, or animals. Can be used for sending gifts, transporting people or supplies, surprise attacks, or reinforcing battles. -->
   <TransportPod.description>Eine Transportkapsel für den Sub-Orbitalen Warentransport. Sie kann Personen, Gegenstände oder Tiere transportieren. Einsetzbar für Geschenklieferungen, den Transport von Personen und Waren, Überraschungsangriffe oder zum Senden von Verstärkung für laufende Kampfhandlungen. Hinweis: Benötigt eine Abschussrampe zum Start.</TransportPod.description>
   
   <!-- EN: vitals monitor -->

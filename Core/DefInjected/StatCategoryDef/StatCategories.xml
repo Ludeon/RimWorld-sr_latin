@@ -4,6 +4,12 @@
   <!-- EN: Ability -->
   <Ability.label>Fähigkeit</Ability.label>
   
+  <!-- EN: animal productivity -->
+  <AnimalProductivity.label>TODO</AnimalProductivity.label>
+  
+  <!-- EN: animal -->
+  <Animals.label>TODO</Animals.label>
+  
   <!-- EN: Apparel -->
   <Apparel.label>Kleidung</Apparel.label>
   
@@ -28,26 +34,56 @@
   <!-- EN: Building -->
   <Building.label>Konstruktion</Building.label>
   
-  <!-- EN: capacity effects -->
+  <!-- EN: effects -->
   <CapacityEffects.label>Kapazitätseffekte</CapacityEffects.label>
+  
+  <!-- EN: Drug -->
+  <Drug.label>TODO</Drug.label>
+  
+  <!-- EN: drug addiction -->
+  <DrugAddiction.label>TODO</DrugAddiction.label>
   
   <!-- EN: Offsets when equipped -->
   <EquippedStatOffsets.label>Zu addierende Werte wenn ausgerüstet</EquippedStatOffsets.label>
   
+  <!-- EN: Genetics -->
+  <Genetics.label>TODO</Genetics.label>
+  
   <!-- EN: Implant -->
   <Implant.label>Implantat</Implant.label>
+  
+  <!-- EN: Mechanoid -->
+  <Mechanoid.label>TODO</Mechanoid.label>
+  
+  <!-- EN: Meditation -->
+  <Meditation.label>TODO</Meditation.label>
   
   <!-- EN: Combat -->
   <PawnCombat.label>Kampf</PawnCombat.label>
   
+  <!-- EN: Food -->
+  <PawnFood.label>TODO</PawnFood.label>
+  
+  <!-- EN: Health -->
+  <PawnHealth.label>TODO</PawnHealth.label>
+  
   <!-- EN: Misc -->
   <PawnMisc.label>Diverses</PawnMisc.label>
+  
+  <!-- EN: Psyfocus -->
+  <PawnPsyfocus.label>TODO</PawnPsyfocus.label>
+  
+  <!-- EN: Resistances and sensitivities -->
+  <PawnResistances.label>TODO</PawnResistances.label>
   
   <!-- EN: Social -->
   <PawnSocial.label>Sozial</PawnSocial.label>
   
   <!-- EN: Work -->
   <PawnWork.label>Arbeit</PawnWork.label>
+  
+  <!-- EN: content source -->
+  <Source.label>TODO</Source.label>
   
   <!-- EN: Multipliers when equipment made of this -->
   <StuffOfEquipmentStatFactors.label>Zu multiplizierende Werte für hergestellte Ausrüstung</StuffOfEquipmentStatFactors.label>
@@ -61,7 +97,16 @@
   <!-- EN: Surgical -->
   <Surgery.label>chirurgisch</Surgery.label>
   
+  <!-- EN: terrain -->
+  <Terrain.label>TODO</Terrain.label>
+  
   <!-- EN: Weapon -->
   <Weapon.label>Waffe</Weapon.label>
+  
+  <!-- EN: Weapon (melee) -->
+  <Weapon_Melee.label>TODO</Weapon_Melee.label>
+  
+  <!-- EN: Weapon (ranged) -->
+  <Weapon_Ranged.label>TODO</Weapon_Ranged.label>
   
 </LanguageData>

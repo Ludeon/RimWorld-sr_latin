@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: [PAWN_nameDef] was a professional assassin. [PAWN_pronoun] was cold, calculating, and made a good profit. In this business, an utter lack of empathy was an asset. -->
+  <Assassin20.description>[PAWN_nameDef] war {PAWN_gender ? ein professioneller Auftragskiller : eine professionelle Auftragskillerin}. [PAWN_pronoun] war kalt, berechnend und verdiente gutes Geld. In diesem Geschäft ist das absolute Fehlen eines Gewissens ein echter Vorteil.</Assassin20.description>
+  <!-- EN: assassin -->
+  <Assassin20.title>Assassine</Assassin20.title>
+  <Assassin20.titleFemale>Assassinin</Assassin20.titleFemale>
+  <!-- EN: assassin -->
+  <Assassin20.titleShort>Assassine</Assassin20.titleShort>
+  <Assassin20.titleShortFemale>Assassinin</Assassin20.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was used for [PAWN_possessive] body by hundreds of customers in brothels on several planets. [PAWN_pronoun] gained some mental marks and a special kind of street smarts. -->
+  <Gigolo30.description>[PAWN_nameDef] wurde für [PAWN_possessive]en Körper von Hunderten von Kunden in Bordellen auf mehreren Planeten benutzt. [PAWN_pronoun] bekam einige psychische Störungen und eine besondere Art von Straßenkenntnissen.</Gigolo30.description>
+  <!-- EN: gigolo -->
+  <Gigolo30.title>Gigolo</Gigolo30.title>
+  <!-- EN: gigolo -->
+  <Gigolo30.titleFemale>Kurtisane</Gigolo30.titleFemale>
+  <!-- EN: courtesan -->
+  <Gigolo30.titleShort>Gigolo</Gigolo30.titleShort>
+  <!-- EN: courtesan -->
+  <Gigolo30.titleShortFemale>Kurtisane</Gigolo30.titleShortFemale>
+  
+  <!-- EN: There is a law that says that you're not allowed to put terawatt-range grasers on a cargo scow. Especially if you hide them under what looks like a communications dish for better ambush potential. [PAWN_nameDef] discovered that there is great profit to be made, however, from those who are uninterested in these laws. -->
+  <IllegalShipwright76.description>Ein Gesetz verbietet, dass man Terawatt-Graser auf einem Frachter montieren darf. Vor allem, wenn man sie als Kommunikationsschüssel tarnt, um das Potential eines Hinterhalts zu erhöhen. [PAWN_nameDef] erkannte, dass auf diese Weise viel Profit zu machen ist, sofern dem Käufer solche Gesetze egal sind.</IllegalShipwright76.description>
+  <!-- EN: illegal shipwright -->
+  <IllegalShipwright76.title>illegaler Schiffsbauer</IllegalShipwright76.title>
+  <IllegalShipwright76.titleFemale>illegale Schiffsbauerin</IllegalShipwright76.titleFemale>
+  <!-- EN: shipwright -->
+  <IllegalShipwright76.titleShort>Schiffsbauer</IllegalShipwright76.titleShort>
+  <IllegalShipwright76.titleShortFemale>Schiffsbauerin</IllegalShipwright76.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was nine years old when [PAWN_pronoun] got in [PAWN_possessive] first fight. [PAWN_pronoun] won, but more important was the enjoyment of [PAWN_possessive] audience. Pit fighting turned out to be a lucrative career for those who could survive it. And it was even mostly legal. -->
+  <PitBrawler76.description>[PAWN_nameDef] war neun Jahre alt, als [PAWN_pronoun] [PAWN_possessive]en ersten Kampf bestritt. [PAWN_pronoun] gewann, aber viel wichtiger war die Tatsache, dass [PAWN_possessive] Publikum vor Freude ausrastete. Der Grubenkampf konnte sehr lukrativ sein, sofern man ihn überlebte. Zudem war diese Tätigkeit meistens legal.</PitBrawler76.description>
+  <!-- EN: pit brawler -->
+  <PitBrawler76.title>Grubenkämpfer</PitBrawler76.title>
+  <!-- EN: brawler -->
+  <PitBrawler76.titleShort>Schläger</PitBrawler76.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a warrior in an Imperial navy. [PAWN_possessive] job was to punch into enemy starships, gun down the crew, and capture the ship intact. And [PAWN_pronoun] was good at it. -->
+  <SpaceMarine16.description>[PAWN_nameDef] war ein Krieger in einer imperialen Marine. [PAWN_possessive]e Aufgabe war es in gegnerische Raumschiffe einzudringen, die Besatzung auszuschalten und das Schiff unbeschädigt zu kapern. Und [PAWN_pronoun] war sehr gut in [PAWN_possessive]em Job.</SpaceMarine16.description>
+  <!-- EN: space marine -->
+  <SpaceMarine16.title>Space Marine</SpaceMarine16.title>
+  <!-- EN: marine -->
+  <SpaceMarine16.titleShort>Marine</SpaceMarine16.titleShort>
+  
+  <!-- EN: Piracy appears everywhere that governments are weak and society spread thin. [PAWN_nameDef] was part of this age-old part of human existence, extorting and smashing peaceful trade ships for profit. -->
+  <SpacePirate55.description>Piraterie gibt es immer dort, wo der Arm des Gesetzes nicht hinreicht und Gegenden dünn besiedelt sind. [PAWN_nameDef] gehörte zu diesem uralten Teil der menschlichen Existenz und zeigte bei friedlichen Handelsschiffen keine Gnade, als [PAWN_pronoun] sie für Profit plünderte und zerstörte.</SpacePirate55.description>
+  <!-- EN: space pirate -->
+  <SpacePirate55.title>Weltraumpirat</SpacePirate55.title>
+  <SpacePirate55.titleFemale>Weltraumpiratin</SpacePirate55.titleFemale>
+  <!-- EN: pirate -->
+  <SpacePirate55.titleShort>Pirat</SpacePirate55.titleShort>
+  <SpacePirate55.titleShortFemale>Piratin</SpacePirate55.titleShortFemale>
+  
+</LanguageData>
